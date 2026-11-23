@@ -1,0 +1,139 @@
+---
+predmet: Logika in množice
+tags: [lmn, lekcija]
+dan: 1
+tip: A
+---
+# Lekcija 1: Izjavni račun in resničnostne tabele
+
+**Cilj:** naloga 1 na kolokviju (25 točk), ki pride skoraj vsako leto. Po tej lekciji znaš:
+1. sestaviti resničnostno tabelo,
+2. iz tabele dobiti formulo z **dvema veznikoma**,
+3. preveriti, ali je izjava tavtologija.
+
+Čas: ~2 h (40 min branje, 80 min naloge). Rešitve: [[Lekcija 1 - rešitve]].
+
+---
+
+## 1. Izjave in vezniki
+
+**Izjava** je trditev, ki je resnična ($\top$) ali neresnična ($\bot$). Izjavne spremenljivke $p, q, r$ so izjave, katerih vrednost ne poznamo, zato preverimo vse možnosti.
+
+| $p$ | $q$ | $\neg p$ | $p\wedge q$ | $p\vee q$ | $p\Rightarrow q$ | $p\Leftrightarrow q$ |
+|---|---|---|---|---|---|---|
+| ⊤ | ⊤ | ⊥ | ⊤ | ⊤ | ⊤ | ⊤ |
+| ⊤ | ⊥ | ⊥ | ⊥ | ⊤ | **⊥** | ⊥ |
+| ⊥ | ⊤ | ⊤ | ⊥ | ⊤ | ⊤ | ⊥ |
+| ⊥ | ⊥ | ⊤ | ⊥ | ⊥ | ⊤ | ⊤ |
+
+Kar si zapomni:
+- $\wedge$ (in): ⊤ samo, ko sta **oba** ⊤.
+- $\vee$ (ali): ⊥ samo, ko sta **oba** ⊥.
+- $\Rightarrow$ (če … potem): ⊥ **samo v primeru ⊤ ⇒ ⊥**. Iz neresnice sledi karkoli ($\bot\Rightarrow q$ je vedno ⊤).
+- $\Leftrightarrow$ (natanko tedaj, ko): ⊤, ko imata **enako** vrednost.
+
+### Prioriteta (kaj se izračuna prej)
+$\neg$ najprej, potem $\wedge$, potem $\vee$, potem $\Rightarrow$, nazadnje $\Leftrightarrow$. Implikacija združuje **desno**.
+- $\neg p\vee q\Rightarrow r$ pomeni $((\neg p)\vee q)\Rightarrow r$
+- $p\Rightarrow q\Rightarrow r$ pomeni $p\Rightarrow(q\Rightarrow r)$
+- $p\wedge\neg q\wedge(\neg r\vee\neg p)\Rightarrow\neg r$ pomeni $\bigl(p\wedge\neg q\wedge(\neg r\vee\neg p)\bigr)\Rightarrow\neg r$
+
+**Nasvet:** ko dobiš izraz, najprej **dopiši vse oklepaje**. Pol napak na kolokviju je napačno prebran izraz.
+
+---
+
+## 2. Resničnostna tabela
+
+Pri treh spremenljivkah je $2^3=8$ vrstic, **vedno v tem vrstnem redu** (kot na kolokviju):
+$p$: ⊤⊤⊤⊤⊥⊥⊥⊥ · $q$: ⊤⊤⊥⊥⊤⊤⊥⊥ · $r$: ⊤⊥⊤⊥⊤⊥⊤⊥
+
+Postopek: za vsak podizraz svoj stolpec, od znotraj navzven.
+
+**Zgled.** $V(p,q,r) = (p\Rightarrow q)\Rightarrow r$
+
+| $p$ | $q$ | $r$ | $p\Rightarrow q$ | $V$ |
+|---|---|---|---|---|
+| ⊤ | ⊤ | ⊤ | ⊤ | ⊤ |
+| ⊤ | ⊤ | ⊥ | ⊤ | ⊥ |
+| ⊤ | ⊥ | ⊤ | ⊥ | ⊤ |
+| ⊤ | ⊥ | ⊥ | ⊥ | ⊤ |
+| ⊥ | ⊤ | ⊤ | ⊤ | ⊤ |
+| ⊥ | ⊤ | ⊥ | ⊤ | ⊥ |
+| ⊥ | ⊥ | ⊤ | ⊤ | ⊤ |
+| ⊥ | ⊥ | ⊥ | ⊤ | ⊥ |
+
+---
+
+## 3. Iz tabele v formulo
+
+### 3a. Normalni obliki (vedno delujeta, a sta dolgi)
+- **DNO** (disjunktivna): vzemi vrstice z **⊤**. Vsaka vrstica postane konjunkcija: $p$, če je $p=\top$, sicer $\neg p$. Vse poveži z $\vee$.
+- **KNO** (konjunktivna): vzemi vrstice z **⊥**. Vsaka vrstica postane disjunkcija **nasprotnih** literalov: $\neg p$, če je $p=\top$, sicer $p$. Vse poveži z $\wedge$.
+
+**Zgled** (tabela zgoraj): vrstice z ⊥ so $(\top,\top,\bot)$, $(\bot,\top,\bot)$, $(\bot,\bot,\bot)$.
+KNO: $(\neg p\vee\neg q\vee r)\wedge(p\vee\neg q\vee r)\wedge(p\vee q\vee r)$.
+
+Zakaj deluje KNO: disjunkcija $\neg p\vee\neg q\vee r$ je ⊥ **natanko** v vrstici $p=\top,q=\top,r=\bot$. Konjunkcija vseh takih je torej ⊥ natanko v vrsticah z ⊥.
+
+### 3b. Trik za 2 veznika: razdeli tabelo po eni spremenljivki
+Zgornje 4 vrstice imajo $p=\top$, spodnje 4 $p=\bot$. Vsaka polovica je funkcija samo od $q,r$. Prepoznaj jo s to tabelo (vrstice $qr$ = ⊤⊤, ⊤⊥, ⊥⊤, ⊥⊥):
+
+| stolpec | funkcija | stolpec | funkcija |
+|---|---|---|---|
+| ⊤⊤⊤⊤ | $\top$ | ⊥⊥⊥⊥ | $\bot$ |
+| ⊤⊥⊥⊥ | $q\wedge r$ | ⊤⊤⊤⊥ | $q\vee r$ |
+| ⊤⊥⊥⊤ | $q\Leftrightarrow r$ | ⊤⊥⊤⊤ | $q\Rightarrow r$ |
+| ⊤⊤⊥⊤ | $r\Rightarrow q$ | ⊤⊤⊥⊥ | $q$ |
+| ⊤⊥⊤⊥ | $r$ | ⊥⊥⊤⊤ | $\neg q$ |
+
+Potem sestavi obe polovici:
+
+| zgoraj ($p=\top$) | spodaj ($p=\bot$) | formula |
+|---|---|---|
+| $X$ | $\top$ | $p\Rightarrow X$ |
+| $\top$ | $X$ | $p\vee X$ |
+| $X$ | $\bot$ | $p\wedge X$ |
+| $X\wedge Y$ | $Y$ | $Y\wedge(p\Rightarrow X)$ |
+
+Zakaj: $p\Rightarrow X$ je pri $p=\top$ enako $X$, pri $p=\bot$ pa $\top$. Enako preveriš ostale.
+
+**Zgled.** Tabela ⊤⊤⊤⊥ ⊥⊥⊥⊥. Zgoraj ⊤⊤⊤⊥ = $q\vee r$, spodaj vse ⊥. Torej $V=p\wedge(q\vee r)$: dva veznika. ✓
+
+**Če po $p$ ne gre**, razdeli po $q$ (vrstice 1,2,5,6 imajo $q=\top$; vrstice 3,4,7,8 imajo $q=\bot$) ali po $r$ (lihe vrstice $r=\top$, sode $r=\bot$). **Na koncu vedno preveri vseh 8 vrstic.**
+
+---
+
+## 4. Tavtologije
+
+**Tavtologija** je izjava, ki je ⊤ v **vsaki** vrstici. Tri metode:
+
+1. **Tabela**: zanesljiva, a počasna (8 vrstic).
+2. **Iskanje protiprimera** (najhitrejše za implikacije): predpostavi, da je izjava ⊥, in sklepaj nazaj. Implikacija $A\Rightarrow B$ je ⊥ le, če $A=\top$ in $B=\bot$. Če prideš do protislovja, je tavtologija. Če ne, si našel protiprimer.
+3. **Poenostavljanje** s pravili ([[Plonk listek#Pravila Boolove algebre]]): $p\Rightarrow q=\neg p\vee q$, De Morgan, …
+
+**Zgled (metoda 2).** Ali je $p\wedge(p\Rightarrow q)\Rightarrow q$ tavtologija?
+Recimo, da je ⊥. Potem $q=\bot$ in $p\wedge(p\Rightarrow q)=\top$, torej $p=\top$ in $p\Rightarrow q=\top$. Ampak $\top\Rightarrow\bot=\bot$. Protislovje, torej **je tavtologija**.
+
+**Zgled (metoda 3).** $(\neg p\Rightarrow q\vee r)$: ker $\neg p\Rightarrow X = \neg\neg p\vee X = p\vee X$, je to $p\vee q\vee r$.
+
+---
+
+## 5. Polni nabori (kratko)
+Nabor veznikov je **poln**, če z njim izraziš vsak veznik. $\{\neg,\wedge\}$, $\{\neg,\vee\}$, $\{\neg,\Rightarrow\}$ so polni.
+Da pokažeš, da je nabor $\{V,\neg\}$ poln: **izrazi z njim $\Rightarrow$** (ali $\wedge$ ali $\vee$). Pogost trik: najprej sestavi konstanto $\top$ (npr. $V(p,p,p)$, če je to vedno ⊤), nato jo vstavi v $V$.
+
+---
+
+## Naloge (80 min)
+
+Najprej poskusi sam, nato preveri v [[Lekcija 1 - rešitve]]. Vsako napako zapiši v [[Dnevnik napak]].
+
+1. Sestavi resničnostno tabelo za $V(p,q,r)=\neg p\vee(p\Leftrightarrow q)\Rightarrow r$. Nato zapiši KNO. *(kolokvij 2018, n2 a–b)*
+2. Za $V$ iz 1. naloge: ali je $V(u,v,u\Rightarrow v)$ tavtologija? Namig: najprej poenostavi $\neg p\vee(p\Leftrightarrow q)$. *(2018, n2 c)*
+3. Tabela $V$: ⊤⊥⊥⊤ ⊤⊤⊤⊤ (vrstice v običajnem vrstnem redu). Izrazi z dvema veznikoma. *(2020, n1 a)*
+4. Za $V$ iz 3. naloge dokaži, da je $\{V,\neg\}$ poln nabor. *(2020, n1 b)*
+5. Tabela $V$: ⊤⊥⊥⊥ ⊤⊥⊤⊥. Izrazi z dvema veznikoma in pokaži $V(p,q,q)\Leftrightarrow q$. *(2021, n1)*
+6. Tabela $V$: ⊤⊥⊤⊤ ⊥⊥⊤⊤. Izrazi čim krajše. Namig: po $p$ ne gre lepo, poskusi po $q$. *(vaje 2.8)*
+7. Ali je $(p\Leftrightarrow\neg q)\Leftrightarrow\neg(p\Leftrightarrow q)$ tavtologija? *(2017, n2)*
+8. Ali je $(\neg p\Rightarrow q\vee r)\Leftrightarrow(\neg q\Rightarrow(\neg r\Rightarrow p))$ tavtologija? *(2022, n1)*
+9. Zdaj reši **[[Diagnostika]] 1 in 2**.
