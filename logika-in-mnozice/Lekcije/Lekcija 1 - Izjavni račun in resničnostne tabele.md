@@ -108,7 +108,7 @@ Zakaj: $p\Rightarrow X$ je pri $p=\top$ enako $X$, pri $p=\bot$ pa $\top$. Enako
 **Tavtologija** je izjava, ki je ⊤ v **vsaki** vrstici. Tri metode:
 
 1. **Tabela**: zanesljiva, a počasna (8 vrstic).
-2. **Iskanje protiprimera** (najhitrejše za implikacije): predpostavi, da je izjava ⊥, in sklepaj nazaj. Implikacija $A\Rightarrow B$ je ⊥ le, če $A=\top$ in $B=\bot$. Če prideš do protislovja, je tavtologija. Če ne, si našel protiprimer.
+2. **Iskanje protiprimera** (najhitrejše za implikacije): predpostavi, da je izjava ⊥, in sklepaj nazaj. Implikacija $A\Rightarrow B$ je ⊥ le, če $A=\top$ in $B=\bot$. Če prideš do protislovja, je tavtologija. Če ne, imaš protiprimer.
 3. **Poenostavljanje** s pravili ([[Plonk listek#Pravila Boolove algebre]]): $p\Rightarrow q=\neg p\vee q$, De Morgan, …
 
 **Zgled (metoda 2).** Ali je $p\wedge(p\Rightarrow q)\Rightarrow q$ tavtologija?
@@ -126,7 +126,7 @@ Da pokažeš, da je nabor $\{V,\neg\}$ poln: **izrazi z njim $\Rightarrow$** (al
 
 ## Naloge (80 min)
 
-Najprej poskusi sam, nato preveri v [[Lekcija 1 - rešitve]]. Vsako napako zapiši v [[Dnevnik napak]].
+Najprej poskusi brez pomoči, nato preveri v [[Lekcija 1 - rešitve]]. Vsako napako zapiši v [[Dnevnik napak]].
 
 1. Sestavi resničnostno tabelo za $V(p,q,r)=\neg p\vee(p\Leftrightarrow q)\Rightarrow r$. Nato zapiši KNO. *(kolokvij 2018, n2 a–b)*
 2. Za $V$ iz 1. naloge: ali je $V(u,v,u\Rightarrow v)$ tavtologija? Namig: najprej poenostavi $\neg p\vee(p\Leftrightarrow q)$. *(2018, n2 c)*
