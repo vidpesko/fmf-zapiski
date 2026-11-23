@@ -5,7 +5,7 @@ kolokvij: 2026-12-01
 ---
 # Plan do 1. kolokvija (torek, 1. 12. 2026)
 
-Predpostavka: **~2 h na delavnik, ~3–4 h ob vikendu**. Ko poveš svoje realne ure, plan prilagodim.
+Časovni okvir: **~3 h na dan** (dogovor 23. 11.), skupaj ~24 h. Razdeli na dva bloka (npr. 1 h zjutraj + 2 h zvečer).
 
 **Izhodišče (23. 11.):** diagnostika = 0/6, torej se snov učimo **od začetka**. Vsak dan dobiš **lekcijo** v mapi `Lekcije/` (razlaga + rešeni zgledi + naloge iz starih kolokvijev, rešitve v `_rešitve/`). Prioriteta so tipi A, B, C (~75 točk), D in E samo osnove.
 
