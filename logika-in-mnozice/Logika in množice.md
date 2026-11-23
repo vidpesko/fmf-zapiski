@@ -4,6 +4,8 @@ tags: [lmn, index]
 ---
 # Logika in množice
 
+← [[README|Kazalo vseh predmetov]]
+
 **1. kolokvij: torek, 1. 12. 2026** (120 min, 4 naloge × 25 točk)
 
 - [[Plan]]: plan po dnevih
