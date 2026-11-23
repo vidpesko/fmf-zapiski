@@ -4,9 +4,12 @@ tags: [lmn, index]
 ---
 # Logika in množice
 
+← [[README|Kazalo vseh predmetov]]
+
 **1. kolokvij: torek, 1. 12. 2026** (120 min, 4 naloge × 25 točk)
 
 - [[Plan]]: plan po dnevih
+- `Lekcije/`: dnevne lekcije (začni z [[Lekcija 1 - Izjavni račun in resničnostne tabele]])
 - [[Diagnostika]]: začetni test
 - [[Plonk listek]]: definicije, recepti, triki
 - [[Dnevnik napak]]

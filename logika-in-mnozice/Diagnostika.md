@@ -62,4 +62,4 @@ b) Dokaži, da za vsako množico $A$ velja $\bigcup\mathcal P(A)=A$.
 
 ---
 
-Ko končaš: pošlji fotografije / izvoz iz Goodnotes v nit in zraven za vsako nalogo napiši, koliko minut si porabil.
+Ko končaš: pošlji fotografije / izvoz iz Goodnotes v nit in zraven za vsako nalogo napiši, koliko minut je vzela.

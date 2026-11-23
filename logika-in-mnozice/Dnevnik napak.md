@@ -8,7 +8,7 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 
 | Datum | Naloga | Tip | Napaka | Zakaj | Pravilo za naprej |
 |---|---|---|---|---|---|
-| | | | | | |
+| 23. 11. | Diagnostika 1–6 | vsi | nobena naloga ni bila začeta | snov še ni bila predelana | učimo se od začetka po lekcijah |
 
 ## Ponavljajoči se vzorci
 _(izpolnimo, ko se nabere nekaj napak)_
