@@ -132,15 +132,26 @@ Zakaj: $p\Rightarrow X$ je pri $p=\top$ enako $X$, pri $p=\bot$ pa $\top$. Enako
 **Zgled (metoda 2).** Ali je $p\wedge(p\Rightarrow q)\Rightarrow q$ tavtologija?
 Recimo, da je ⊥. Potem $q=\bot$ in $p\wedge(p\Rightarrow q)=\top$, torej $p=\top$ in $p\Rightarrow q=\top$. Ampak $\top\Rightarrow\bot=\bot$. Protislovje, torej **je tavtologija**.
 
-**Zgled (metoda 3).** Ista izjava $p\wedge(p\Rightarrow q)\Rightarrow q$. Poenostavljaj **celo izjavo**, dokler ne dobiš $\top$:
+**Metoda 3 se konča na enega od dveh načinov:**
+- dobiš $\top$ → **tavtologija**;
+- obtičiš pri nečem, kar ni $\top$ → poišči vrstico, kjer je to ⊥ → **protiprimer, ni tavtologija**.
+
+**Zgled (metoda 3, ni tavtologija).** Ali je $\neg p\Rightarrow q\vee r$ tavtologija?
+1. Oklepaji: $\neg p\Rightarrow(q\vee r)$.
+2. $X\Rightarrow Y=\neg X\vee Y$: $\ \neg\neg p\vee(q\vee r)$.
+3. $\neg\neg p = p$: $\ p\vee q\vee r$.
+4. To ni $\top$. Disjunkcija je ⊥ le, ko so vsi deli ⊥: $p=q=r=\bot$.
+5. Preverimo v prvotni izjavi: $\neg\bot\Rightarrow(\bot\vee\bot) = \top\Rightarrow\bot=\bot$. ✓
+
+**Ni tavtologija**, protiprimer je $p=q=r=\bot$.
+
+**Zgled (metoda 3, tavtologija).** Ista izjava kot pri metodi 2, $p\wedge(p\Rightarrow q)\Rightarrow q$:
 1. $X\Rightarrow Y = \neg X\vee Y$: $\ \neg\bigl(p\wedge(\neg p\vee q)\bigr)\vee q$
 2. distributivnost: $p\wedge(\neg p\vee q) = (p\wedge\neg p)\vee(p\wedge q) = \bot\vee(p\wedge q) = p\wedge q$, torej $\neg(p\wedge q)\vee q$
 3. De Morgan: $\neg p\vee\neg q\vee q$
 4. $\neg q\vee q=\top$, torej $\neg p\vee\top = \top$. **Tavtologija.** ∎
 
-Če se poenostavljanje ustavi pri nečem, kar ni $\top$, poišči vrstico, v kateri je to ⊥: to je protiprimer.
-
-**Ekvivalenca $A\Leftrightarrow B$:** poenostavi $A$ in $B$ **vsako posebej**. Če dobiš isto formulo, imata v vsaki vrstici isto vrednost, zato je $A\Leftrightarrow B$ tavtologija. Npr. $\neg p\Rightarrow q\vee r = \neg\neg p\vee(q\vee r) = p\vee q\vee r$ (uporabno pri 8. nalogi).
+**Ekvivalenca $A\Leftrightarrow B$:** poenostavi $A$ in $B$ **vsako posebej**. Če dobiš isto formulo, imata v vsaki vrstici isto vrednost, zato je $A\Leftrightarrow B$ tavtologija. Npr. pri 8. nalogi: $\neg p\Rightarrow q\vee r$ se poenostavi v $p\vee q\vee r$ (zgled zgoraj).
 
 ---
 
