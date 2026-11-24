@@ -70,8 +70,26 @@ Postopek: za vsak podizraz svoj stolpec, od znotraj navzven.
 - **DNO** (disjunktivna): vzemi vrstice z **⊤**. Vsaka vrstica postane konjunkcija: $p$, če je $p=\top$, sicer $\neg p$. Vse poveži z $\vee$.
 - **KNO** (konjunktivna): vzemi vrstice z **⊥**. Vsaka vrstica postane disjunkcija **nasprotnih** literalov: $\neg p$, če je $p=\top$, sicer $p$. Vse poveži z $\wedge$.
 
-**Zgled** (tabela zgoraj): vrstice z ⊥ so $(\top,\top,\bot)$, $(\bot,\top,\bot)$, $(\bot,\bot,\bot)$.
+**Zakaj deluje DNO:** konjunkcija za eno vrstico je ⊤ **natanko v tej vrstici** (npr. $p\wedge\neg q$ je ⊤ le pri $p=\top,q=\bot$). Disjunkcija vseh takih je torej ⊤ natanko v vrsticah z ⊤.
+
+**Zgled DNO (2 spremenljivki).**
+
+| $p$ | $q$ | $V$ |
+|---|---|---|
+| ⊤ | ⊤ | **⊤** |
+| ⊤ | ⊥ | ⊥ |
+| ⊥ | ⊤ | ⊥ |
+| ⊥ | ⊥ | **⊤** |
+
+Vrstica 1 → $p\wedge q$, vrstica 4 → $\neg p\wedge\neg q$. DNO: $(p\wedge q)\vee(\neg p\wedge\neg q)$ (to je $p\Leftrightarrow q$).
+
+**Zgled DNO (tabela zgoraj, $V=(p\Rightarrow q)\Rightarrow r$):** vrstice z ⊤ so 1, 3, 4, 5, 7:
+$(p\wedge q\wedge r)\vee(p\wedge\neg q\wedge r)\vee(p\wedge\neg q\wedge\neg r)\vee(\neg p\wedge q\wedge r)\vee(\neg p\wedge\neg q\wedge r)$.
+
+**Zgled KNO** (ista tabela): vrstice z ⊥ so $(\top,\top,\bot)$, $(\bot,\top,\bot)$, $(\bot,\bot,\bot)$.
 KNO: $(\neg p\vee\neg q\vee r)\wedge(p\vee\neg q\vee r)\wedge(p\vee q\vee r)$.
+
+Izberi obliko z **manj vrsticami** (tu KNO: 3 oklepaji namesto 5). Za »2 veznika« ne pomaga nobena, uporabi trik 3b.
 
 Zakaj deluje KNO: disjunkcija $\neg p\vee\neg q\vee r$ je ⊥ **natanko** v vrstici $p=\top,q=\top,r=\bot$. Konjunkcija vseh takih je torej ⊥ natanko v vrsticah z ⊥.
 
