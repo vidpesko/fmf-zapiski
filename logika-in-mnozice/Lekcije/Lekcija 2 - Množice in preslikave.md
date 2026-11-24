@@ -93,7 +93,43 @@ Robni primeri (pomembni!):
 - $2^A$: preslikava $A\to2$ vsakemu $x$ pove »da« ali »ne«, kar je isto kot izbrati podmnožico $A$.
 
 ### Zakaj »aritmetika«
-Za končne množice: $|A\times B| = |A|\cdot|B|$, $|A+B|=|A|+|B|$, $|B^A| = |B|^{|A|}$, $|1|=1$, $|2|=2$. Zato $A^2$ »izgleda kot« $A\times A$. Natančno to bomo jutri povedali z **izomorfizmi**.
+Množice $A\times B$, $A+B$, $B^A$, $1$, $2$ so poimenovane po računskih operacijah, ker se **število elementov** obnaša natanko tako. Za končne množice ($|A|$ = število elementov):
+
+| množica | število elementov | zakaj |
+|---|---|---|
+| $A\times B$ | $\lvert A\rvert\cdot\lvert B\rvert$ | za vsak $a$ (izbir $\lvert A\rvert$) izberemo še $b$ (izbir $\lvert B\rvert$) |
+| $A+B$ | $\lvert A\rvert+\lvert B\rvert$ | elementi $\mathrm{in}_1(a)$ in $\mathrm{in}_2(b)$ se nikoli ne prekrivajo |
+| $B^A$ | $\lvert B\rvert^{\lvert A\rvert}$ | preslikava za **vsak** element $A$ izbere eno vrednost iz $B$ |
+| $1$, $2$, $\emptyset$ | $1$, $2$, $0$ | |
+
+**Zgled.** $A=\{a,b,c\}$, $B=\{x,y\}$.
+- $A\times B$: $(a,x),(a,y),(b,x),(b,y),(c,x),(c,y)$, torej $3\cdot2=6$.
+- $A+B$: $\mathrm{in}_1(a),\mathrm{in}_1(b),\mathrm{in}_1(c),\mathrm{in}_2(x),\mathrm{in}_2(y)$, torej $3+2=5$.
+- $B^A$: preslikava $f:A\to B$ je določena s trojico $(f(a),f(b),f(c))$, vsaka komponenta je $x$ ali $y$: $2\cdot2\cdot2=2^3=8$.
+- $A^B$: preslikava $B\to A$ je določena s parom $(f(x),f(y))$: $3^2=9$.
+
+Pozor: v $B^A$ je **domena $A$ v eksponentu**. Število je (velikost kodomene)$^{\text{(velikost domene)}}$.
+
+**Zakaj vsota potrebuje oznaki $\mathrm{in}_1,\mathrm{in}_2$:** pri uniji bi se skupni elementi šteli enkrat ($\{x\}\cup\{x\}=\{x\}$ ima 1 element). V vsoti pa $\{x\}+\{x\}=\{\mathrm{in}_1(x),\mathrm{in}_2(x)\}$ ima 2. Zato vedno $|A+B|=|A|+|B|$.
+
+**Robni primeri** (dobro preveriti, pridejo v dokazih):
+- $|1^A|=1^{|A|}=1$: v $1$ gre **ena sama** preslikava, $x\mapsto()$.
+- $|A^\emptyset|=|A|^0=1$: iz $\emptyset$ gre ena sama preslikava (prazna).
+- $|\emptyset^A|=0^{|A|}=0$, če $A\ne\emptyset$: nimamo kam poslati elementov $A$.
+- $|2^A|=2^{|A|}$: preslikava $A\to2$ za vsak element pove »da/ne«, torej je to **podmnožica** $A$.
+
+**Računska pravila postanejo izomorfizmi.** Vsako pravilo iz srednje šole ima »množično« različico:
+
+| aritmetika | množice (lekcija 3) |
+|---|---|
+| $a\cdot b=b\cdot a$ | $A\times B\cong B\times A$ |
+| $a\cdot1=a$ | $A\times1\cong A$ |
+| $a\cdot(b+c)=a\cdot b+a\cdot c$ | $A\times(B+C)\cong A\times B+A\times C$ |
+| $a^2=a\cdot a$ | $A^2\cong A\times A$ |
+| $c^{a+b}=c^a\cdot c^b$ | $C^{A+B}\cong C^A\times C^B$ |
+| $(c^b)^a=c^{a\cdot b}$ | $(C^B)^A\cong C^{A\times B}$ |
+
+Enak števil elementov **ni dokaz** izomorfizma (za neskončne množice štetje ne pomaga, na kolokviju pa zahtevajo predpis $f$ in $g$). Je pa odlična **kontrola**: preden začneš z nalogo tipa B, preštej obe strani za majhne množice (npr. $|A|=2$, $|B|=3$). Če se števili ne ujemata, si narobe prebral nalogo. Štetje ti pogosto tudi namigne, kako mora izgledati $f$ (npr. $3^2$ elementov = par vrednosti).
 
 ---
 
