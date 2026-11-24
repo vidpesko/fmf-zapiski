@@ -27,6 +27,8 @@ $V(u,v,u\Rightarrow v)=(u\Rightarrow v)\Rightarrow(u\Rightarrow v)$, kar je obli
 $V(p,q,T)=p\Rightarrow(q\Leftrightarrow\top)=p\Rightarrow q$.
 Torej z $\{V,\neg\}$ izrazimo $\Rightarrow$ in $\neg$, in ker je $\{\neg,\Rightarrow\}$ poln, je poln tudi $\{V,\neg\}$.
 
+$\{V\}$ sam **ni** poln: $V(\top,\top,\top)=\top\Rightarrow(\top\Leftrightarrow\top)=\top$, torej $V$ ohranja ⊤ in $\neg$ ni izrazljiva.
+
 **5.** Zgoraj ⊤⊥⊥⊥ = $q\wedge r$, spodaj ⊤⊥⊤⊥ = $r$. Oblika »$X\wedge Y$ / $Y$« da $V=r\wedge(p\Rightarrow q)$.
 $V(p,q,q)=q\wedge(p\Rightarrow q)$. Če $q=\top$: $\top\wedge\top=\top=q$. Če $q=\bot$: $\bot=q$. Torej $V(p,q,q)\Leftrightarrow q$. (Ali: absorpcija, $q\wedge(\neg p\vee q)=q$.)
 
