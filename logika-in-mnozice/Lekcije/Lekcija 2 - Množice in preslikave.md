@@ -129,7 +129,7 @@ Pozor: v $B^A$ je **domena $A$ v eksponentu**. Število je (velikost kodomene)$^
 | $c^{a+b}=c^a\cdot c^b$ | $C^{A+B}\cong C^A\times C^B$ |
 | $(c^b)^a=c^{a\cdot b}$ | $(C^B)^A\cong C^{A\times B}$ |
 
-Enak števil elementov **ni dokaz** izomorfizma (za neskončne množice štetje ne pomaga, na kolokviju pa zahtevajo predpis $f$ in $g$). Je pa odlična **kontrola**: preden začneš z nalogo tipa B, preštej obe strani za majhne množice (npr. $|A|=2$, $|B|=3$). Če se števili ne ujemata, si narobe prebral nalogo. Štetje ti pogosto tudi namigne, kako mora izgledati $f$ (npr. $3^2$ elementov = par vrednosti).
+Enako število elementov **ni dokaz** izomorfizma (za neskončne množice štetje ne pomaga, na kolokviju pa zahtevajo predpis $f$ in $g$). Je pa odlična **kontrola**: preden začneš z nalogo tipa B, preštej obe strani za majhne množice (npr. $|A|=2$, $|B|=3$). Če se števili ne ujemata, si narobe prebral nalogo. Štetje ti pogosto tudi namigne, kako mora izgledati $f$ (npr. $3^2$ elementov = par vrednosti).
 
 ---
 
