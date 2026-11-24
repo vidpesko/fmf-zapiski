@@ -155,9 +155,31 @@ Recimo, da je ⊥. Potem $q=\bot$ in $p\wedge(p\Rightarrow q)=\top$, torej $p=\t
 
 ---
 
-## 5. Polni nabori (kratko)
-Nabor veznikov je **poln**, če z njim izraziš vsak veznik. $\{\neg,\wedge\}$, $\{\neg,\vee\}$, $\{\neg,\Rightarrow\}$ so polni.
-Da pokažeš, da je nabor $\{V,\neg\}$ poln: **izrazi z njim $\Rightarrow$** (ali $\wedge$ ali $\vee$). Pogost trik: najprej sestavi konstanto $\top$ (npr. $V(p,p,p)$, če je to vedno ⊤), nato jo vstavi v $V$.
+## 5. Polni nabori
+
+Na kolokvijih po 2017 le enkrat (2020, 10 točk), v starejših pogosto. Učbenik: pogl. 5.4.
+
+**Nabor** je izbor veznikov. Nabor je **poln**, če z njim sestaviš **vsako** resničnostno tabelo.
+
+**Zakaj je $\{\neg,\wedge,\vee\}$ poln:** DNO (razdelek 3a) sestavi vsako tabelo samo z $\neg,\wedge,\vee$. (Tabela samih ⊥: $p\wedge\neg p$.)
+
+**Manjši polni nabori** (en veznik izrazimo z ostalimi):
+- $\{\neg,\wedge\}$, ker $p\vee q=\neg(\neg p\wedge\neg q)$
+- $\{\neg,\vee\}$, ker $p\wedge q=\neg(\neg p\vee\neg q)$
+- $\{\neg,\Rightarrow\}$, ker $p\vee q=\neg p\Rightarrow q$
+- $\{\uparrow\}$ (NAND), ker $\neg p=p\uparrow p$ in $p\wedge q=(p\uparrow q)\uparrow(p\uparrow q)$
+
+**Dokaz, da nabor JE poln:** z njegovimi vezniki izrazi $\neg$ in še enega od $\wedge,\vee,\Rightarrow$. Potem imaš znan poln nabor.
+Triki: vstavi isto spremenljivko večkrat ($V(p,p,p)$, $V(p,q,q)$); najprej sestavi konstanto $\top$ ali $\bot$ in jo vstavi.
+
+**Dokaz, da nabor NI poln:** najdi lastnost, ki jo ohranjajo vsi vezniki nabora, $\neg$ pa ne.
+- **Ohranja $\top$**: $V(\top,\dots,\top)=\top$. Imajo jo $\wedge,\vee,\Rightarrow,\Leftrightarrow$. Vsaka formula iz takih veznikov je ⊤, ko so vse spremenljivke ⊤. Ker je $\neg\top=\bot$, $\neg$ ni izrazljiva. Torej $\{\wedge,\vee\}$, $\{\Rightarrow\}$, $\{\wedge,\vee,\Rightarrow,\Leftrightarrow\}$ niso polni.
+- **Ohranja $\bot$**: $V(\bot,\dots,\bot)=\bot$. Imata jo npr. $\wedge,\vee$.
+
+**Zgled (kolokvij 2015, n3).** $I(p,q,r)=(p\Rightarrow q)\vee(p\Rightarrow r)=\neg p\vee q\vee r$.
+- $\{I,\neg\}$: $I(p,q,q)=\neg p\vee q=p\Rightarrow q$. Imamo $\Rightarrow$ in $\neg$: **poln**.
+- $\{I,\bot\}$: $I(p,\bot,\bot)=\neg p$ in $I(p,q,q)=p\Rightarrow q$: **poln**.
+- $\{I\}$: $I(\top,\top,\top)=\top$, torej $I$ ohranja ⊤ in $\neg$ ni izrazljiva: **ni poln**.
 
 ---
 
@@ -168,7 +190,7 @@ Najprej poskusi brez pomoči, nato preveri v [[Lekcija 1 - rešitve]]. Vsako nap
 1. Sestavi resničnostno tabelo za $V(p,q,r)=\neg p\vee(p\Leftrightarrow q)\Rightarrow r$. Nato zapiši KNO. *(kolokvij 2018, n2 a–b)*
 2. Za $V$ iz 1. naloge: ali je $V(u,v,u\Rightarrow v)$ tavtologija? Namig: najprej poenostavi $\neg p\vee(p\Leftrightarrow q)$. *(2018, n2 c)*
 3. Tabela $V$: ⊤⊥⊥⊤ ⊤⊤⊤⊤ (vrstice v običajnem vrstnem redu). Izrazi z dvema veznikoma. *(2020, n1 a)*
-4. Za $V$ iz 3. naloge dokaži, da je $\{V,\neg\}$ poln nabor. *(2020, n1 b)*
+4. Za $V$ iz 3. naloge dokaži, da je $\{V,\neg\}$ poln nabor. Ali je $\{V\}$ poln? *(2020, n1 b)*
 5. Tabela $V$: ⊤⊥⊥⊥ ⊤⊥⊤⊥. Izrazi z dvema veznikoma in pokaži $V(p,q,q)\Leftrightarrow q$. *(2021, n1)*
 6. Tabela $V$: ⊤⊥⊤⊤ ⊥⊥⊤⊤. Izrazi čim krajše. Namig: po $p$ ne gre lepo, poskusi po $q$. *(vaje 2.8)*
 7. Ali je $(p\Leftrightarrow\neg q)\Leftrightarrow\neg(p\Leftrightarrow q)$ tavtologija? *(2017, n2)*
