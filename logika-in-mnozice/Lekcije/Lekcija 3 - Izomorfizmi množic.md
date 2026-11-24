@@ -12,7 +12,7 @@ učbenik: pogl. 2.5–2.6
 Čas: ~3 h (45 min branje, 2 h naloge). Vir: `lmn.pdf`, pogl. 2.5–2.6. Rešitve: [[Lekcija 3 - rešitve]] in uradne `LMN-vaje-1-rešitve.pdf`.
 Predznanje: [[Lekcija 2 - Množice in preslikave]] ($A\times B$, $A+B$, $B^A$, ekstenzionalnost).
 
-**Ponovitev (15 min, na začetku):** iz lekcije 2 reši 7. in 8. nalogo še enkrat. Iz lekcije 1 eno tabelo (6. naloga).
+**Ponovitev (15 min, na začetku):** iz lekcije 2 reši 9. in 10. nalogo še enkrat. Iz lekcije 1 eno tabelo (6. naloga).
 
 ---
 
