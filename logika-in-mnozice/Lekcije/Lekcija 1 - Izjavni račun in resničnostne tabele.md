@@ -70,8 +70,26 @@ Postopek: za vsak podizraz svoj stolpec, od znotraj navzven.
 - **DNO** (disjunktivna): vzemi vrstice z **⊤**. Vsaka vrstica postane konjunkcija: $p$, če je $p=\top$, sicer $\neg p$. Vse poveži z $\vee$.
 - **KNO** (konjunktivna): vzemi vrstice z **⊥**. Vsaka vrstica postane disjunkcija **nasprotnih** literalov: $\neg p$, če je $p=\top$, sicer $p$. Vse poveži z $\wedge$.
 
-**Zgled** (tabela zgoraj): vrstice z ⊥ so $(\top,\top,\bot)$, $(\bot,\top,\bot)$, $(\bot,\bot,\bot)$.
+**Zakaj deluje DNO:** konjunkcija za eno vrstico je ⊤ **natanko v tej vrstici** (npr. $p\wedge\neg q$ je ⊤ le pri $p=\top,q=\bot$). Disjunkcija vseh takih je torej ⊤ natanko v vrsticah z ⊤.
+
+**Zgled DNO (2 spremenljivki).**
+
+| $p$ | $q$ | $V$ |
+|---|---|---|
+| ⊤ | ⊤ | **⊤** |
+| ⊤ | ⊥ | ⊥ |
+| ⊥ | ⊤ | ⊥ |
+| ⊥ | ⊥ | **⊤** |
+
+Vrstica 1 → $p\wedge q$, vrstica 4 → $\neg p\wedge\neg q$. DNO: $(p\wedge q)\vee(\neg p\wedge\neg q)$ (to je $p\Leftrightarrow q$).
+
+**Zgled DNO (tabela zgoraj, $V=(p\Rightarrow q)\Rightarrow r$):** vrstice z ⊤ so 1, 3, 4, 5, 7:
+$(p\wedge q\wedge r)\vee(p\wedge\neg q\wedge r)\vee(p\wedge\neg q\wedge\neg r)\vee(\neg p\wedge q\wedge r)\vee(\neg p\wedge\neg q\wedge r)$.
+
+**Zgled KNO** (ista tabela): vrstice z ⊥ so $(\top,\top,\bot)$, $(\bot,\top,\bot)$, $(\bot,\bot,\bot)$.
 KNO: $(\neg p\vee\neg q\vee r)\wedge(p\vee\neg q\vee r)\wedge(p\vee q\vee r)$.
+
+Izberi obliko z **manj vrsticami** (tu KNO: 3 oklepaji namesto 5). Za »2 veznika« ne pomaga nobena, uporabi trik 3b.
 
 Zakaj deluje KNO: disjunkcija $\neg p\vee\neg q\vee r$ je ⊥ **natanko** v vrstici $p=\top,q=\top,r=\bot$. Konjunkcija vseh takih je torej ⊥ natanko v vrsticah z ⊥.
 
@@ -114,7 +132,15 @@ Zakaj: $p\Rightarrow X$ je pri $p=\top$ enako $X$, pri $p=\bot$ pa $\top$. Enako
 **Zgled (metoda 2).** Ali je $p\wedge(p\Rightarrow q)\Rightarrow q$ tavtologija?
 Recimo, da je ⊥. Potem $q=\bot$ in $p\wedge(p\Rightarrow q)=\top$, torej $p=\top$ in $p\Rightarrow q=\top$. Ampak $\top\Rightarrow\bot=\bot$. Protislovje, torej **je tavtologija**.
 
-**Zgled (metoda 3).** $(\neg p\Rightarrow q\vee r)$: ker $\neg p\Rightarrow X = \neg\neg p\vee X = p\vee X$, je to $p\vee q\vee r$.
+**Zgled (metoda 3).** Ista izjava $p\wedge(p\Rightarrow q)\Rightarrow q$. Poenostavljaj **celo izjavo**, dokler ne dobiš $\top$:
+1. $X\Rightarrow Y = \neg X\vee Y$: $\ \neg\bigl(p\wedge(\neg p\vee q)\bigr)\vee q$
+2. distributivnost: $p\wedge(\neg p\vee q) = (p\wedge\neg p)\vee(p\wedge q) = \bot\vee(p\wedge q) = p\wedge q$, torej $\neg(p\wedge q)\vee q$
+3. De Morgan: $\neg p\vee\neg q\vee q$
+4. $\neg q\vee q=\top$, torej $\neg p\vee\top = \top$. **Tavtologija.** ∎
+
+Če se poenostavljanje ustavi pri nečem, kar ni $\top$, poišči vrstico, v kateri je to ⊥: to je protiprimer.
+
+**Ekvivalenca $A\Leftrightarrow B$:** poenostavi $A$ in $B$ **vsako posebej**. Če dobiš isto formulo, imata v vsaki vrstici isto vrednost, zato je $A\Leftrightarrow B$ tavtologija. Npr. $\neg p\Rightarrow q\vee r = \neg\neg p\vee(q\vee r) = p\vee q\vee r$ (uporabno pri 8. nalogi).
 
 ---
 
