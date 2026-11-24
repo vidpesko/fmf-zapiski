@@ -116,13 +116,43 @@ Tri poti: (1) tabela; (2) poenostavljanje z [[#Pravila Boolove algebre]]; (3) **
 - **Ni poln**: najdi lastnost, ki jo ohranjajo vsi vezniki nabora: ohranja $\top$ ($V(\top,\dots,\top)=\top$), ohranja $\bot$, monotonost, … Potem $\neg$ ni izrazljiva.
 
 ### Pravila Boolove algebre
-- $p\Rightarrow q = \neg p\vee q = \neg q\Rightarrow\neg p$ · $\neg(p\Rightarrow q) = p\wedge\neg q$
-- De Morgan: $\neg(p\wedge q)=\neg p\vee\neg q$, $\neg(p\vee q)=\neg p\wedge\neg q$
-- Absorpcija: $p\wedge(p\vee q)=p$, $p\vee(p\wedge q)=p$ · distributivnost v obe smeri
-- $(p\wedge q)\Rightarrow r = p\Rightarrow(q\Rightarrow r)$ · $(p\vee q)\Rightarrow r = (p\Rightarrow r)\wedge(q\Rightarrow r)$ · $p\Rightarrow q\wedge r = (p\Rightarrow q)\wedge(p\Rightarrow r)$
-- $p\Leftrightarrow q = (p\Rightarrow q)\wedge(q\Rightarrow p)$ · $(p\Leftrightarrow\top)=p$ · $(p\Leftrightarrow\bot)=\neg p$
-- $\top\Rightarrow q = q$ · $p\Rightarrow\bot=\neg p$ · $\bot\Rightarrow q=\top$ · $p\Rightarrow\top=\top$
-- Kvantifikatorji: $\forall$ se razdeli čez $\wedge$, $\exists$ čez $\vee$; $(\exists x.\phi(x))\Rightarrow\psi \iff \forall x.(\phi(x)\Rightarrow\psi)$; $\forall x\in\emptyset.\phi = \top$, $\exists x\in\emptyset.\phi=\bot$.
+**Implikacija**
+- $p\Rightarrow q = \neg p\vee q$
+- $p\Rightarrow q = \neg q\Rightarrow\neg p$ (kontrapozicija)
+- $\neg(p\Rightarrow q) = p\wedge\neg q$
+
+**De Morgan**
+- $\neg(p\wedge q)=\neg p\vee\neg q$
+- $\neg(p\vee q)=\neg p\wedge\neg q$
+
+**Absorpcija in distributivnost**
+- $p\wedge(p\vee q)=p$
+- $p\vee(p\wedge q)=p$
+- $p\wedge(q\vee r)=(p\wedge q)\vee(p\wedge r)$
+- $p\vee(q\wedge r)=(p\vee q)\wedge(p\vee r)$
+
+**Implikacija z $\wedge$ in $\vee$**
+- $(p\wedge q)\Rightarrow r = p\Rightarrow(q\Rightarrow r)$
+- $(p\vee q)\Rightarrow r = (p\Rightarrow r)\wedge(q\Rightarrow r)$
+- $p\Rightarrow q\wedge r = (p\Rightarrow q)\wedge(p\Rightarrow r)$
+
+**Ekvivalenca**
+- $p\Leftrightarrow q = (p\Rightarrow q)\wedge(q\Rightarrow p)$
+- $(p\Leftrightarrow\top)=p$
+- $(p\Leftrightarrow\bot)=\neg p$
+
+**Konstante v implikaciji**
+- $\top\Rightarrow q = q$
+- $p\Rightarrow\bot=\neg p$
+- $\bot\Rightarrow q=\top$
+- $p\Rightarrow\top=\top$
+
+**Kvantifikatorji**
+- $\forall x.(\phi\wedge\psi) \iff (\forall x.\phi)\wedge(\forall x.\psi)$
+- $\exists x.(\phi\vee\psi) \iff (\exists x.\phi)\vee(\exists x.\psi)$
+- $(\exists x.\phi(x))\Rightarrow\psi \iff \forall x.(\phi(x)\Rightarrow\psi)$
+- $\forall x\in\emptyset.\phi = \top$
+- $\exists x\in\emptyset.\phi=\bot$
 
 ---
 
