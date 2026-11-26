@@ -9,7 +9,7 @@ učbenik: pogl. 2.5–2.6
 
 **Cilj:** naloga »Dokažite $X\cong Y$ tako, da podate izomorfizem in dokažete, da je res izomorfizem« (tip B, 20–30 točk, 8 od 9 zadnjih kolokvijev). Po tej lekciji znaš to narediti po receptu.
 
-Čas: ~3 h (45 min branje, 2 h naloge). Vir: `lmn.pdf`, pogl. 2.5–2.6. Rešitve: [[Lekcija 3 - rešitve]] in uradne `LMN-vaje-1-rešitve.pdf`.
+Čas: ~3 h (45 min branje, 2 h naloge). Vir: `lmn.pdf`, pogl. 2.5–2.6. Rešitve: [[Lekcija 3 - rešitve]].
 Predznanje: [[Lekcija 2 - Množice in preslikave]] ($A\times B$, $A+B$, $B^A$, ekstenzionalnost).
 
 **Ponovitev (15 min, na začetku):** iz lekcije 2 reši 9. in 10. nalogo še enkrat. Iz lekcije 1 eno tabelo (6. naloga).
@@ -118,19 +118,41 @@ $f(h):=(h(\top),h(\bot))$, $g(a,a') := (\top\mapsto a,\ \bot\mapsto a')$.
 
 Napake zapiši v [[Dnevnik napak]].
 
-**Iz vaj 1** (rešitve v `LMN-vaje-1-rešitve.pdf`):
-1. Vaje 1.9 (a–d): ali je preslikava izomorfizem?
-2. Vaje 1.8 (c) $1+\mathbb N\cong\mathbb N$ in (d) $\mathbb N+\mathbb N\cong\mathbb Z$.
-3. Vaje 1.11 (a), (d), (e), (f), (g), (h). Pri (g) primerjaj z zgledom 4.
-4. Vaje 1.12.
+**Iz vaj 1** (rešitve v [[Lekcija 3 - rešitve]]):
+
+1. *(vaje 1.8)* Preveri, da velja:
+   - a) $\mathbb R\cong\mathbb R$; zapiši dva različna avtomorfizma (izomorfizma $\mathbb R\to\mathbb R$).
+   - b) $\mathbb R\cong(0,1)$.
+   - c) $1+\mathbb N\cong\mathbb N$.
+   - d) $\mathbb N+\mathbb N\cong\mathbb Z$.
+2. *(vaje 1.9)* Ali je dana preslikava izomorfizem? Odgovor utemelji.
+   - a) $\mathbb R\to\mathbb R$, $x\mapsto x+x$
+   - b) $\mathbb R\to\mathbb R$, $x\mapsto x-x$
+   - c) $\mathbb R\times\mathbb R\to\mathbb R\times\mathbb R$, $(x,y)\mapsto(x+y,\ x-y)$
+   - d) $\mathbb Z\times\mathbb Z\to\mathbb Z\times\mathbb Z$, $(x,y)\mapsto(x+y,\ x-y)$
+3. *(vaje 1.10, težja, neobvezno)* Poišči izomorfizem med:
+   - a) množico strogo naraščajočih zaporedij realnih števil in množico zaporedij pozitivnih realnih števil,
+   - b) premico in krožnico brez ene točke.
+4. *(vaje 1.11)* Naj bodo $A,B,C$ množice. Preveri (vsakič predpis $f$, predpis $g$, oba preizkusa):
+   - a) $A+B\cong B+A$
+   - b) $(A+B)+C\cong A+(B+C)$
+   - c) $A\times(B+C)\cong A\times B+A\times C$ *(zgled 2: reši brez gledanja)*
+   - d) $A^1\cong A$ *(zgled 3)*
+   - e) $A^2\cong A\times A$, kjer je $2=\{\bot,\top\}$ *(zgled 5)*
+   - f) $A^\emptyset\cong1$
+   - g) $C^{A+B}\cong C^A\times C^B$ *(zgled 4)*
+   - h) $(B\times C)^A\cong B^A\times C^A$
+5. *(vaje 1.12)* Naj bo $f:A\to B$ izomorfizem. Preveri, da sta izomorfizma tudi preslikavi
+   $$A^C\to B^C,\ g\mapsto f\circ g\qquad\text{in}\qquad C^B\to C^A,\ h\mapsto h\circ f.$$
+   Namig: inverz $f^{-1}$ obstaja; uporabi asociativnost kompozicije.
 
 **Stari kolokviji** (rešitve v [[Lekcija 3 - rešitve]]). Tako kot na kolokviju: predpis $f$, predpis $g$, oba preizkusa.
 
-5. *(2017, n1)* $A^{1+B}\cong A^B\times A$.
-6. *(2018, n1)* $A\times(A+1)\cong A^2+A$, kjer $2=\{\top,\bot\}$.
-7. *(2019, n1)* Naj bo $s:\mathbb N\to\mathbb N$, $s(n)=n+1$, ter
+6. *(2017, n1)* $A^{1+B}\cong A^B\times A$.
+7. *(2018, n1)* $A\times(A+1)\cong A^2+A$, kjer $2=\{\top,\bot\}$.
+8. *(2019, n1)* Naj bo $s:\mathbb N\to\mathbb N$, $s(n)=n+1$, ter
    $f:\mathbb R^{\mathbb N}\to\mathbb R\times\mathbb R^{\mathbb N}$, $f(a) := (a(0),\ a\circ s)$,
    $g:\mathbb R\times\mathbb R^{\mathbb N}\to\mathbb R^{\mathbb N}$, $g(x,b) := \bigl(n\mapsto x$ če $n=0$, $b(n-1)$ če $n>0\bigr)$.
    Preveri, da je $f$ izomorfizem z inverzom $g$.
-8. *(2022, n3, težja)* Naj bo $Y\subseteq X$. $(X+Y)\times(X\setminus Y)\cong(X\times X)\setminus(Y\times Y)$.
+9. *(2022, n3, težja)* Naj bo $Y\subseteq X$. $(X+Y)\times(X\setminus Y)\cong(X\times X)\setminus(Y\times Y)$.
    Namig: pri $g$ razdeli primere po tem, ali je druga komponenta v $Y$.
