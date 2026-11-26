@@ -22,8 +22,8 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 ### Lekcije
 1. [[Lekcija 1 - Izjavni račun in resničnostne tabele]] (pon 23. 11.)
 2. [[Lekcija 2 - Množice in preslikave]] (tor 24. 11.)
-3. [[Lekcija 3 - Izomorfizmi množic]] (sre 25. 11.)
-4. Lekcija 4: Simbolni zapis in kvantifikatorji (čet 26. 11.)
+3. [[Lekcija 3 - Izomorfizmi množic]] (čet 26. 11.)
+4. [[Lekcija 4 - Simbolni zapis in kvantifikatorji]] (čet 26. 11.)
 5. Lekcija 5: Dokazi s pravili sklepanja (pet 27. 11.)
 6. Lekcija 6: Potenčne množice in družine (sob 28. 11.)
 
@@ -41,6 +41,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 - [[Lekcija 1 - rešitve]]
 - [[Lekcija 2 - rešitve]]
 - [[Lekcija 3 - rešitve]]
+- [[Lekcija 4 - rešitve]]
 
 ---
 
