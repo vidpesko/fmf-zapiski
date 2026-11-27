@@ -79,8 +79,8 @@ $$g(\mathrm{in}_1(a,b)) := (a,\mathrm{in}_1(b)),\qquad g(\mathrm{in}_2(a,c)) := 
 
 ### Zgled 3: $A^1\cong A$ (eksponent, ekstenzionalnost)
 $f: A^1\to A$, $f(h) := h(())$. $g: A\to A^1$, $g(a) := (t\mapsto a)$.
-- $f\circ g$: naj bo $a\in A$. $f(g(a)) = (t\mapsto a)(()) = a$. ✓
-- $g\circ f$: naj bo $h\in A^1$. $g(f(h)) = (t\mapsto h(()))$. Je to enako $h$? **Ekstenzionalnost:** $1$ ima en sam element $()$, in $(t\mapsto h(()))(()) = h(())$. Torej $g(f(h))=h$. ✓
+- $f\circ g$: naj bo $a\in A$. $f(g(a)) = f(t\mapsto a) = (t\mapsto a)(()) = a$. ✓ (najprej razvij $g$, nato $f$ z $h=(t\mapsto a)$, nato izračunaj)
+- $g\circ f$: naj bo $h\in A^1$. $g(f(h)) = g(h(())) = (t\mapsto h(()))$. Je to enako $h$? **Ekstenzionalnost:** $1$ ima en sam element $()$, in $(t\mapsto h(()))(()) = h(())$. Torej $g(f(h))=h$. ✓
 
 ### Zgled 4: $C^{A+B}\cong C^A\times C^B$ (najpomembnejši vzorec)
 Preslikava iz vsote je **par preslikav**: kaj naredi na levem delu in kaj na desnem.
