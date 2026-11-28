@@ -25,7 +25,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 3. [[Lekcija 3 - Izomorfizmi množic]] (sob 28. 11.)
 4. [[Lekcija 4 - Simbolni zapis in kvantifikatorji]] (sob 28. 11.)
 5. [[Lekcija 5 - Dokazi s pravili sklepanja]] (ned 29. 11.)
-6. Lekcija 6: Potenčne množice in družine (ned 29. 11.)
+6. [[Lekcija 6 - Potenčne množice in družine]] (ned 29. 11.)
 
 ### Pregled in ponavljanje
 - [[Plonk listek]]: definicije, recepti, triki
@@ -43,6 +43,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 - [[Lekcija 3 - rešitve]]
 - [[Lekcija 4 - rešitve]]
 - [[Lekcija 5 - rešitve]]
+- [[Lekcija 6 - rešitve]]
 
 ---
 
