@@ -157,17 +157,32 @@ Tri poti: (1) tabela; (2) poenostavljanje z [[#Pravila Boolove algebre]]; (3) **
 ---
 
 ## 5. Podmnožice in potenčne množice
-- $\mathcal P(A)=\{S\mid S\subseteq A\}$; $S\subseteq A\iff\forall x.(x\in S\Rightarrow x\in A)$.
-- Karakteristična preslikava $\chi_S: A\to 2$; $\mathcal P(A)\cong 2^A$.
-- $\bigcup\mathcal P(A)=A$ (dokaz: $\subseteq$ ker je vsak $S\subseteq A$; $\supseteq$ ker $x\in\{x\}\in\mathcal P(A)$, ali $x\in A\in\mathcal P(A)$).
+- $S\in\mathcal P(A)\iff S\subseteq A$
+- $S\subseteq A\iff\forall x.\ (x\in S\Rightarrow x\in A)$
+- $\mathcal P(\emptyset)=\{\emptyset\}$
+- $|\mathcal P(A)|=2^{|A|}$
+- $\mathcal P(A)\cong 2^A$ (karakteristična preslikava $\chi_S(x)=(x\in S)$)
+- $\bigcup\mathcal P(A)=A$ ($\subseteq$: vsak $S\subseteq A$; $\supseteq$: $x\in A\in\mathcal P(A)$)
+- Operacije = vezniki: $\cap\leftrightarrow\wedge$, $\cup\leftrightarrow\vee$, ${}^c\leftrightarrow\neg$, $\oplus\leftrightarrow\veebar$, $\subseteq\leftrightarrow\Rightarrow$
+- Enakost množic: »naj bo $x$«, nato $x\in L\iff x\in D$ (ali dve inkluziji)
 
-### Enačbe z množicami (vaje 2.9)
-1. $L=D$ → $L\oplus D=\emptyset$. 2. Sistem → unija levih strani $=\emptyset$. 3. Zapiši kot unijo presekov. 4. Prevedi v $(X\cap P)\cup(X^c\cap Q)=\emptyset$. 5. Rešitve: $Q\subseteq X\subseteq P^c$; rešljivo $\iff P\cap Q=\emptyset$.
+### Enačbe z množicami (recept po elementih)
+1. Za element: $a=(x\in A)$, …, $\chi=(x\in X)$.
+2. $\chi=\top$: kdaj velja? → $N$ (sme biti v $X$).
+3. $\chi=\bot$: kjer ne velja → $M$ (mora biti v $X$).
+4. Rešitve: $M\subseteq X\subseteq N$.
+5. Rešljivo $\iff M\subseteq N$.
 
 ---
 
 ## 6. Družine množic
-- Družina $A: I\to\mathsf{Set}$, $i\mapsto A_i$.
-- $\bigcup_{i\in I}A_i=\{x\mid\exists i\in I.\ x\in A_i\}$; $\bigcap_{i\in I}A_i=\{x\mid\forall i\in I.\ x\in A_i\}$ (za $I\ne\emptyset$).
-- $\prod_{i\in I}A_i$ = preslikave $c$ z $c(i)\in A_i$ = **funkcije izbire**. $\sum_{i\in I}A_i=\{(i,x)\mid i\in I, x\in A_i\}$.
-- Pri izračunu unij/presekov: »$x$ je v uniji, če je **v vsaj eni**«, »v preseku, če je **v vseh**«. Pazi na odprta/zaprta krajišča in na meje ($t\to0$, $n\to\infty$).
+- Družina $A: I\to\mathsf{Set}$, $i\mapsto A_i$
+- $x\in\bigcup_{i\in I}A_i\iff\exists i\in I.\ x\in A_i$ (v vsaj eni)
+- $x\in\bigcap_{i\in I}A_i\iff\forall i\in I.\ x\in A_i$ (v vseh)
+- $x\in\bigcup\mathcal A\iff\exists S\in\mathcal A.\ x\in S$
+- $\bigcap\emptyset=X$ (znotraj univerzalne $X$)
+- $\sum_{i\in I}A_i=\{(i,x)\mid i\in I,\ x\in A_i\}$
+- $\prod_{i\in I}A_i$ = preslikave $c$ z $c(i)\in A_i$ = **funkcije izbire**
+- $\sum_{i\in I}B=I\times B$
+- $\prod_{i\in I}B=B^I$
+- Izračun unij/presekov: ugani, nato obe smeri; za presek najdi indeks, ki $x$ izloči. Pazi na krajišča.

@@ -20,16 +20,18 @@ Vsak dan: **nova lekcija** + **2–3 naloge iz prejšnjega dne**. Kar zgrešiš,
 | 1 | pon 23. 11. | **[[Lekcija 1 - Izjavni račun in resničnostne tabele]]** (tip A) | — |
 | 2 | tor 24. 11. | **[[Lekcija 2 - Množice in preslikave]]**: **$A\times B$, $A+B$, $B^A$, $1$, $2$** (učbenik pogl. 1, 2.1–2.4) | A: 2 tabeli |
 | 3 | sre 25. 11. | ~~Lekcija 3~~ odpadlo, prestavljeno na četrtek | — |
-| 4 | čet 26. 11. | **[[Lekcija 3 - Izomorfizmi množic]]** (tip B; pogl. 2.5–2.6) + **[[Lekcija 4 - Simbolni zapis in kvantifikatorji]]** (tip E; pogl. 3) | Lekcija 2: 8.–12. naloga, **A po 3 dneh** |
-| 5 | pet 27. 11. | **Lekcija 5: Dokazi s pravili sklepanja** (tip C; pogl. 4) | E: 3 formule, **B po 2 dneh** |
-| 6 | sob 28. 11. | **Lekcija 6: Potenčne množice in družine** (tip D; pogl. 6, vaje 3) + mešani sklop brez oznak | C: 2 dokaza, B: 1 izomorfizem |
-| 7 | ned 29. 11. | **Simulacija 1**: kolokvij **2025** (120 min, na čas) → popravljanje → ciljane vaje na najšibkejši tip | **C po 2 dneh** |
-| 8 | pon 30. 11. | **Simulacija 2**: kolokvij **2024** (120 min) → popravljanje; pregled plonk listka in dnevnika napak. Zvečer nič novega. | **A po 7 dneh** |
+| 4 | čet 26. 11. | Lekcija 3 začeta, nadaljuje se v soboto | — |
+| 5 | pet 27. 11. | odpadlo, prestavljeno na soboto | — |
+| 6 | sob 28. 11. | **[[Lekcija 3 - Izomorfizmi množic]]** (tip B; pogl. 2.5–2.6) + **[[Lekcija 4 - Simbolni zapis in kvantifikatorji]]** (tip E; pogl. 3) | Lekcija 2: 8.–12. naloga, **A po 5 dneh** |
+| 7 | ned 29. 11. | **[[Lekcija 5 - Dokazi s pravili sklepanja]]** (tip C; pogl. 4) + **[[Lekcija 6 - Potenčne množice in družine]]** (tip D; pogl. 6, vaje 3) | E: 3 formule, **B po 1 dnevu** |
+| 8 | pon 30. 11. | **Simulacija**: kolokvij **2025** (120 min, na čas) → popravljanje skupaj → ciljane vaje na najšibkejši tip; pregled plonk listka in dnevnika napak. Zvečer nič novega. | **C po 1 dnevu** |
 | — | **tor 1. 12.** | **KOLOKVIJ** | |
 
 Smer: **Matematika** (pri 4. nalogi rešuj različico »smer MATEMATIKA«).
 
-Rezerva, če kaj ostane: kolokvij 2023 (cel), 2019 n4 (slike, inj./surj.), vaje 2.9 (enačbe z množicami).
+Sprememba 28. 11.: zaradi zamika je ena simulacija namesto dveh, lekciji 5 in 6 sta v nedeljo.
+
+Rezerva, če kaj ostane: kolokvij 2024 (cel, brez merjenja časa), kolokvij 2023 (cel), 2019 n4 (slike, inj./surj.).
 
 ## Dnevnik izvedbe
 | Dan | Opravljeno? | Ure | Opombe |
@@ -37,8 +39,8 @@ Rezerva, če kaj ostane: kolokvij 2023 (cel), 2019 n4 (slike, inj./surj.), vaje 
 | 1 | da | | diagnostika 0/6, začetek lekcije 1 |
 | 2 | da | | lekcija 1 (n1–8) in lekcija 2 (n1–7) |
 | 3 | ne | 0 | prestavljeno na dan 4 |
-| 4 | | | |
-| 5 | | | |
+| 4 | delno | | začetek lekcije 3 |
+| 5 | ne | 0 | prestavljeno na dan 6 |
 | 6 | | | |
 | 7 | | | |
 | 8 | | | |
