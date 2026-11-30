@@ -36,6 +36,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 ### Testi
 - [[Diagnostika]]: začetni test (23. 11.)
 - Simulacija: kolokvij 2025 (pon 30. 11., na čas)
+- [[Poskusni kolokviji]]: 3 poskusni kolokviji z novimi nalogami vseh tipov, po prioriteti
 
 ### Rešitve (odpri šele po reševanju)
 - [[Diagnostika - rešitve]]
@@ -45,6 +46,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 - [[Lekcija 4 - rešitve]]
 - [[Lekcija 5 - rešitve]]
 - [[Lekcija 6 - rešitve]]
+- [[Poskusni kolokviji - rešitve]]
 
 ---
 

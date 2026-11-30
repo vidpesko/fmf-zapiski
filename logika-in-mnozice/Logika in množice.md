@@ -13,6 +13,7 @@ tags: [lmn, index]
 - [[Diagnostika]]: začetni test
 - [[Plonk listek]]: definicije, recepti, triki
 - [[Plonk listek A4.pdf]]: A4 list za kolokvij (2 strani, za tisk)
+- [[Poskusni kolokviji]]: 3 poskusni kolokviji (rešitve: [[Poskusni kolokviji - rešitve]])
 - [[Dnevnik napak]]
 - [[Analiza starih kolokvijev]]
 
