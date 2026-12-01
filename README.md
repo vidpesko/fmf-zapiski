@@ -8,8 +8,8 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 
 | Predmet | Naslednji test | Vstopna stran |
 |---|---|---|
-| Logika in množice | 1. kolokvij, **tor 1. 12. 2026** | [[Logika in množice]] |
-| Analiza | — | _še ni zapiskov_ |
+| Logika in množice | 1. kolokvij opravljen (tor 1. 12. 2026) | [[Logika in množice]] |
+| Analiza | 1. kolokvij, **tor 8. 12. 2026** | [[analiza/Analiza\|Analiza]] |
 | Algebra | — | _še ni zapiskov_ |
 | Proseminar | — | _še ni zapiskov_ |
 
@@ -17,7 +17,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 
 ## Logika in množice (`logika-in-mnozice/`)
 
-**Začni tukaj:** [[Logika in množice]] · [[Plan]]
+**Začni tukaj:** [[Logika in množice]] · [[logika-in-mnozice/Plan|Plan]]
 
 ### Lekcije
 1. [[Lekcija 1 - Izjavni račun in resničnostne tabele]] (pon 23. 11.)
@@ -28,25 +28,46 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 6. [[Lekcija 6 - Potenčne množice in družine]] (ned 29. 11.)
 
 ### Pregled in ponavljanje
-- [[Plonk listek]]: definicije, recepti, triki
+- [[logika-in-mnozice/Plonk listek|Plonk listek]]: definicije, recepti, triki
 - [[Plonk listek A4.pdf]]: A4 list za kolokvij (2 strani, za tisk); vir `Plonk listek A4.html`
-- [[Dnevnik napak]]: napake in pravila, da se ne ponovijo
-- [[Analiza starih kolokvijev]]: kateri tipi nalog pridejo in koliko točk prinesejo
+- [[logika-in-mnozice/Dnevnik napak|Dnevnik napak]]: napake in pravila, da se ne ponovijo
+- [[logika-in-mnozice/Analiza starih kolokvijev|Analiza starih kolokvijev]]: kateri tipi nalog pridejo in koliko točk prinesejo
 
 ### Testi
-- [[Diagnostika]]: začetni test (23. 11.)
+- [[logika-in-mnozice/Diagnostika|Diagnostika]]: začetni test (23. 11.)
 - Simulacija: kolokvij 2025 (pon 30. 11., na čas)
-- [[Poskusni kolokviji]]: 3 poskusni kolokviji z novimi nalogami vseh tipov, po prioriteti
+- [[logika-in-mnozice/Poskusni kolokviji|Poskusni kolokviji]]: 3 poskusni kolokviji z novimi nalogami vseh tipov, po prioriteti
 
 ### Rešitve (odpri šele po reševanju)
-- [[Diagnostika - rešitve]]
-- [[Lekcija 1 - rešitve]]
-- [[Lekcija 2 - rešitve]]
-- [[Lekcija 3 - rešitve]]
-- [[Lekcija 4 - rešitve]]
-- [[Lekcija 5 - rešitve]]
-- [[Lekcija 6 - rešitve]]
-- [[Poskusni kolokviji - rešitve]]
+- [[logika-in-mnozice/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]]
+- [[logika-in-mnozice/_rešitve/Lekcija 1 - rešitve|Lekcija 1 - rešitve]]
+- [[logika-in-mnozice/_rešitve/Lekcija 2 - rešitve|Lekcija 2 - rešitve]]
+- [[logika-in-mnozice/_rešitve/Lekcija 3 - rešitve|Lekcija 3 - rešitve]]
+- [[logika-in-mnozice/_rešitve/Lekcija 4 - rešitve|Lekcija 4 - rešitve]]
+- [[logika-in-mnozice/_rešitve/Lekcija 5 - rešitve|Lekcija 5 - rešitve]]
+- [[logika-in-mnozice/_rešitve/Lekcija 6 - rešitve|Lekcija 6 - rešitve]]
+- [[logika-in-mnozice/_rešitve/Poskusni kolokviji - rešitve|Poskusni kolokviji - rešitve]]
+
+---
+
+## Analiza (`analiza/`)
+
+**Začni tukaj:** [[analiza/Analiza|Analiza]] · [[analiza/Plan|Plan]]
+
+### Lekcije
+_(od sre 2. 12.)_
+
+### Pregled in ponavljanje
+- [[analiza/Plonk listek|Plonk listek]]: definicije, formule, recepti, triki
+- [[analiza/Dnevnik napak|Dnevnik napak]]: napake in pravila, da se ne ponovijo
+- [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]: kateri tipi nalog pridejo in koliko točk prinesejo
+
+### Testi
+- [[analiza/Diagnostika|Diagnostika]]: začetni test (1. 12.)
+- Simulacija: kolokvij 2024/25 (pon 7. 12., na čas)
+
+### Rešitve (odpri šele po reševanju)
+- [[analiza/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]]
 
 ---
 
@@ -55,6 +76,11 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 ```
 fmf-zapiski/
 ├── README.md                      ← to kazalo
+├── analiza/
+│   ├── Analiza.md                 ← vstopna stran predmeta
+│   ├── Plan.md, Plonk listek.md, Dnevnik napak.md, …
+│   ├── Lekcije/
+│   └── _rešitve/
 └── logika-in-mnozice/
     ├── Logika in množice.md       ← vstopna stran predmeta
     ├── Plan.md

@@ -1,0 +1,128 @@
+---
+predmet: Analiza 1
+tags: [analiza, plonk-listek]
+---
+# Plonk listek: Analiza 1 (1. kolokvij)
+
+← [[analiza/Analiza|Analiza]]
+
+Osnova je postavljena vnaprej; vsako lekcijo dopolnimo z recepti in triki, ki jih predelaš.
+
+## 1. Števila, neenačbe, sup/inf (tipa C, F)
+
+**Neenačbe – recept**
+1. Definicijsko območje (koren $\ge0$, imenovalec $\ne0$).
+2. Razbij na primere po predznaku izrazov v $\lvert\cdot\rvert$ in imenovalcu.
+3. Kvadriraš **samo**, ko sta obe strani $\ge0$.
+4. Z imenovalcem množiš samo, ko poznaš njegov predznak (ali množi z $(\text{imenovalec})^2>0$).
+5. Na koncu presek z območjem primera, nato unija primerov.
+
+**Supremum**
+- $M=\sup A$ ⟺ $M$ je zgornja meja **in** za vsak $\varepsilon>0$ obstaja $a\in A$ z $a>M-\varepsilon$.
+- $\max A$ obstaja ⟺ $\sup A\in A$.
+- Aksiom: vsaka neprazna navzgor omejena $A\subset\mathbb R$ ima $\sup$.
+- Za $\{f(n)\}$: zapiši $f(n)=c\pm\frac{\cdot}{\cdot}$ in poglej monotonost.
+
+**Indukcija**
+- Baza $n=1$ (ali $n_0$), korak $n\Rightarrow n+1$: v izrazu za $n+1$ **poišči** izraz za $n$.
+- Deljivost: $a^{n+1}-1=a(a^n-1)+(a-1)$.
+
+**Iracionalnost**
+- $\sqrt n$ je naravno ali iracionalno.
+- Dokaz: predpostavi $=\frac pq$ okrajšano, pripelji do skupnega delitelja.
+- racionalno $\pm$ iracionalno = iracionalno.
+- racionalno ($\ne0$) $\cdot$ iracionalno = iracionalno.
+- vsota/produkt dveh iracionalnih je lahko racionalen.
+
+**Bernoullijeva neenakost**
+
+$(1+x)^n\ge1+nx$ za $x\ge-1$
+
+**Binomska formula**
+
+$(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k$
+
+## 2. Kompleksna števila (tip A)
+
+$z=x+iy=r e^{i\varphi}=r(\cos\varphi+i\sin\varphi)$
+
+$\lvert z\rvert^2=z\bar z=x^2+y^2$
+
+$\operatorname{Re}z=\frac{z+\bar z}{2}$
+
+$\operatorname{Im}z=\frac{z-\bar z}{2i}$
+
+$\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$
+
+$\arg(zw)=\arg z+\arg w$
+
+De Moivre: $(re^{i\varphi})^n=r^ne^{in\varphi}$
+
+Koreni $z^n=Re^{i\theta}$: $z_k=\sqrt[n]R\,e^{i\frac{\theta+2k\pi}{n}}$, $k=0,\dots,n-1$
+
+Rotacija okoli $s$ za kot $\alpha$: $z\mapsto s+e^{i\alpha}(z-s)$
+
+**Množice v $\mathbb C$**
+- $\lvert z-a\rvert=r$: krožnica s središčem $a$.
+- $\lvert z-a\rvert=\lvert z-b\rvert$: simetrala daljice $ab$.
+- $\lvert z-a\rvert+\lvert z-b\rvert=2c$: elipsa z gorišči $a,b$.
+- Enačba z $\lvert z\rvert$ in $\bar z$: piši $z=x+iy$ ali $z=re^{i\varphi}$ in primerjaj absolutni vrednosti ter argumenta.
+
+## 3. Moč množic (tip D)
+
+- $\lvert A\rvert=\lvert B\rvert$ ⟺ obstaja bijekcija $A\to B$.
+- Cantor–Bernstein: injekciji $A\to B$ in $B\to A$ ⟹ $\lvert A\rvert=\lvert B\rvert$.
+- Števne: $\mathbb N,\mathbb Z,\mathbb Q,\mathbb N\times\mathbb N$, števna unija števnih, končne podmnožice $\mathbb N$.
+- Moč $\mathbb R$: $\mathbb R$, vsak interval, $\mathbb R^2$, $\mathbb C$, $\{0,1\}^{\mathbb N}$, $\mathcal P(\mathbb N)$.
+- $(0,1)\to(a,b)$: $x\mapsto a+(b-a)x$.
+- $(0,1)\to(0,\infty)$: $x\mapsto\frac{x}{1-x}$.
+- $(-\frac\pi2,\frac\pi2)\to\mathbb R$: $\tan x$.
+- Hotel: $[0,1)\to(0,1)$, $0\mapsto\frac12$, $\frac1n\mapsto\frac1{n+1}$, ostalo fiksno.
+- $\mathbb N\times\mathbb N\to\mathbb N$: $(m,n)\mapsto2^{m-1}(2n-1)$.
+
+## 4. Limite zaporedij (tip B)
+
+$\lim a_n=a$ ⟺ $\forall\varepsilon>0\ \exists N\ \forall n\ge N:\ \lvert a_n-a\rvert<\varepsilon$
+
+Cauchy: $\forall\varepsilon>0\ \exists N\ \forall m,n\ge N:\ \lvert a_m-a_n\rvert<\varepsilon$ (v $\mathbb R$ ⟺ konvergentno)
+
+Monotono in omejeno ⟹ konvergentno
+
+Omejeno ⟹ ima konvergentno podzaporedje (Bolzano–Weierstrass)
+
+$\left(1+\frac an\right)^n\to e^a$
+
+$\sqrt[n]{a}\to1$ za $a>0$
+
+$\sqrt[n]{n}\to1$
+
+$\frac{n^k}{a^n}\to0$ za $a>1$
+
+$\frac{a^n}{n!}\to0$
+
+$\frac{a_{n+1}}{a_n}\to q$ ⟹ $\sqrt[n]{a_n}\to q$
+
+$\lvert q\rvert<1$ ⟹ $q^n\to0$
+
+**Triki**
+- Razlika korenov: pomnoži s konjugiranim izrazom.
+- Vsota $n$ členov: sendvič (najmanjši člen $\cdot n$ ≤ vsota ≤ največji člen $\cdot n$).
+- $\sqrt[n]{a^n+b^n}$: sendvič z $\max(a,b)$.
+- Stekališča: razdeli na podzaporedja po ostanku $n$ (npr. sodi/lihi).
+- $\limsup$ = največje stekališče, $\liminf$ = najmanjše.
+
+## 5. Rekurzivna zaporedja (tipa E, G)
+
+**$a_{n+1}=f(a_n)$ – recept**
+1. Kandidati za limito: $a=f(a)$.
+2. Pajkova skica (graf $f$ in $y=x$) pokaže, kam gre zaporedje.
+3. Z indukcijo omejenost (med $a_1$ in kandidatom).
+4. Monotonost: predznak $a_{n+1}-a_n=f(a_n)-a_n$.
+5. Monotono + omejeno ⟹ konvergira; limita je kandidat v pravem intervalu.
+6. Če $f$ pada: podzaporedji $a_{2n}$ in $a_{2n+1}$ sta monotoni.
+
+**Linearna rekurzija** $a_{n+2}=pa_{n+1}+qa_n$
+- Karakteristična enačba $\lambda^2=p\lambda+q$.
+- Različna korena: $a_n=A\lambda_1^n+B\lambda_2^n$.
+- Dvojni koren: $a_n=(A+Bn)\lambda^n$.
+- $A,B$ iz začetnih členov.
