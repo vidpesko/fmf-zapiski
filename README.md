@@ -29,12 +29,14 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 
 ### Pregled in ponavljanje
 - [[Plonk listek]]: definicije, recepti, triki
+- [[Plonk listek A4.pdf]]: A4 list za kolokvij (2 strani, za tisk); vir `Plonk listek A4.html`
 - [[Dnevnik napak]]: napake in pravila, da se ne ponovijo
 - [[Analiza starih kolokvijev]]: kateri tipi nalog pridejo in koliko točk prinesejo
 
 ### Testi
 - [[Diagnostika]]: začetni test (23. 11.)
 - Simulacija: kolokvij 2025 (pon 30. 11., na čas)
+- [[Poskusni kolokviji]]: 3 poskusni kolokviji z novimi nalogami vseh tipov, po prioriteti
 
 ### Rešitve (odpri šele po reševanju)
 - [[Diagnostika - rešitve]]
@@ -44,6 +46,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 - [[Lekcija 4 - rešitve]]
 - [[Lekcija 5 - rešitve]]
 - [[Lekcija 6 - rešitve]]
+- [[Poskusni kolokviji - rešitve]]
 
 ---
 
@@ -56,6 +59,7 @@ fmf-zapiski/
     ├── Logika in množice.md       ← vstopna stran predmeta
     ├── Plan.md
     ├── Plonk listek.md
+    ├── Plonk listek A4.pdf (+ .html vir)
     ├── Dnevnik napak.md
     ├── Analiza starih kolokvijev.md
     ├── Diagnostika.md

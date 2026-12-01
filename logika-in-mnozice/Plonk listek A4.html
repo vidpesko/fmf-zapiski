@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<title>LMN plonk listek A4</title>
+<style>
+  @page { size: A4; margin: 6mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", "DejaVu Sans", sans-serif;
+    font-size: 7.05pt; line-height: 1.22; color: #111;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page { width: 198mm; height: 284.5mm; overflow: hidden; page-break-after: always; display: flex; flex-direction: column; }
+  .page:last-child { page-break-after: auto; }
+  .cols { column-count: 3; column-gap: 2.2mm; column-fill: auto; height: 277mm; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.2pt solid #111; margin-bottom: 1.2mm; padding-bottom: 0.4mm; }
+  .top b { font-size: 9pt; }
+  .top span { font-size: 6.4pt; }
+  .box { break-inside: avoid; border: 0.9pt solid var(--c); border-radius: 1.4mm; margin: 0 0 1.4mm 0; padding: 0.7mm 1.1mm 0.9mm; background: var(--bg); }
+  .box > h2 { margin: -0.7mm -1.1mm 0.6mm; padding: 0.35mm 1.1mm; font-size: 7.4pt; color: #fff; background: var(--c); border-radius: 1mm 1mm 0 0; letter-spacing: .02em; }
+  .box > h2 small { font-weight: 500; font-size: 6.2pt; opacity: .95; }
+  h3 { break-after: avoid; margin: 0.8mm 0 0.2mm; font-size: 6.8pt; color: var(--c); border-bottom: 0.4pt solid var(--c); }
+  .split { break-inside: auto; }
+  .A { --c: #1d4ed8; --bg: #eff4ff; }
+  .E { --c: #7c3aed; --bg: #f5f0ff; }
+  .C { --c: #047857; --bg: #ecfdf5; }
+  .B { --c: #b45309; --bg: #fff7ea; }
+  .D { --c: #be123c; --bg: #fff0f3; }
+  .X { --c: #111; --bg: #f4f4f4; }
+  ul, ol { margin: 0.1mm 0 0.3mm; padding-left: 3mm; }
+  li { margin: 0; }
+  p { margin: 0.2mm 0; }
+  .f { display: block; padding-left: 1.2mm; }
+  table { border-collapse: collapse; width: 100%; margin: 0.3mm 0; }
+  td, th { border: 0.4pt solid #9aa; padding: 0.1mm 0.6mm; vertical-align: top; }
+  th { background: rgba(0,0,0,.06); font-weight: 700; text-align: left; }
+  .warn { color: #b91c1c; font-weight: 700; }
+    .proof { break-inside: avoid; font-family: "DejaVu Sans", sans-serif; font-size: 6.2pt; background: #fff; border-left: 1.2pt solid var(--c); padding: 0.3mm 0.8mm; margin: 0.4mm 0; }
+  sub, sup { font-size: 70%; line-height: 0; }
+  b { font-weight: 700; }
+  .k { font-weight: 700; color: var(--c); }
+  .two { column-count: 2; column-gap: 2mm; }
+  .two .f { break-inside: avoid; }
+  .dj { font-family: "DejaVu Sans", sans-serif; font-size: 95%; }
+  .tag { display: inline-block; font-weight: 700; color: #fff; background: var(--c); border-radius: 0.6mm; padding: 0 0.6mm; font-size: 6pt; }
+</style>
+</head>
+<body>
+
+<!-- ======================= STRAN 1 ======================= -->
+<div class="page">
+<div class="top"><b>LMN · 1. kolokvij · plonk listek (1/2)</b><span>120 min · 4 × 25 t · N1 tabela/tavtologija (A) · N2 izomorfizem (B) · N3 dokaz (C) · N4 družine/podmnožice (D) ali simbolni zapis (E)</span></div>
+<div class="cols">
+
+<div class="box A"><h2>A · Izjavni račun <small>prioriteta, tabela → formula</small></h2>
+<p><b>Prioriteta:</b> ¬ &gt; ∧ &gt; ∨ &gt; ⇒ &gt; ⇔ &gt; ∀,∃. ∧,∨ združujeta levo, <b>⇒ desno</b>: p⇒q⇒r = p⇒(q⇒r).</p>
+<p><b>⇒ je ⊥ samo pri ⊤⇒⊥.</b> ⇔ je ⊤, ko sta enaki. ⊻ (xor) ⊤, ko sta različni. p↑q = ¬(p∧q), p↓q = ¬(p∨q).</p>
+<h3>Trik: razdeli tabelo po p (zgoraj p=⊤, spodaj p=⊥)</h3>
+<p>Vsaka polovica = 4 vrstice v q,r (vrstni red qr: ⊤⊤, ⊤⊥, ⊥⊤, ⊥⊥):</p>
+<table>
+<tr><td>⊤⊤⊤⊤ → ⊤</td><td>⊥⊥⊥⊥ → ⊥</td></tr>
+<tr><td>⊤⊥⊥⊥ → q∧r</td><td>⊤⊤⊤⊥ → q∨r</td></tr>
+<tr><td>⊤⊥⊥⊤ → q⇔r</td><td>⊥⊤⊤⊥ → ¬(q⇔r)</td></tr>
+<tr><td>⊤⊤⊥⊥ → q</td><td>⊤⊥⊤⊥ → r</td></tr>
+<tr><td>⊤⊥⊤⊤ → q⇒r</td><td>⊤⊤⊥⊤ → r⇒q</td></tr>
+<tr><td>⊥⊥⊤⊤ → ¬q</td><td>⊥⊤⊥⊤ → ¬r</td></tr>
+<tr><td>⊥⊤⊤⊤ → ¬(q∧r)</td><td>⊥⊥⊥⊤ → ¬(q∨r)</td></tr>
+</table>
+<table>
+<tr><th>zgoraj (p=⊤)</th><th>spodaj (p=⊥)</th><th>rezultat</th></tr>
+<tr><td>X</td><td>⊤</td><td>p ⇒ X</td></tr>
+<tr><td>⊤</td><td>X</td><td>p ∨ X</td></tr>
+<tr><td>X</td><td>⊥</td><td>p ∧ X</td></tr>
+<tr><td>⊥</td><td>X</td><td>¬p ∧ X</td></tr>
+<tr><td>X</td><td>¬X</td><td>p ⇔ X</td></tr>
+<tr><td>X∧Y</td><td>Y</td><td>Y ∧ (p ⇒ X)</td></tr>
+<tr><td>X∨Y</td><td>Y</td><td>Y ∨ (p ∧ X)</td></tr>
+</table>
+<p>Primera: 2021 r∧(p⇒q) · 2020 p⇒(q⇔r). Ne gre po p → poskusi q ali r. <b>Na koncu preveri vseh 8 vrstic.</b></p>
+<h3>DNO / KNO</h3>
+<p><b>DNO:</b> vsaka ⊤ vrstica → konjunkcija literalov, vse z ∨.</p>
+<p><b>KNO:</b> vsaka ⊥ vrstica → disjunkcija <b>negiranih</b> literalov (p=⊤,q=⊥,r=⊤ → ¬p∨q∨¬r), vse z ∧.</p>
+<h3>Tavtologija</h3>
+<ol><li>Tabela (8 vrstic).</li><li>Poenostavi s pravili Boolove algebre.</li>
+<li><b>Iskanje protiprimera:</b> predpostavi, da je izjava ⊥, sledi vrednostim nazaj. ⇒ = ⊥ ⟹ levo ⊤ <b>in</b> desno ⊥. Protislovje → tavtologija.</li></ol>
+<p class="warn">Pri vstavljanju v V(…) vsak argument v oklepaj! Pri X⇒Y=⊥ preveri OBA: X=⊤ in Y=⊥. Protiprimer vstavi v prvotno izjavo.</p>
+<p class="warn">Pri A⇔B: vse vrstice z A=⊥ in vse z B=⊥ morajo biti iste (obe strani!).</p>
+<h3>Polni nabori</h3>
+<p>Polni: {¬,∧}, {¬,∨}, {¬,⇒}, {↑}, {↓}. <b>Poln</b> → izrazi ¬ in ∧ (ali ¬,∨). <b>Ni poln</b> → lastnost, ki jo ohranjajo vsi vezniki: ohranja ⊤ (V(⊤,…,⊤)=⊤), ohranja ⊥, monotonost, … ¬ je ne ohranja.</p>
+<p class="f">¬p = p↑p · p∧q = (p↑q)↑(p↑q) · p∨q = (p↑p)↑(q↑q)</p>
+<p class="f">¬p = p⇒⊥ · p∨q = ¬p⇒q · p∧q = ¬(p⇒¬q)</p>
+</div>
+
+<div class="box A"><h2>Pravila Boolove algebre</h2>
+<div class="two">
+<span class="f">p⇒q = ¬p∨q</span>
+<span class="f">p⇒q = ¬q⇒¬p (kontrapozicija)</span>
+<span class="f">¬(p⇒q) = p∧¬q</span>
+<span class="f">¬(p∧q) = ¬p∨¬q</span>
+<span class="f">¬(p∨q) = ¬p∧¬q</span>
+<span class="f">p∧(p∨q) = p</span>
+<span class="f">p∨(p∧q) = p</span>
+<span class="f">p∧(q∨r) = (p∧q)∨(p∧r)</span>
+<span class="f">p∨(q∧r) = (p∨q)∧(p∨r)</span>
+<span class="f">(p∧q)⇒r = p⇒(q⇒r)</span>
+<span class="f">(p∨q)⇒r = (p⇒r)∧(q⇒r)</span>
+<span class="f">p⇒(q∧r) = (p⇒q)∧(p⇒r)</span>
+<span class="f">p⇒(q∨r) = (p∧¬q)⇒r</span>
+<span class="f">p⇔q = (p⇒q)∧(q⇒p)</span>
+<span class="f">p⇔q = (p∧q)∨(¬p∧¬q)</span>
+<span class="f">¬(p⇔q) = p⇔¬q = p⊻q</span>
+<span class="f">(p⇔⊤) = p</span>
+<span class="f">(p⇔⊥) = ¬p</span>
+<span class="f">⊤⇒q = q</span>
+<span class="f">p⇒⊥ = ¬p</span>
+<span class="f">⊥⇒q = ⊤</span>
+<span class="f">p⇒⊤ = ⊤</span>
+<span class="f">p⇒p = ⊤</span>
+<span class="f">p∨¬p = ⊤ (izključeno tretje)</span>
+<span class="f">p∧¬p = ⊥</span>
+<span class="f">¬¬p = p</span>
+</div>
+<h3>Kvantifikatorji</h3>
+<span class="f">∀x.(φ∧ψ) ⟺ (∀x.φ) ∧ (∀x.ψ)</span>
+<span class="f">∃x.(φ∨ψ) ⟺ (∃x.φ) ∨ (∃x.ψ)</span>
+<span class="f">∃x.(φ∧ψ) ⇒ (∃x.φ) ∧ (∃x.ψ), obrat NE velja</span>
+<span class="f">(∀x.φ) ∨ (∀x.ψ) ⇒ ∀x.(φ∨ψ), obrat NE velja</span>
+<span class="f">(∃x.φ(x)) ⇒ ψ ⟺ ∀x.(φ(x) ⇒ ψ) (x ni v ψ)</span>
+<span class="f">∀x∈∅.φ = ⊤ · ∃x∈∅.φ = ⊥</span>
+<span class="f">∀x∀y = ∀y∀x · ∃x∃y = ∃y∃x · ∀x∃y ≠ ∃y∀x</span>
+</div>
+
+<div class="box E"><h2>E · Simbolni zapis in kvantifikatorji</h2>
+<p><b>Kvantifikator seže čim dlje desno:</b> ∀x∈S. φ⇒ψ = ∀x∈S.(φ⇒ψ). <b>Pika</b> = »tak, da« (po ∃) / »velja« (po ∀). Vse za piko je znotraj.</p>
+<p><span class="k">Vsak A je B</span> → ∀x. A(x) <b>⇒</b> B(x). <span class="k">Nek A je B</span> → ∃x. A(x) <b>∧</b> B(x).</p>
+<table>
+<tr><td>n je popoln kvadrat</td><td>∃k∈ℕ. n = k²</td></tr>
+<tr><td>a deli b</td><td>∃k∈ℕ. b = k·a</td></tr>
+<tr><td>noben φ nima ψ</td><td>¬∃x. φ(x)∧ψ(x) = ∀x. φ(x)⇒¬ψ(x)</td></tr>
+<tr><td>ni vsak φ tudi ψ</td><td>¬∀x. φ⇒ψ = ∃x. φ∧¬ψ</td></tr>
+<tr><td>vsaj dva</td><td>∃x,y. <b>x≠y</b> ∧ φ(x) ∧ φ(y)</td></tr>
+<tr><td>največ en</td><td>∀x,y. φ(x)∧φ(y) ⇒ x=y</td></tr>
+<tr><td>natanko en (∃!)</td><td>∃x. φ(x) ∧ ∀y. φ(y) ⇒ y=x</td></tr>
+<tr><td>od nekega člena naprej</td><td>∃m∈ℕ. ∀n≥m. φ(aₙ)</td></tr>
+<tr><td>neskončno mnogo členov</td><td>∀m∈ℕ. ∃n≥m. φ(aₙ)</td></tr>
+<tr><td>za dovolj velike x</td><td>∃a∈ℝ. ∀x≥a. φ(x)</td></tr>
+<tr><td>f navzgor omejena</td><td>∃M∈ℝ. ∀x∈ℝ. f(x) ≤ M</td></tr>
+<tr><td>skozi 2 različni točki premica</td><td>∀x,y∈T. x≠y ⇒ ∃p∈P. x∈p ∧ y∈p</td></tr>
+</table>
+<h3>Resnično ali ne? → igra</h3>
+<ul>
+<li><b>∃x: jaz izberem</b> (priča). Za DA zadošča ena dobra priča.</li>
+<li><b>∀x: nasprotnik izbere</b> (najslabši zame). Za NE zadošča en protiprimer (= nasprotnikove poteze).</li>
+<li>Priča je lahko odvisna <b>samo od prej izbranih</b> spremenljivk. ∀x∃y (y odvisen od x) ≠ ∃y∀x (en y za vse).</li>
+<li>φ⇒ψ je resnična, če je φ neresnična.</li>
+</ul>
+<p>2014: ∃x∀y∃z. x=y·z → DA, x=0 (nasprotnik bi izbral y=0, zato mora biti x=0), z=0.</p>
+<p class="warn">Past: ∃x∈ℝ. x≠0 ⇒ … je VEDNO ⊤ (x=0). ∀x∈ℝ. x≠0 ∧ … je VEDNO ⊥ (x=0).</p>
+<h3>Negacija (¬ porini navznoter)</h3>
+<span class="f">¬∀x.φ = ∃x.¬φ</span>
+<span class="f">¬∃x.φ = ∀x.¬φ</span>
+<span class="f">¬(φ⇒ψ) = φ∧¬ψ</span>
+<p><b>»a nima vsakega rad«</b> = ¬∀b. R(a,b) = ∃b. ¬R(a,b) (vsaj enega nima rad). <b>»a nima nikogar rad«</b> = ∀b. ¬R(a,b). Ni isto!</p>
+<p class="warn">Pasti: ∀ s pogojem z ∧ / ∃ s pogojem z ⇒ · »vsaj dva« brez x≠y · kvantificirana dana spremenljivka · isto ime za dve vezani spremenljivki. Negativne točke: odgovori le s pričo/protiprimerom.</p>
+</div>
+
+<div class="box C split"><h2>C · Dokaz s pravili sklepanja <small>(N3)</small></h2>
+<table>
+<tr><th></th><th>vpeljava (kako DOKAŽEM cilj)</th><th>uporaba (kako UPORABIM v kontekstu)</th></tr>
+<tr><td>φ∧ψ</td><td>dokaži φ, nato ψ</td><td>velja φ in velja ψ</td></tr>
+<tr><td>φ∨ψ</td><td>dokaži enega</td><td><b>primera</b>: iz φ dokaži cilj, iz ψ dokaži isti cilj</td></tr>
+<tr><td>φ⇒ψ</td><td>Predpostavimo φ. Dokažimo ψ.</td><td>dokaži φ ⟹ dobiš ψ (ψ ni treba dokazati)</td></tr>
+<tr><td>¬φ</td><td>Predpostavimo φ. Dokažimo ⊥.</td><td>φ in ¬φ ⟹ ⊥</td></tr>
+<tr><td>φ⇔ψ</td><td>dva ločena dokaza: (⇒) in (⇐)</td><td>dobiš obe implikaciji</td></tr>
+<tr><td>⊤ / ⊥</td><td>⊤ velja trivialno</td><td>iz ⊥ sledi karkoli</td></tr>
+<tr><td>∀x∈A.φ</td><td><b>Naj bo x∈A</b> (sveže ime). Dokaži φ(x).</td><td>vstavi element, ki ga ŽE imaš: »Zaradi (k) in (m) velja φ(t)«</td></tr>
+<tr><td>∃x∈A.φ</td><td><b>Podamo x := t</b>; dokaži t∈A in φ(t)</td><td>odpri TAKOJ: »Iz (k) dobimo x∈A in φ(x)« (sveže ime)</td></tr>
+<tr><td>LEM</td><td colspan="2">q∨¬q velja vedno → primera. Uporabi, ko cilja ne moreš doseči neposredno (npr. cilj je ∨).</td></tr>
+</table>
+<h3>Recept</h3>
+<ol>
+<li>Postavi oklepaje (kvantifikator seže čim dlje!). Zapiši <b>cilj</b> in <b>kontekst</b>.</li>
+<li>Razstavi <b>najbolj zunanji</b> simbol cilja (vpeljava). Glavni ⇒ → Predpostavimo levo stran.</li>
+<li>∃ v kontekstu odpri takoj. ∃ v cilju pusti za konec (rabiš pričo).</li>
+<li>Ko se cilj ne da več razstaviti: uporabi kontekst (∀ vstavi, ⇒ dokaži levo, ∨ primera).</li>
+<li>Oštevilči vrstice, sklicuj se: »Zaradi (3) in (5) velja …«. Zapri: »Torej velja … (vpeljava ⇒, (2)–(6)).«</li>
+</ol>
+<p><b>Predikat:</b> enomestni Q: A→2, dvomestni P: A×A→2. Obravnavaj kot neprozorno izjavo.</p>
+<p><b>Koristno:</b> ∀a.(p(a) ⇒ ψ) ⟺ (∃a.p(a)) ⇒ ψ. ∀a,b.(p(a)⇒q(b)): najprej »Naj bosta a,b∈X«, šele nato Predpostavimo p(a).</p>
+<h3>Vzorci</h3>
+<div class="proof">
+<b>⇔:</b> (⇒) (1) Predpostavimo levo. Cilj: desno … (5) Torej velja smer (⇒).<br>
+(⇐) (6) Predpostavimo desno. Cilj: levo … (11) Torej velja (⇐). Z obema smerema velja ⇔.<br>
+Številči naprej (ne resetiraj). V (⇐) se NE sklicuj na vrstice iz (⇒).
+</div>
+<div class="proof">
+<b>∨ v kontekstu:</b> (5) Zaradi (4) obravnavamo dva primera:<br>
+• Primer 1: predpostavimo φ. … cilj velja.<br>
+• Primer 2: predpostavimo ψ. Zaradi (3) in ψ velja ⊥, iz ⊥ sledi cilj.<br>
+(6) V obeh primerih velja cilj.
+</div>
+<div class="proof">
+<b>2020:</b> (∀x,y∈A. P(x,y)∨Q(x)) ⇒ ∀a∈A.(¬Q(a)⇒P(a,a))<br>
+(1) Predp. ∀x,y… (2) Naj bo a∈A (3) Predp. ¬Q(a)<br>
+(4) Zaradi (1),(2) (x:=a, y:=a) velja P(a,a)∨Q(a)<br>
+(5) Primer P(a,a): cilj. Primer Q(a): s (3) ⊥ → P(a,a).
+</div>
+<div class="proof">
+<b>Element brez znanja o A:</b> v A+1 vedno obstaja <b>in₂(())</b> (A je lahko prazna!).<br>
+2021: f∈B<sup>A+1</sup> → c := f(in₂(())) ∈ B → zaradi ∀b.P(b) velja P(c) → Podamo x := c.<br>
+2019 (⇒): b := f(in₂(())) ∈ A → Podamo z := b, ⊤ trivialno.<br>
+2019 (⇐): imamo z∈A. Podamo f(in₁(a)) := a, f(in₂(())) := z. Naj bo a∈A; po def. f(in₁(a)) = a.
+</div>
+<div class="proof">
+<b>2017:</b> ((∃x.p(x)) ⇒ (∀x.q(x))) ⇒ ∀a,b∈X.(p(a)⇒q(b))<br>
+(1) Predp. levo (2) Naj bosta a,b∈X (3) Predp. p(a) (4) Zaradi (2),(3) ∃x.p(x) (priča a)<br>
+(5) Zaradi (1),(4) ∀x.q(x) (6) Zaradi (5),(2) q(b). Zapri ⇒, ∀, ⇒.
+</div>
+<div class="proof">
+<b>LEM (2018, zgled):</b> cilj (∃y.φ(y)) ∨ (∀z.ϑ(z)): q := ∃y.φ(y); primer q → levi disjunkt; primer ¬q → ∀y.¬φ(y), uporabi to. ¬(p∧¬q) ⇒ (p⇒q): primera q / ¬q; »predp. q, dokaži q« ni krožno.
+</div>
+<p class="warn">Pasti: »Naj bo x:=b« je napačno (to je uporaba ∀: »Zaradi (k) in (m) velja φ(b)«) · priča mora biti iz konteksta · ∃ v predpostavki odpri takoj · pri ∨ dokaži cilj v OBEH primerih · ne uporabljaj imena vezane spremenljivke (b) za nov element, vzemi c · »očitno« ni pravilo.</p>
+</div>
+
+<div class="box X"><h2>Strategija na kolokviju</h2>
+<ul>
+<li>~30 min na nalogo. Najprej preberi vse 4, začni s tisto, ki jo najbolje znaš.</li>
+<li><b>N1 tabela:</b> razdeli po p → sestavi → preveri 8 vrstic. Tavtologija: iskanje protiprimera.</li>
+<li><b>N2 izomorfizem:</b> števila → elementi → f, g → <b>obe</b> kompoziciji, vsi primeri.</li>
+<li><b>N3 dokaz:</b> cilj/kontekst, najbolj zunanji simbol, oštevilčene vrstice, vsako vrstico upraviči.</li>
+<li><b>N4:</b> enačba → po elementih (M ⊆ X ⊆ N + pogoj); družina → nariši, ugani, obe smeri.</li>
+<li>Zatakneš se? Zapiši, kar znaš (predpise, definicije, cilj/kontekst): delne točke.</li>
+<li>Na koncu: oklepaji, in₁/in₂ ovoji, pogoj rešljivosti, obe smeri, obe kompoziciji.</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+<!-- ======================= STRAN 2 ======================= -->
+<div class="page">
+<div class="top"><b>LMN · plonk listek (2/2)</b><span>B · množice in izomorfizmi · D · potenčne množice, enačbe, družine · moje pasti</span></div>
+<div class="cols">
+
+<div class="box B"><h2>B · Množice in preslikave</h2>
+<p><b>Ekstenzionalnost:</b> A=B ⟺ ∀x.(x∈A ⇔ x∈B). f=g ⟺ ∀x∈A. f(x)=g(x).</p>
+<p>∅, <b>1 = {()}</b>, <b>2 = {⊤,⊥}</b>. ℕ vsebuje 0.</p>
+<table>
+<tr><th>množica</th><th>elementi</th></tr>
+<tr><td>A×B</td><td>(a,b); pr₁, pr₂</td></tr>
+<tr><td>A+B</td><td>in₁(a), in₂(b) (= ι₁, ι₂)</td></tr>
+<tr><td>1+B</td><td><b>in₁(())</b>, in₂(b) (nikoli in₁(1)!)</td></tr>
+<tr><td>B<sup>A</sup></td><td>preslikave A→B, zapis (x ↦ …)</td></tr>
+<tr><td>A<sup>2</sup></td><td>h z dvema vrednostma h(⊤), h(⊥)</td></tr>
+<tr><td>A<sup>1</sup></td><td>(() ↦ a): ena vrednost</td></tr>
+</table>
+<p><b>Število preslikav</b> A→B = |B|<sup>|A|</sup> (domena v eksponentu). A→1: ena. 1→A: |A|. ∅→A: ena. A→∅: nobena (če A≠∅).</p>
+<p>(g∘f)(x) = g(f(x)). (b ↦ k(b)) = k (ekstenzionalnost).</p>
+<p><b>Injektivna:</b> f(x)=f(y) ⇒ x=y. <b>Surjektivna:</b> ∀y∈B. ∃x∈A. f(x)=y. <b>Izomorfizem</b> f: A→B, če obstaja g: B→A z g∘f = id<sub>A</sub> in f∘g = id<sub>B</sub> (⟺ bijektivna).</p>
+<p><b>Preslikava iz vsote</b> = par preslikav → definiraj po primerih. <b>Iz 1</b> = en element. <b>Iz 2</b> = par elementov (ni primerov!). <b>V zmnožek</b> = par preslikav.</p>
+</div>
+
+<div class="box B"><h2>Standardni izomorfizmi (f; g je obrat)</h2>
+<span class="f">A×B ≅ B×A: (a,b) ↦ (b,a)</span>
+<span class="f">A+B ≅ B+A: in₁(a) ↦ in₂(a), in₂(b) ↦ in₁(b)</span>
+<span class="f">A×1 ≅ A: (a,()) ↦ a</span>
+<span class="f">A+∅ ≅ A · A×∅ ≅ ∅ · A<sup>∅</sup> ≅ 1 · 1<sup>A</sup> ≅ 1</span>
+<span class="f">A×(B+C) ≅ A×B + A×C: (a,in₁(b)) ↦ in₁(a,b), (a,in₂(c)) ↦ in₂(a,c)</span>
+<span class="f">A×2 ≅ A+A: (a,⊤) ↦ in₁(a), (a,⊥) ↦ in₂(a)</span>
+<span class="f">A<sup>1</sup> ≅ A: h ↦ h(()); a ↦ (u ↦ a)</span>
+<span class="f">A<sup>2</sup> ≅ A×A: h ↦ (h(⊤), h(⊥)); (x,y) ↦ (⊤↦x, ⊥↦y)</span>
+<span class="f">C<sup>A+B</sup> ≅ C<sup>A</sup>×C<sup>B</sup>: h ↦ (a ↦ h(in₁(a)), b ↦ h(in₂(b)))</span>
+<span class="f">&nbsp;&nbsp;g(k,l)(in₁(a)) = k(a), g(k,l)(in₂(b)) = l(b)</span>
+<span class="f">(B×C)<sup>A</sup> ≅ B<sup>A</sup>×C<sup>A</sup>: h ↦ (pr₁∘h, pr₂∘h)</span>
+<span class="f">C<sup>A×B</sup> ≅ (C<sup>B</sup>)<sup>A</sup>: h ↦ (a ↦ (b ↦ h(a,b)))</span>
+<span class="f">A<sup>1+B</sup> ≅ A<sup>B</sup>×A: h ↦ (b ↦ h(in₂(b)), h(in₁(())))</span>
+<span class="f">&nbsp;&nbsp;g(k,a)(in₁(())) = a, g(k,a)(in₂(b)) = k(b)</span>
+<span class="f">A×(1+A) ≅ A<sup>2</sup>+A: (a,in₁(a′)) ↦ in₁(⊤↦a, ⊥↦a′), (a,in₂(())) ↦ in₂(a)</span>
+<span class="f">&nbsp;&nbsp;g(in₁(h)) = (h(⊤), in₁(h(⊥))), g(in₂(a)) = (a, in₂(()))</span>
+<span class="f">A<sup>ℕ</sup> ≅ A×A<sup>ℕ</sup>: a ↦ (a(0), a∘s), s(n)=n+1</span>
+<span class="f">&nbsp;&nbsp;g(x,b)(0) = x, g(x,b)(n) = b(n−1) za n&gt;0</span>
+<span class="f">X ≅ Y + (X∖Y) za Y⊆X (primeri: v∈Y ali v∉Y)</span>
+<span class="f">P(A) ≅ 2<sup>A</sup>: S ↦ χ<sub>S</sub>, χ<sub>S</sub>(x)=⊤ ⟺ x∈S</span>
+</div>
+
+<div class="box B split"><h2>Recept: dokaži X ≅ Y <small>(N2, 25 t)</small></h2>
+<ol>
+<li><b>Števila:</b> preveri z |A|=a, … (npr. (a+1)(b+1) = ab+a+b+1 pove, kam gre kateri del).</li>
+<li><b>Opiši elemente</b> obeh strani (vse oblike, vsota → primeri).</li>
+<li><b>Ideja:</b> katera informacija ustreza kateri. () ne nosi informacije: izpusti / dodaj.</li>
+<li><b>Zapiši f in g.</b> f vzame celo preslikavo/par (brez primerov); g gradi preslikavo na vsoti → po primerih.</li>
+<li><b>Preveri g∘f = id in f∘g = id</b>: »Naj bo x∈X«, vsi primeri, pri preslikavah ekstenzionalnost (vstavi vsako vrsto argumenta).</li>
+</ol>
+<h3>Kako izračunam g(f(h))</h3>
+<p><b>Poimenuj vmesni rezultat</b>, nato uporabi predpis zunanje preslikave: k := (b ↦ h(in₂(b))), a := h(in₁(())), f(h) = (k,a).</p>
+<div class="proof">
+g(f(h))(in₁(())) = g(k,a)(in₁(())) = a = h(in₁(()))<br>
+g(f(h))(in₂(b)) = g(k,a)(in₂(b)) = k(b) = h(in₂(b))<br>
+Za oba primera enako ⟹ g(f(h)) = h (ekstenzionalnost).
+</div>
+<p class="warn">NE: »g∘f = g(f(h)) = … = h« brez točkovnega preverjanja. Pri preslikavah piši g(…)(n) ali g(…)(in₁(())), ne g(…) = število.</p>
+<h3>Zaporedja (A<sup>ℕ</sup>)</h3>
+<p>Enakost zaporedij: primerjaj pri vsakem n, ločeno n=0 in n&gt;0.</p>
+<div class="proof">
+g(f(a))(0) = a(0); n&gt;0: g(f(a))(n) = (a∘s)(n−1) = a(n).<br>
+f(g(x,b)) = (g(x,b)(0), g(x,b)∘s) = (x, n ↦ b(n)) = (x,b).
+</div>
+<h3>Konkretni izomorfizmi s števili</h3>
+<span class="f">ℝ ≅ (0,1): f(x) = arctan(x)/π + ½, g(y) = tan(π(y−½))</span>
+<span class="f">&nbsp;&nbsp;(arctan(tan t) = t le na (−π/2, π/2))</span>
+<span class="f">1+ℕ ≅ ℕ: f(in₁(())) = 0, f(in₂(n)) = n+1</span>
+<span class="f">&nbsp;&nbsp;g(m) = in₁(()) če m=0, sicer in₂(m−1)</span>
+<span class="f">ℕ+ℕ ≅ ℤ: f(in₁(n)) = n, f(in₂(n)) = −n−1</span>
+<span class="f">&nbsp;&nbsp;g(m) = in₁(m) če m≥0, sicer in₂(−m−1)</span>
+<span class="f">ℕ+ℕ ≅ ℕ: in₁(n) ↦ 2n, in₂(n) ↦ 2n+1</span>
+<span class="f">ℝ² ≅ ℝ²: (x,y) ↦ (x+y, x−y), g(u,v) = ((u+v)/2, (u−v)/2)</span>
+<span class="f">strogo naraščajoča ≅ pozitivna zaporedja:</span>
+<span class="f">&nbsp;&nbsp;f(a)₀ = e<sup>a₀</sup>, f(a)ₙ = aₙ − aₙ₋₁</span>
+<span class="f">&nbsp;&nbsp;g(b)ₘ = ln b₀ + Σ<sub>k=1..m</sub> b<sub>k</sub> (teleskopska vsota)</span>
+<p><b>Ni izomorfizem:</b> protiprimer, da ni injektivna (f(x)=f(y), x≠y) ali ni surjektivna (y brez praslike). Npr. x↦2x na ℝ je, x↦0 ni.</p>
+<p class="warn">Pasti: elementi 1+ℕ niso števila (f(x)=x+1 ne gre) · v g manjkata ovoja in₁/in₂ · oklepaji (u+v)/2 · rezultat mora biti v ciljni množici (preveri primer v∈Y / v∉Y) · v g uporabi druga imena kot v f · ne uporabljaj spremenljivke, ki je v predpisu ni (h v g) · (a, in₁(a′)), ne (a, in₁(a)).</p>
+</div>
+
+<div class="box D split"><h2>D · Podmnožice in potenčne množice</h2>
+<span class="f">S∈P(A) ⟺ S⊆A</span>
+<span class="f">S⊆A ⟺ ∀x.(x∈S ⇒ x∈A)</span>
+<span class="f">P(∅) = {∅} (en element, ni ∅!)</span>
+<span class="f">|P(A)| = 2<sup>|A|</sup></span>
+<span class="f">⋃P(A) = A</span>
+<span class="f">x∈S∩T ⟺ x∈S ∧ x∈T</span>
+<span class="f">x∈S∪T ⟺ x∈S ∨ x∈T</span>
+<span class="f">x∈S∖T ⟺ x∈S ∧ ¬(x∈T)</span>
+<span class="f">x∈S<sup>c</sup> ⟺ ¬(x∈S)</span>
+<span class="f">x∈S<span class="dj">⊕</span>T ⟺ x∈S ⊻ x∈T (v natanko eni)</span>
+<p>∩↔∧, ∪↔∨, ᶜ↔¬, <span class="dj">⊕</span>↔⊻, ⊆↔⇒. {x}∈P(A), ne x∈P(A).</p>
+<h3>Enakost L = D</h3>
+<p>Naj bo x poljuben; x∈L ⟺ … ⟺ x∈D (Boolova pravila) <b>ali</b> dve inkluziji: »Naj bo x∈L. Dokažimo x∈D.« in obratno.</p>
+<h3>Enačba z neznano X (po elementih)</h3>
+<ol>
+<li>a := (x∈A), b := (x∈B), …, χ := (x∈X). Enačbo prevedi v izjavo.</li>
+<li>χ=⊤: kdaj enačba velja → <b>N</b> (x <b>sme</b> biti v X).</li>
+<li>χ=⊥: kjer enačba NE velja → <b>M</b> (x <b>mora</b> biti v X).</li>
+<li>Rešitve: <b>M ⊆ X ⊆ N</b>. Rešljivo ⟺ <b>M ⊆ N</b>. Vedno napiši pogoj!</li>
+<li>Sistem: pri izbrani χ morata veljati obe enačbi.</li>
+</ol>
+<div class="proof">
+<b>Zgled:</b> X∖A = B. Za element: χ∧¬a ⟺ b.<br>
+χ=⊤: ¬a ⟺ b, torej a≠b → N = A<span class="dj">⊕</span>B.<br>
+χ=⊥: ⊥ ⟺ b, torej b=⊥; ne velja za x∈B → M = B.<br>
+Rešitve B ⊆ X ⊆ A<span class="dj">⊕</span>B; rešljivo ⟺ B ⊆ A<span class="dj">⊕</span>B ⟺ A∩B=∅. Takrat X = B∪S, S⊆A.<br>
+Preizkus z majhno U, npr. U={1,2,3}, A={1}, B={2}: X={2} ali {1,2}.
+</div>
+<div class="proof">
+<b>Enakost po elementih:</b> x ∈ ⋃<sub>i</sub>(A<sub>i</sub>∩B) ⟺ ∃i.(x∈A<sub>i</sub> ∧ x∈B) ⟺ (∃i. x∈A<sub>i</sub>) ∧ x∈B ⟺ x ∈ (⋃<sub>i</sub>A<sub>i</sub>)∩B. Po ekstenzionalnosti enaki.
+</div>
+<p>Rezultati: 2017 B⊆X⊆U∖A, rešljivo ⟺ A∩B=∅ · 2016 X=A · 2.9b B⊆A in A∩C=∅, X=(A∖B)∪C · 2.9c B⊆A⊆C · 2.9d A=B · 2.9e C⊆A⊆B, X=A.</p>
+</div>
+
+<div class="box D"><h2>Družine množic</h2>
+<p>Družina A: I → Set, i ↦ A<sub>i</sub>.</p>
+<span class="f">x ∈ ⋃<sub>i∈I</sub> A<sub>i</sub> ⟺ ∃i∈I. x∈A<sub>i</sub> (v vsaj eni)</span>
+<span class="f">x ∈ ⋂<sub>i∈I</sub> A<sub>i</sub> ⟺ ∀i∈I. x∈A<sub>i</sub> (v vseh)</span>
+<span class="f">x ∈ ⋃𝒜 ⟺ ∃S∈𝒜. x∈S</span>
+<span class="f">x ∈ ⋂𝒜 ⟺ ∀S∈𝒜. x∈S</span>
+<span class="f">⋂∅ = X (univerzalna množica)</span>
+<span class="f">Σ<sub>i∈I</sub> A<sub>i</sub> = {(i,x) | i∈I, x∈A<sub>i</sub>}</span>
+<span class="f">Π<sub>i∈I</sub> A<sub>i</sub> = preslikave c z c(i)∈A<sub>i</sub> (funkcije izbire)</span>
+<span class="f">Σ<sub>i∈I</sub> B = I×B</span>
+<span class="f">Π<sub>i∈I</sub> B = B<sup>I</sup></span>
+<span class="f">Σ<sub>i∈2</sub> A<sub>i</sub> ≅ A<sub>⊥</sub>+A<sub>⊤</sub>, Π<sub>i∈2</sub> A<sub>i</sub> ≅ A<sub>⊥</sub>×A<sub>⊤</sub></span>
+<h3>Unija/presek družine intervalov</h3>
+<ol>
+<li>Nariši nekaj množic (t = ½, ¼, 1/10; n = 0,1,2).</li>
+<li>Ugani; poglej rob (t→0, t→1, n→∞).</li>
+<li>Obe smeri: unija → za x iz rezultata <b>najdi</b> indeks i z x∈A<sub>i</sub>; presek → za x zunaj rezultata <b>najdi</b> i z x∉A<sub>i</sub>.</li>
+<li>Krajišča: ⋂<sub>t∈(0,1)</sub>(0,t) = ∅ (ne {0}). ⋂<sub>t∈(0,1)</sub>[0,t] = {0}. ⋃<sub>t∈(0,1)</sub>[0,t] = [0,1).</li>
+</ol>
+<div class="proof">
+⋃<sub>n∈ℕ</sub>[0, n/(n+1)] = [0,1): ⊆ ker n/(n+1) &lt; 1; ⊇ za 0≤x&lt;1 vzemi n ≥ 1/(1−x).<br>
+⋂<sub>n≥1</sub>(−1/n, 1/n) = {0}: 0 je v vseh; x≠0 → vzemi n &gt; 1/|x|, potem x∉(−1/n,1/n).<br>
+I={1,2}, A₁={a,b}, A₂={c}: Σ = {(1,a),(1,b),(2,c)} (2+1); Π = {(1↦a,2↦c), (1↦b,2↦c)} (2·1). Če je kak A<sub>i</sub>=∅, je Π=∅.
+</div>
+<p>Cantor: ni surjekcije A → P(A) (D = {x | x∉f(x)} ni v sliki).</p>
+<p>2021: U = {(k,j) | k≤j}, izomorfizem φ(k,j) = (k, j−k).</p>
+<p class="warn">Pasti: pri Π zapisan par namesto preslikave · pri ⋃ dokazana ena smer · odprto krajišče.</p>
+</div>
+
+<div class="box X"><h2>Moje pasti iz priprave (preberi pred začetkom!)</h2>
+<ul>
+<li>Preslikava iz <b>vsote</b>: po primerih in₁ / in₂. Preslikava iz <b>2</b>: dve vrednosti, NE primeri.</li>
+<li>Elementi vsote niso števila: vedno ovoj in₁(…) / in₂(…). Element 1 je (), v vsoti in₂(()).</li>
+<li>Pri g∘f vstavi dejanske vrednosti v predpis; pomožna imena (k, a, c := …).</li>
+<li>f(g(x,b))(0) nima smisla, če je f(…) par: najprej izračunaj par, nato komponente.</li>
+<li>V dokazu: najbolj zunanji simbol cilja najprej. ∀ → »Naj bo«, ne »Predpostavimo«.</li>
+<li>Pri ⇒ predpostavi <b>točno levo stran</b> (npr. ¬Q(a), ne Q(a)).</li>
+<li>Uporaba ⇒ v kontekstu: dokaži levo stran → dobiš desno.</li>
+<li>Ko gradiš pričo-preslikavo, ti cilj pove predpis (f(in₁(a)) := a); a v predpisu je spremenljivka, ne element konteksta.</li>
+<li>Ko ne veš nič o A: edini element A+1 je in₂(()).</li>
+<li>Tabela: oklepaji pri vstavljanju; pri ⇔ preveri obe strani.</li>
+<li>Število preslikav: |kodomena|<sup>|domena|</sup>.</li>
+<li>¬∀ = ∃¬: »ni vsakega« ≠ »nikogar«.</li>
+</ul>
+</div>
+
+<div class="box C"><h2>Fraze za zapis dokaza</h2>
+<table>
+<tr><td>Dokažimo φ.</td><td>nov cilj</td></tr>
+<tr><td>Predpostavimo φ.</td><td>nova predpostavka (do konca poddokaza)</td></tr>
+<tr><td>Naj bo x∈A.</td><td>nova sveža spremenljivka (vpeljava ∀)</td></tr>
+<tr><td>Zaradi (k) in (m) velja φ.</td><td>izpeljano dejstvo (uporaba ∀, ⇒, ∧)</td></tr>
+<tr><td>Iz (k) dobimo x∈A in φ(x).</td><td>uporaba ∃ (odpri takoj)</td></tr>
+<tr><td>Zaradi (k) obravnavamo dva primera.</td><td>uporaba ∨</td></tr>
+<tr><td>Podamo x := t.</td><td>vpeljava ∃ (priča)</td></tr>
+<tr><td>Zaradi (k) in (m) velja ⊥.</td><td>protislovje (φ in ¬φ)</td></tr>
+<tr><td>Torej velja φ ⇒ ψ ((k)–(m)).</td><td>zapiranje vpeljave ⇒</td></tr>
+<tr><td>Ker je bil x poljuben, velja ∀x∈A. φ.</td><td>zapiranje vpeljave ∀</td></tr>
+</table>
+<p>Zamik pove globino: dokaz pod »Dokažimo φ« zamakni.</p>
+</div>
+
+<div class="box B"><h2>Zgled celotnega zapisa izomorfizma</h2>
+<p><b>C<sup>A+B</sup> ≅ C<sup>A</sup>×C<sup>B</sup></b> (števila: c<sup>a+b</sup> = c<sup>a</sup>·c<sup>b</sup>)</p>
+<div class="proof">
+f: C<sup>A+B</sup> → C<sup>A</sup>×C<sup>B</sup>, f(h) := (a ↦ h(in₁(a)), b ↦ h(in₂(b)))<br>
+g: C<sup>A</sup>×C<sup>B</sup> → C<sup>A+B</sup>, g(k,l)(in₁(a)) := k(a), g(k,l)(in₂(b)) := l(b)<br>
+<b>g∘f = id:</b> naj bo h ∈ C<sup>A+B</sup>. Naj bo a∈A:<br>
+g(f(h))(in₁(a)) = g(a′↦h(in₁(a′)), …)(in₁(a)) = h(in₁(a)).<br>
+Naj bo b∈B: g(f(h))(in₂(b)) = h(in₂(b)). Po ekstenzionalnosti g(f(h)) = h.<br>
+<b>f∘g = id:</b> naj bo (k,l). f(g(k,l)) = (a ↦ g(k,l)(in₁(a)), b ↦ g(k,l)(in₂(b))) = (a ↦ k(a), b ↦ l(b)) = (k,l).<br>
+Torej sta f in g inverzna, C<sup>A+B</sup> ≅ C<sup>A</sup>×C<sup>B</sup>.
+</div>
+</div>
+
+</div>
+</div>
+</body>
+</html>
