@@ -1,0 +1,42 @@
+---
+predmet: Analiza 1
+tags: [analiza, plan]
+kolokvij: 2026-12-08
+---
+# Plan do 1. kolokvija (torek, 8. 12. 2026)
+
+← [[analiza/Analiza|Analiza]]
+
+Časovni okvir: **~3 h na dan**, 6 dni (sre–pon), skupaj ~18 h. Razdeli na dva bloka (npr. 1 h zjutraj + 2 h zvečer).
+
+Snov: **sklopi 1–3** z vaj (števila, kompleksna števila in moč množic, zaporedja). Prioritete in pogostost tipov so v [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]: zaporedja prinesejo ~40 točk, kompleksna števila, neenačbe/sup-inf in moč množic po ~20.
+
+Vsak dan: **nova lekcija** (razlaga + naloge z vaj, sklop `ana1_sklop_N_naloge`, in iz domačih nalog DN) + **2–3 naloge iz prejšnjega dne**. Po ~3 dneh se vrne starejša snov. Kar zgrešiš, gre v [[analiza/Dnevnik napak|Dnevnik napak]]; kar se naučiš, v [[analiza/Plonk listek|Plonk listek]].
+
+Kolokvija **2024/25 in 2023/24 sta rezervirana za simulacijo**, zato ju med tednom ne odpiraj.
+
+| Dan | Datum | Lekcija (nova snov) | Ponovitev |
+|---|---|---|---|
+| 0 | tor 1. 12. (zvečer) | [[analiza/Diagnostika|Diagnostika]] (60–75 min) | — |
+| 1 | sre 2. 12. | **Lekcija 1: Neenačbe, sup/inf, indukcija, iracionalnost** (tipi C, F; sklop 1, DN 1–3) | — |
+| 2 | čet 3. 12. | **Lekcija 2: Kompleksna števila** (tip A; sklop 2, n. 1–12, DN 4) | L1: 2 neenačbi + 1 sup/inf |
+| 3 | pet 4. 12. | **Lekcija 3: Moč množic** (tip D; sklop 2, n. 13–20, DN 5) | L2: 1 enačba + 1 skica |
+| 4 | sob 5. 12. | **Lekcija 4: Limite zaporedij, stekališča, lim sup** (tip B; sklop 3, n. 1, 5, 6, 9–15, DN 7–8) | L3: 1 bijekcija; **L1 po 3 dneh** |
+| 5 | ned 6. 12. | **Lekcija 5: Rekurzivna zaporedja in linearne rekurzije** (tipa E, G; sklop 3, n. 2–4, 7, 8, DN 6) | L4: 2 limiti; **L2 po 3 dneh**; mešani set brez oznak tipov |
+| 6 | pon 7. 12. | **Simulacija**: kolokvij 2024/25 (100 min, na čas) → popravljanje → ciljane vaje na najšibkejši tip; zvečer pregled plonk listka in dnevnika napak. Če ostane čas: 2023/24 brez merjenja časa. | vse |
+| — | **tor 8. 12.** | **KOLOKVIJ** | |
+
+Vrstni red lekcij se lahko po diagnostiki spremeni (kar že znaš, skrajšamo; kar ne gre, dobi več časa).
+
+## Dnevnik izvedbe
+| Dan | Opravljeno? | Ure | Opombe |
+|---|---|---|---|
+| 0 | | | |
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+
+Če dan odpade, mi napiši, pa preostale dni prerazporedim.
