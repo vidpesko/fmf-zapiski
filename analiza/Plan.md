@@ -17,8 +17,8 @@ Kolokvija **2024/25 in 2023/24 sta rezervirana za simulacijo**, zato ju med tedn
 
 | Dan | Datum | Lekcija (nova snov) | Ponovitev |
 |---|---|---|---|
-| 0 | tor 1. 12. (zvečer) | [[analiza/Diagnostika|Diagnostika]] (60–75 min) | — |
-| 1 | sre 2. 12. | **Lekcija 1: Neenačbe, sup/inf, indukcija, iracionalnost** (tipi C, F; sklop 1, DN 1–3) | — |
+| 0 | tor 1. 12. (zvečer) | [[analiza/Diagnostika\|Diagnostika]] (60–75 min) | — |
+| 1 | sre 2. 12. | **[[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost\|Lekcija 1: Neenačbe, sup/inf, indukcija, iracionalnost]]** (tipi C, F; sklop 1, DN 1–3) | — |
 | 2 | čet 3. 12. | **Lekcija 2: Kompleksna števila** (tip A; sklop 2, n. 1–12, DN 4) | L1: 2 neenačbi + 1 sup/inf |
 | 3 | pet 4. 12. | **Lekcija 3: Moč množic** (tip D; sklop 2, n. 13–20, DN 5) | L2: 1 enačba + 1 skica |
 | 4 | sob 5. 12. | **Lekcija 4: Limite zaporedij, stekališča, lim sup** (tip B; sklop 3, n. 1, 5, 6, 9–15, DN 7–8) | L3: 1 bijekcija; **L1 po 3 dneh** |

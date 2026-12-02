@@ -10,7 +10,7 @@ tags: [analiza, index]
 
 - [[analiza/Plan|Plan]]: plan po dnevih
 - [[analiza/Diagnostika|Diagnostika]]: začetni test (rešitve: [[analiza/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]])
-- `Lekcije/`: dnevne lekcije (od sre 2. 12.)
+- `Lekcije/`: dnevne lekcije, začni z [[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost|Lekcija 1]]
 - [[analiza/Plonk listek|Plonk listek]]: definicije, formule, recepti, triki
 - [[analiza/Dnevnik napak|Dnevnik napak]]
 - [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]

@@ -34,9 +34,25 @@ Osnova je postavljena vnaprej; vsako lekcijo dopolnimo z recepti in triki, ki ji
 - racionalno ($\ne0$) $\cdot$ iracionalno = iracionalno.
 - vsota/produkt dveh iracionalnih je lahko racionalen.
 
+**Triki (lekcija 1)**
+- $\lvert A\rvert\ge\lvert B\rvert\iff A^2\ge B^2$
+- Ulomek $>0$: vse na eno stran, tabela predznakov ničel števca in imenovalca.
+- Koren v neenačbi z $x$ zunaj: substitucija $t=\sqrt{x+a}\ge0$.
+- $\sqrt a+\sqrt b=r\in\mathbb Q$ ⟹ $\sqrt b-\sqrt a=\frac{b-a}{r}\in\mathbb Q$ ⟹ oba korena racionalna.
+- $\log_2 n\in\mathbb Q$ ⟹ $2^p=n^q$ ⟹ $n=2^k$ (enoličen razcep).
+- Deljivost s 7, 9, …: računaj ostanke ($8\equiv1\pmod 7$).
+- $x^y$ racionalen pri iracionalnih $x,y$: $(\sqrt2^{\sqrt2})^{\sqrt2}=2$.
+- $\frac1{k!}\le\frac1{2^{k-1}}$
+
 **Bernoullijeva neenakost**
 
 $(1+x)^n\ge1+nx$ za $x\ge-1$
+
+$\left(1+\frac1n\right)^n\ge2$ (Bernoulli)
+
+$\left(1+\frac1n\right)^n<e$ (narašča proti $e$)
+
+$ab\le\frac{a^2+b^2}{2}$
 
 **Binomska formula**
 

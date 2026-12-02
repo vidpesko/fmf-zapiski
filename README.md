@@ -55,7 +55,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 **Začni tukaj:** [[analiza/Analiza|Analiza]] · [[analiza/Plan|Plan]]
 
 ### Lekcije
-_(od sre 2. 12.)_
+1. [[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost|Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost]] (sre 2. 12.)
 
 ### Pregled in ponavljanje
 - [[analiza/Plonk listek|Plonk listek]]: definicije, formule, recepti, triki
@@ -68,6 +68,7 @@ _(od sre 2. 12.)_
 
 ### Rešitve (odpri šele po reševanju)
 - [[analiza/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]]
+- [[analiza/_rešitve/Lekcija 1 - rešitve|Lekcija 1 - rešitve]]
 
 ---
 
