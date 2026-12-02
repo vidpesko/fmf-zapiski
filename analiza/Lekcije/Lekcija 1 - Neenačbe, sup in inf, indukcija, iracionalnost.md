@@ -9,6 +9,8 @@ datum: 2026-12-02
 
 **Tipa C in F** iz [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]: skupaj se pojavita v skoraj vsakem kolokviju (10–20 točk). Vir: vaje *sklop 1* (`ana1_sklop_1_naloge`), domače naloge DN 1–3 in kolokviji 2014/15–2018/19.
 
+**Teorija za kolokvij (30–45 min):** nauči se izreke **T1–T6** iz [[analiza/Izreki in dokazi|Izreki in dokazi]] (izjava + dokaz), predvsem ⭐: $\sqrt2\notin\mathbb Q$, karakterizacija supremuma, Arhimedska lastnost, Bernoulli.
+
 **Čas: ~3 h.** Najprej preberi teorijo (20 min), nato reši naloge, označene z ⭐ (obvezne, ~2 h). Ostale so za utrjevanje, če ostane čas. Rešitve odpri šele, ko nalogo rešiš ali se zatakneš za več kot 10 min.
 
 ---

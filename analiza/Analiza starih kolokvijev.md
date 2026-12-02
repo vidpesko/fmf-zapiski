@@ -10,7 +10,14 @@ Pregledanih 11 prvih kolokvijev (mapa `1. Kolokvij/Stari kolokviji`). Tipična o
 
 Snov 1. kolokvija = **sklopi 1–3** z vaj: števila, kompleksna števila in moč množic, zaporedja.
 
-## Tipi nalog po pogostosti
+## Oblika letošnjega kolokvija (s predavanj, 2. 12. 2026)
+- 5 nalog: **3 računske** (z vaj) + **2 teoretični** (s predavanj; izreki in dokazi, glej [[analiza/Izreki in dokazi|Izreki in dokazi]]).
+- Teme: (1) indukcija, $\mathbb Q$ vs. iracionalna, max/sup/inf; (2) kompleksna števila; (3) bijekcije; (4) zaporedja: limite, rekurzije 1. in 2. reda, izreki, ki povejo, da zaporedje konvergira; (5) teoretična.
+- **Ocena:** 3 računske naloge = največ 8; vsaka teoretična +1.
+- Dovoljen **A4 plonk listek**.
+- Letos **ni P/N trditev** (tip H), zato ga preskočimo; teorijo pokrijejo izreki.
+
+## Tipi nalog po pogostosti (stari kolokviji)
 
 | Tip | Kaj pride | Kolikokrat (od 11) | Točke | Prioriteta |
 |---|---|---|---|---|

@@ -9,7 +9,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 | Predmet | Naslednji test | Vstopna stran |
 |---|---|---|
 | Logika in množice | 1. kolokvij opravljen (tor 1. 12. 2026) | [[Logika in množice]] |
-| Analiza | 1. kolokvij, **tor 8. 12. 2026** | [[analiza/Analiza\|Analiza]] |
+| Analiza | 1. kolokvij, **tor 8. 12. 2026** (3 računske + 2 teoretični, A4 listek) | [[analiza/Analiza\|Analiza]] |
 | Algebra | — | _še ni zapiskov_ |
 | Proseminar | — | _še ni zapiskov_ |
 
@@ -58,6 +58,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 1. [[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost|Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost]] (sre 2. 12.)
 
 ### Pregled in ponavljanje
+- [[analiza/Izreki in dokazi|Izreki in dokazi]]: izreki s predavanj z dokazi (2 teoretični nalogi)
 - [[analiza/Plonk listek|Plonk listek]]: definicije, formule, recepti, triki
 - [[analiza/Dnevnik napak|Dnevnik napak]]: napake in pravila, da se ne ponovijo
 - [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]: kateri tipi nalog pridejo in koliko točk prinesejo
