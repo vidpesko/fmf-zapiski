@@ -196,7 +196,7 @@ $$\lvert z\rvert^2+(2+i)z+(2-i)\bar z+4=0,\qquad(1-i)z+(1+i)\bar z+4=0.$$
 - a) Izračunaj koordinate oglišč $b$ in $c$, če je $s=1+i$ in $a=2+4i$.
 - b) Poišči vse enakostranične trikotnike, za katere je $s=0$ in $abc=8i$.
 
-**28. (vaje 2.10)** Vzemimo poljuben štirikotnik v $\mathbb C$ in nad vsako njegovo stranico narišimo kvadrat. Središča dobljenih kvadratov označimo z $A$, $B$, $C$ in $D$. Dokaži, da je daljica $AC$ pravokotna na daljico $BD$ in da sta obe daljici enako dolgi.
+**28. ⭐ (vaje 2.10; skoraj enaka naloga je bila 1. naloga kolokvija 2025/26)** Vzemimo poljuben štirikotnik v $\mathbb C$ in nad vsako njegovo stranico narišimo kvadrat. Središča dobljenih kvadratov označimo z $A$, $B$, $C$ in $D$. Dokaži, da je daljica $AC$ pravokotna na daljico $BD$ in da sta obe daljici enako dolgi.
 
 **29. (vaje 2.8)** Dokaži, da za vsa neničelna kompleksna števila $z$ velja $\left\lvert\dfrac z{\lvert z\rvert}-1\right\rvert\le\arg z$ (z $\arg z\in[0,2\pi)$). Nalogo poskusi rešiti geometrijsko.
 

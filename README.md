@@ -66,12 +66,13 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 
 ### Testi
 - [[analiza/Diagnostika|Diagnostika]]: začetni test (1. 12.)
-- Simulacija: kolokvij 2024/25 (pon 7. 12., na čas)
+- [[analiza/Testi/Kolokvij 2025-26|Kolokvij 2025-26]]: glavna simulacija (pon 7. 12., na čas; ne odpiraj prej)
 
 ### Rešitve (odpri šele po reševanju)
 - [[analiza/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]]
 - [[analiza/_rešitve/Lekcija 1 - rešitve|Lekcija 1 - rešitve]]
 - [[analiza/_rešitve/Lekcija 2 - rešitve|Lekcija 2 - rešitve]]
+- [[analiza/_rešitve/Kolokvij 2025-26 - rešitve|Kolokvij 2025-26 - rešitve]]
 
 ---
 
@@ -84,6 +85,7 @@ fmf-zapiski/
 │   ├── Analiza.md                 ← vstopna stran predmeta
 │   ├── Plan.md, Plonk listek.md, Dnevnik napak.md, …
 │   ├── Lekcije/
+│   ├── Testi/                     ← simulacije kolokvija
 │   └── _rešitve/
 └── logika-in-mnozice/
     ├── Logika in množice.md       ← vstopna stran predmeta

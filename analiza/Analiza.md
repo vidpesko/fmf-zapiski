@@ -15,5 +15,6 @@ tags: [analiza, index]
 - [[analiza/Plonk listek|Plonk listek]]: definicije, formule, recepti, triki
 - [[analiza/Dnevnik napak|Dnevnik napak]]
 - [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]
+- `Testi/`: [[analiza/Testi/Kolokvij 2025-26|Kolokvij 2025-26]] (glavna simulacija v ponedeljek; ne odpiraj prej)
 
-Gradivo (iCloud): `Šola/Faks/Matematika/Analiza/`: `Gradivo/ana1_sklop_1–3` (teorija + naloge z vaj), `Gradivo/Zapiski predavanj`, `DN/dn1–8` (domače naloge z rezultati), `1. Kolokvij/Stari kolokviji` (2011/12–2024/25), `skripta.pdf`, `realanal.pdf`.
+Gradivo (iCloud): `Šola/Faks/Matematika/Analiza/`: `Gradivo/ana1_sklop_1–3` (teorija + naloge z vaj), `Gradivo/Zapiski predavanj`, `DN/dn1–8` (domače naloge z rezultati), `1. Kolokvij/Stari kolokviji` (2011/12–2025/26), `skripta.pdf`, `realanal.pdf`.
