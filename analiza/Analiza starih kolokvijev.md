@@ -15,7 +15,7 @@ Snov 1. kolokvija = **sklopi 1–3** z vaj: števila, kompleksna števila in mo�
 - Teme: (1) indukcija, $\mathbb Q$ vs. iracionalna, max/sup/inf; (2) kompleksna števila; (3) bijekcije; (4) zaporedja: limite, rekurzije 1. in 2. reda, izreki, ki povejo, da zaporedje konvergira; (5) teoretična.
 - **Ocena:** 3 računske naloge = največ 8; vsaka teoretična +1.
 - Dovoljen **A4 plonk listek**.
-- Letos **ni P/N trditev** (tip H), zato ga preskočimo; teorijo pokrijejo izreki.
+- **Oblika teoretičnih nalog ni znana.** Na prejšnjih 1. kolokvijih ni bilo nikoli naloge »izreci in dokaži«; teorija je prišla samo kot **P/N trditve** (tip H), leta 2021/22 z naslovom »Naloga iz teorije«. Zato vadimo oboje: izreke z dokazi in P/N trditve z utemeljitvijo (razdelek F v vsaki lekciji).
 
 ## Tipi nalog po pogostosti (stari kolokviji)
 
@@ -28,9 +28,9 @@ Snov 1. kolokvija = **sklopi 1–3** z vaj: števila, kompleksna števila in mo�
 | **E** Rekurzivna zaporedja | $a_{n+1}=f(a_n)$: kandidat za limito, omejenost in monotonost z indukcijo, pajkova skica, odvisnost od $a_1$ | 8 | 20 | 1 |
 | **F** Indukcija, iracionalnost | deljivost, neenakosti ($n!>\frac{n^n}{e^n}$), $\sqrt n$ ali $\log_2 n$ je celo ali iracionalno | 7 | 10–20 | 2 |
 | **G** Linearne rekurzije | $a_{n+2}=pa_{n+1}+qa_n$: karakteristična enačba, splošni člen, kombinatorično štetje | 3 (vse po 2019) | 20 | 2 |
-| **H** P/N trditve | 10 trditev, napačen odgovor šteje negativno | 7 (do 2020; od 2021 ga ni) | 20 | 3 |
+| **H** P/N trditve | 10 trditev, napačen odgovor šteje negativno | 8 (vsako leto 2014/15–2021/22, tudi 2012/13; 2021/22 kot »Naloga iz teorije«; od 2022/23 ga ni) | 20 | 2 |
 
-**Zaključek:** zaporedja (B + E + G) dajo skoraj vsako leto **40 točk**, kompleksna števila 20, neenačbe/sup-inf 20, moč množic 20. Teorija (P/N) se od 2021 ne pojavlja kot posebna naloga, a definicije (limita, Cauchy, stekališče, sup) so potrebne za dokaze.
+**Zaključek:** zaporedja (B + E + G) dajo skoraj vsako leto **40 točk**, kompleksna števila 20, neenačbe/sup-inf 20, moč množic 20. Teorija je prišla samo kot P/N trditve (zadnjič 2021/22), a definicije (limita, Cauchy, stekališče, sup) so potrebne za dokaze.
 
 ## Po letih
 
@@ -43,7 +43,7 @@ Snov 1. kolokvija = **sklopi 1–3** z vaj: števila, kompleksna števila in mo�
 | 2018/19 | H | C + F ($\log_2 n$) | A + D (injekcija) | E | B (stekališča) |
 | 2019/20 | H | F (indukcija) | C (sup/inf) | A (geometrija) | D, G, B |
 | 2020/21 | H | … | … | D (števnost) | B (Cauchy) |
-| 2021/22 | C | F + B ($\sqrt[n]{\cdot}$) | A (polinomi) | G + D | B ($\limsup$) |
+| 2021/22 | H + C | F + B ($\sqrt[n]{\cdot}$) | A (polinomi) | G + D | B ($\limsup$) |
 | 2022/23 | B (limiti) | A (skica) | F (indukcija) | C + D | E (Hofstadter) |
 | 2023/24 | C | D | G (štetje) | A (geometrija) | E (omejenost) |
 | 2024/25 | C (sup/inf v $\mathbb Q$) | B ($\frac{n^{2024}}{2024^n}$) | A ($z^3=\lvert z\rvert+6$) | D (injekciji) | B (gostota) |
