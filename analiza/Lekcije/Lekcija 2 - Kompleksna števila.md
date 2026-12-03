@@ -9,12 +9,13 @@ datum: 2026-12-03
 
 **Tip A** iz [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]: pride v 10 od 11 kolokvijev, 20 točk. Na letošnjem kolokviju je to ena od treh računskih nalog. Vir: vaje *sklop 2* (naloge 1–12), domača naloga DN 4 in kolokviji 2014/15–2022/23 (2023/24 in 2024/25 sta rezervirana za simulacijo).
 
-**Teorija za kolokvij (30–45 min):** nauči se izreke **T7–T9 in T29** iz [[analiza/Izreki in dokazi|Izreki in dokazi]] (izjava + dokaz), predvsem ⭐: lastnosti absolutne vrednosti (trikotniška neenakost) ter množenje v polarni obliki in de Moivre.
+**Teorija za kolokvij:** izreki s predavanj za to poglavje (T7–T9, T29) so spodaj v teoriji, z dokazi. Najpomembnejša sta ⭐: lastnosti absolutne vrednosti (trikotniška neenakost) ter množenje v polarni obliki in de Moivre. Pregled vse teorije: [[analiza/Izreki in dokazi|Izreki in dokazi]].
 
 **Čas: ~3 h.**
-1. Ponovitev lekcije 1 (20 min): naloge na koncu te lekcije.
-2. Teorija (20 min).
-3. Naloge z ⭐ (~2 h). Ostale so za utrjevanje, če ostane čas.
+1. Teorija z izreki (30 min): pri vsakem izreku preberi dokaz, nato ga pokrij in napiši sam.
+2. Naloge z ⭐ (~2 h), vključno s teoretičnimi nalogami v razdelku F.
+3. Ostale naloge so za utrjevanje, če ostane čas.
+4. Ponovitev lekcije 1 (na koncu lekcije): reši jo jutri pred lekcijo 3, ker lekciji 1 in 2 delaš isti dan.
 
 Rešitve odpri šele, ko nalogo rešiš ali se zatakneš za več kot 10 min.
 
@@ -46,12 +47,34 @@ Uporabni koti:
 - $\alpha z+\bar\alpha\bar z=2\operatorname{Re}(\alpha z)$
 - Deljenje: $\frac zw=\frac{z\bar w}{\lvert w\rvert^2}$
 
+**Izreki s predavanj** (teoretični del kolokvija: nauči se izjavo in dokaz)
+
+#### Izrek T29: $\mathbb C$ je obseg; lastnosti konjugacije
+$(a,b)+(c,d)=(a+c,b+d)$, $(a,b)(c,d)=(ac-bd,ad+bc)$. Inverz $\alpha=(a,b)\ne0$: $\alpha^{-1}=\left(\frac{a}{a^2+b^2},\frac{-b}{a^2+b^2}\right)$ (preveri $\alpha\alpha^{-1}=(1,0)$).
+$\overline{\alpha+\beta}=\bar\alpha+\bar\beta$, $\overline{\alpha\beta}=\bar\alpha\bar\beta$, $\operatorname{Re}\alpha=\frac{\alpha+\bar\alpha}2$, $\operatorname{Im}\alpha=\frac{\alpha-\bar\alpha}{2i}$, $\alpha\bar\alpha=\lvert\alpha\rvert^2$. Dokaz: izračun v komponentah.
+$\mathbb C$ ni mogoče urediti ($i^2=-1<0$ bi bilo v protislovju z $x^2\ge0$).
+
+#### Izrek T7 ⭐: Lastnosti absolutne vrednosti
+$\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$ in $\lvert z+w\rvert\le\lvert z\rvert+\lvert w\rvert$.
+**Dokaz.** $\lvert zw\rvert^2=zw\overline{zw}=z\bar z\,w\bar w=\lvert z\rvert^2\lvert w\rvert^2$.
+$\lvert z+w\rvert^2=(z+w)(\bar z+\bar w)=\lvert z\rvert^2+\lvert w\rvert^2+2\operatorname{Re}(z\bar w)\le\lvert z\rvert^2+\lvert w\rvert^2+2\lvert z\rvert\lvert w\rvert=(\lvert z\rvert+\lvert w\rvert)^2$, ker $\operatorname{Re}u\le\lvert u\rvert$. ∎
+
 ### Polarna oblika, de Moivre, koreni
 - $r_1e^{i\varphi_1}\cdot r_2e^{i\varphi_2}=r_1r_2e^{i(\varphi_1+\varphi_2)}$: absolutni vrednosti se množita, argumenta seštejeta.
 - **De Moivre:** $(re^{i\varphi})^n=r^ne^{in\varphi}$
 - **Koreni:** $z^n=Re^{i\theta}$ ima natanko $n$ rešitev $z_k=\sqrt[n]R\,e^{i\frac{\theta+2k\pi}n}$, $k=0,\dots,n-1$. Ležijo v ogliščih pravilnega $n$-kotnika na krožnici s polmerom $\sqrt[n]R$.
 - **Kvadratna enačba** $az^2+bz+c=0$: formula velja tudi v $\mathbb C$. Koren diskriminante $\sqrt{D}$ dobiš iz $(u+iv)^2=D$ (primerjaj realni in imaginarni del) ali polarno.
 - Polinom z **realnimi** koeficienti: ničle nastopajo v konjugiranih parih.
+
+**Izreki s predavanj** (teoretični del kolokvija: nauči se izjavo in dokaz)
+
+#### Izrek T8 ⭐: Množenje v polarni obliki in de Moivre
+$r(\cos\alpha+i\sin\alpha)\cdot s(\cos\beta+i\sin\beta)=rs(\cos(\alpha+\beta)+i\sin(\alpha+\beta))$, zato $(\cos\varphi+i\sin\varphi)^n=\cos n\varphi+i\sin n\varphi$.
+**Dokaz.** Zmnožimo: realni del $\cos\alpha\cos\beta-\sin\alpha\sin\beta=\cos(\alpha+\beta)$, imaginarni $\sin\alpha\cos\beta+\cos\alpha\sin\beta=\sin(\alpha+\beta)$ (adicijska izreka). De Moivre z indukcijo po $n$. ∎
+
+#### Izrek T9: $n$-ti koreni
+Za $w=Re^{i\theta}\ne0$ ima $z^n=w$ natanko $n$ rešitev $z_k=\sqrt[n]R\,e^{i(\theta+2k\pi)/n}$, $k=0,\dots,n-1$.
+**Dokaz.** $z=re^{i\varphi}$: $r^ne^{in\varphi}=Re^{i\theta}$ ⟺ $r=\sqrt[n]R$ in $n\varphi=\theta+2k\pi$. Za $k$ in $k+n$ dobimo isti $z$, za $k=0,\dots,n-1$ pa različne argumente v $[\frac\theta n,\frac\theta n+2\pi)$. ∎
 
 ### Recept za enačbe z $\bar z$ in $\lvert z\rvert$
 1. **Algebrsko:** $z=x+iy$, primerjaj realni in imaginarni del (dobiš 2 realni enačbi). Najprej reši preprostejšo (pogosto razcep, npr. $2x(y+1)=0$).
@@ -221,9 +244,31 @@ $$M=\{z\in\mathbb C\mid\operatorname{Re}(z^2)=0\},\qquad M'=\{z\in\mathbb C\mid-
 
 **39. (kolokvij 2018/19, 3. naloga b)** Skiciraj množico $M=\{z\in\mathbb C\mid\operatorname{Im}(z)\cdot(\lvert z\rvert-1)>0\}$. Nato zapiši predpis za injektivno preslikavo iz množice $M$ v zgornjo polravnino $H=\{z\in\mathbb C\mid\operatorname{Im}(z)>0\}$.
 
+## F. Teoretične naloge (teoretični del kolokvija)
+
+**40. ⭐ Izreci in dokaži** (brez gledanja v teorijo, nato primerjaj):
+- a) $\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$ in trikotniška neenakost $\lvert z+w\rvert\le\lvert z\rvert+\lvert w\rvert$. (T7)
+- b) Množenje v polarni obliki in de Moivrova formula. (T8)
+- c) Enačba $z^n=w$, $w\ne0$, ima natanko $n$ rešitev. (T9)
+- d) Inverz kompleksnega števila $(a,b)\ne0$ in pravila za konjugacijo. (T29)
+
+**41. ⭐ (P/N trditve s kolokvijev 2014/15–2020/21)** Ali je trditev pravilna (P) ali napačna (N)? Odgovor **utemelji**: dokaz ali protiprimer.
+- a) (2014/15) Obstajata taki kompleksni števili $z,w\in\mathbb C$, da je $\lvert z\rvert=2$, $\lvert w\rvert=3$ in $\lvert z-2w\rvert=9$.
+- b) (2014/15) Enačba $z^n=z_0$, kjer je $n$ naravno število, ima $n$ različnih kompleksnih rešitev za vsako kompleksno število $z_0$.
+- c) (2015/16) Enačba $z^{2015}=z^2$ ima 2014 različnih kompleksnih rešitev.
+- d) (2016/17) Če je $z\in\mathbb C$ rešitev enačbe $z^3=i$, je tudi $\bar z$ rešitev te enačbe.
+- e) (2017/18) Za poljubno kompleksno število $z$ je število $z+\bar z+z\bar z$ nenegativno realno število.
+- f) (2017/18) Obstajata neničelni kompleksni števili $z$ in $w$, da je $z^2+w^2=0$.
+- g) (2018/19) Obstajata kompleksni števili $z$ in $w$, za kateri velja $\lvert z\rvert=\lvert w\rvert=2$ in $\lvert2z+3w\rvert=8$.
+- h) (2018/19) Enačba $z^{2018}=z$ ima 2018 različnih realnih rešitev.
+- i) (2019/20) Število $\left(\frac12+i\frac{\sqrt3}2\right)^{2019}$ je realno.
+- j) (2019/20) Obstaja kompleksno število $z$, za katerega velja $\lvert z-1+2i\rvert=2$ in $\lvert z+2\rvert=1$.
+- k) (2020/21) Naj bo $z=2(\cos\frac\pi6+i\sin\frac\pi6)$ in $w=\cos\frac{2\pi}3+i\sin\frac{2\pi}3$. Potem je $\operatorname{Im}(zw)>0$.
+- l) (2020/21) Enačba $\lvert z-4\rvert=\lvert z+4\rvert+6$ ima neskončno različnih kompleksnih rešitev.
+
 ---
 
-## Ponovitev lekcije 1 (20 min, najprej)
+## Ponovitev lekcije 1 (jutri, pred lekcijo 3)
 
 Brez gledanja v rešitve včerajšnje lekcije:
 

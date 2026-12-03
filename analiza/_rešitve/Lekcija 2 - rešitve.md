@@ -357,6 +357,27 @@ Slika prvega dela je $\{\operatorname{Im}>0,\lvert z\rvert>1\}$, drugega $\{\ope
 
 ---
 
+## F. Teoretične naloge
+
+### 40. Izreci in dokaži
+Primerjaj s teorijo v [[analiza/Lekcije/Lekcija 2 - Kompleksna števila|Lekciji 2]] (izreki T7, T8, T9, T29). Pri T9 ne pozabi pokazati, da so rešitve za $k=0,\dots,n-1$ **različne** in da drugih ni.
+
+### 41. P/N trditve (uradni odgovori + utemeljitev)
+- a) **N.** $\lvert z-2w\rvert\le\lvert z\rvert+2\lvert w\rvert=8<9$ (trikotniška neenakost, T7).
+- b) **N.** Za $z_0=0$ je edina rešitev $z=0$. (Za $z_0\ne0$ trditev velja, T9.)
+- c) **P.** $z^2(z^{2013}-1)=0$: $z=0$ ali eden od 2013 različnih korenov enote, skupaj 2014.
+- d) **N.** $\bar z^3=\overline{z^3}=\bar i=-i\ne i$.
+- e) **N.** $z=-1$: $-1-1+1=-1<0$. (Izraz je $2x+x^2+y^2$, realen, a ne nujno $\ge0$.)
+- f) **P.** $z=1$, $w=i$: $1+i^2=0$.
+- g) **P.** $\lvert2z+3w\rvert^2=16+36+12\operatorname{Re}(z\bar w)=52+48\cos\theta$, kjer je $\theta$ kot med $z$ in $w$. Za $\cos\theta=\frac14$ dobimo $64$, npr. $z=2$, $w=2e^{i\theta}$.
+- h) **N.** Za realen $x$: $x(x^{2017}-1)=0$, torej samo $x\in\{0,1\}$.
+- i) **P.** $\left(e^{i\pi/3}\right)^{2019}=e^{i673\pi}=-1$.
+- j) **N.** Krožnici s središčema $1-2i$, $-2$ in polmeroma $2$, $1$: razdalja središč je $\lvert3-2i\rvert=\sqrt{13}>3=2+1$, zato se ne sekata.
+- k) **P.** $zw=2e^{i(\pi/6+2\pi/3)}=2e^{i5\pi/6}$, $\operatorname{Im}(zw)=2\sin\frac{5\pi}6=1>0$.
+- l) **P.** $\lvert z-4\rvert-\lvert z+4\rvert=6$: razlika razdalj do gorišč $\pm4$ je $6<8$, to je ena veja hiperbole (neskončno točk). Npr. $z=-3$: $7=1+6$.
+
+---
+
 ## Ponovitev lekcije 1
 
 ### P1. (L1, 3 b)
