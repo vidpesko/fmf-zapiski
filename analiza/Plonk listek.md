@@ -83,6 +83,28 @@ Rotacija okoli $s$ za kot $\alpha$: $z\mapsto s+e^{i\alpha}(z-s)$
 - $\lvert z-a\rvert=\lvert z-b\rvert$: simetrala daljice $ab$.
 - $\lvert z-a\rvert+\lvert z-b\rvert=2c$: elipsa z gorišči $a,b$.
 - Enačba z $\lvert z\rvert$ in $\bar z$: piši $z=x+iy$ ali $z=re^{i\varphi}$ in primerjaj absolutni vrednosti ter argumenta.
+- $\lvert z-a\rvert=k\lvert z-b\rvert$, $k\ne1$: krožnica (Apolonij).
+- $z^n\in$ premica skozi $0$ ⟹ $z$ na $n$ premicah skozi $0$ (argument deli z $n$).
+- $w^2\in\mathbb R\iff w\in\mathbb R$ ali $w\in i\mathbb R$.
+
+**Recepti in triki (lekcija 2)**
+- $z^n=\bar z$: loči $z=0$, nato pomnoži z $z$: $z^{n+1}=\lvert z\rvert^2$.
+- Le $z^k$, $\bar z^k$, $\lvert z\rvert^{2k}$ v enačbi: substitucija $w=z^k$.
+- Razcep: $z^5-z^4+z-1=(z-1)(z^4+1)$.
+- $\sqrt{a+bi}$: $(u+iv)^2=a+bi$ ⟹ $u^2-v^2=a$, $2uv=b$.
+- $z\in\mathbb R\iff z=\bar z$
+- $z\in i\mathbb R\iff z=-\bar z$
+- $\lvert z\rvert=1\iff\bar z=\frac1z$
+- $\alpha z+\bar\alpha\bar z=2\operatorname{Re}(\alpha z)$
+- $\lvert z+w\rvert=\lvert z\rvert+\lvert w\rvert$ ⟺ $z,w$ v isti smeri.
+- Realni koeficienti ⟹ ničle v konjugiranih parih.
+- Kvadrat s središčem $s$, oglišče $a$: $s+i^k(a-s)$.
+- Enakostranični trikotnik s težiščem $s$: $b=s+\omega(a-s)$, $c=s+\omega^2(a-s)$, $\omega=e^{2\pi i/3}$.
+- $1+\omega+\omega^2=0$
+- $\lvert e^{i\varphi}-1\rvert=2\lvert\sin\frac\varphi2\rvert$
+- $1+e^{i\varphi}=2\cos\frac\varphi2\,e^{i\varphi/2}$
+- $\sum_{k=0}^ne^{ik\varphi}=\frac{e^{i(n+1)\varphi}-1}{e^{i\varphi}-1}$
+- $\cos n\varphi$, $\sin n\varphi$: razvij $(\cos\varphi+i\sin\varphi)^n$ binomsko.
 
 ## 3. Moč množic (tip D)
 

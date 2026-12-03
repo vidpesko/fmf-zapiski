@@ -9,9 +9,14 @@ datum: 2026-12-02
 
 **Tipa C in F** iz [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]: skupaj se pojavita v skoraj vsakem kolokviju (10–20 točk). Vir: vaje *sklop 1* (`ana1_sklop_1_naloge`), domače naloge DN 1–3 in kolokviji 2014/15–2018/19.
 
-**Teorija za kolokvij (30–45 min):** nauči se izreke **T1–T6 in T25–T28** iz [[analiza/Izreki in dokazi|Izreki in dokazi]] (izjava + dokaz), predvsem ⭐: $\sqrt2\notin\mathbb Q$, karakterizacija supremuma, Arhimedska lastnost, Bernoulli, Dedekindov aksiom (dokaz z rezi).
+**Teorija za kolokvij:** vsi izreki s predavanj za to poglavje (T1–T6, T25–T28) so spodaj v teoriji, vsak pri svoji temi, z dokazom. Najpomembnejši so označeni z ⭐: $\sqrt2\notin\mathbb Q$, karakterizacija supremuma, Arhimedska lastnost, Bernoulli, Dedekindov aksiom. Pregled vse teorije za kolokvij: [[analiza/Izreki in dokazi|Izreki in dokazi]].
 
-**Čas: ~3 h.** Najprej preberi teorijo (20 min), nato reši naloge, označene z ⭐ (obvezne, ~2 h). Ostale so za utrjevanje, če ostane čas. Rešitve odpri šele, ko nalogo rešiš ali se zatakneš za več kot 10 min.
+**Čas: ~3,5 h.**
+1. Teorija z izreki (45 min): pri vsakem izreku preberi dokaz, nato ga pokrij in napiši sam.
+2. Naloge z ⭐ (~2 h), vključno s teoretičnimi nalogami v razdelku F.
+3. Ostale naloge so za utrjevanje, če ostane čas.
+
+Rešitve odpri šele, ko nalogo rešiš ali se zatakneš za več kot 10 min.
 
 ---
 
@@ -31,6 +36,12 @@ Uporabno:
 - $\lvert A\rvert>B \iff A>B$ ali $A<-B$
 - $\lvert A\rvert\ge\lvert B\rvert \iff A^2\ge B^2$
 
+**Izreki s predavanj** (teoretični del kolokvija: nauči se izjavo in dokaz)
+
+#### Izrek T28: Trikotniška neenakost v $\mathbb R$
+$\lvert x+y\rvert\le\lvert x\rvert+\lvert y\rvert$ in $\big\lvert\lvert x\rvert-\lvert y\rvert\big\rvert\le\lvert x\pm y\rvert$.
+**Dokaz.** Primeri po predznakih: če sta $x,y$ istega predznaka, velja enakost; če $x>0>y$, je $\lvert x+y\rvert$ enako $\lvert x\rvert-\lvert y\rvert$ ali $\lvert y\rvert-\lvert x\rvert$, oboje $\le\lvert x\rvert+\lvert y\rvert$. Druga: $\lvert x\rvert=\lvert(x+y)-y\rvert\le\lvert x+y\rvert+\lvert y\rvert$, torej $\lvert x\rvert-\lvert y\rvert\le\lvert x+y\rvert$; simetrično. ∎
+
 ### Supremum in infimum
 - $M$ je **zgornja meja** $A$, če $a\le M$ za vse $a\in A$.
 - $\sup A$ je **najmanjša** zgornja meja: $M=\sup A$ ⟺ (i) $a\le M$ za vse $a\in A$ **in** (ii) za vsak $\varepsilon>0$ obstaja $a\in A$ z $a>M-\varepsilon$.
@@ -42,11 +53,52 @@ Uporabno:
 
 **Recept za množico, podano z neenačbo:** reši neenačbo, dobiš unijo intervalov; robne točke so $\inf$/$\sup$; zaprt rob pomeni $\min$/$\max$.
 
+**Izreki s predavanj** (teoretični del kolokvija: nauči se izjavo in dokaz)
+
+#### Izrek T2 ⭐: Karakterizacija supremuma
+$M=\sup A$ ⟺ (i) $a\le M$ za vse $a\in A$ in (ii) za vsak $\varepsilon>0$ obstaja $a\in A$, da je $a>M-\varepsilon$.
+**Dokaz.** (⇒) (i) je definicija zgornje meje. Če bi za nek $\varepsilon$ veljalo $a\le M-\varepsilon$ za vse $a$, bi bil $M-\varepsilon$ manjša zgornja meja. (⇐) Po (i) je $M$ zgornja meja. Če bi bila $M'<M$ zgornja meja, vzemi $\varepsilon=M-M'$: po (ii) obstaja $a>M'$, protislovje. ∎
+
+#### Izrek T25 ⭐: Dedekindov aksiom (izrek o supremumu)
+Vsaka neprazna navzgor omejena množica $\mathcal A\subset\mathbb R$ ima natančno zgornjo mejo.
+**Dokaz (z rezi, kot na predavanjih).** Realna števila so rezi; $A\le B$ pomeni $A\subseteq B$. Naj bo $B$ zgornja meja množice $\mathcal A$. Definiraj $C=\bigcup_{A\in\mathcal A}A$.
+- $C$ je rez: $C\ne\emptyset$ (vsebuje neki $A\ne\emptyset$); $C\subseteq B$, torej $C\ne\mathbb Q$; če $p\in C$, je $p\in A$ za nek $A$, in vsak $q<p$ je v $A\subseteq C$; $A$ nima največjega elementa, zato ga nima niti $C$ pri $p$.
+- $C$ je zgornja meja: $A\subseteq C$ za vse $A\in\mathcal A$.
+- $C$ je najmanjša: če $D<C$, obstaja $s\in C\setminus D$, torej $s\in A$ za nek $A$, in $D<A$; $D$ ni zgornja meja. ∎
+Infimum: $\inf\mathcal A=-\sup(-\mathcal A)$.
+
+#### Izrek T6: $\mathbb Q$ nima lastnosti supremuma
+$A=\{q\in\mathbb Q\mid q>0,\ q^2<2\}$ je navzgor omejena (z $2$), a v $\mathbb Q$ nima supremuma. Zato potrebujemo $\mathbb R$ (Dedekindovi rezi).
+**Dokaz (s predavanj).** Za racionalen $a>0$ naj bo $q=\frac{2a+2}{a+2}\in\mathbb Q$. Izračun:
+$q-a=\frac{2-a^2}{a+2}$
+$q^2-2=\frac{2(a^2-2)}{(a+2)^2}$
+- Če $a^2<2$: $q>a$ in $q^2<2$, torej $A$ nima največjega elementa.
+- Če $a^2>2$: $q<a$ in $q^2>2$, torej med racionalnimi zgornjimi mejami ni najmanjše.
+- $a^2=2$ ni mogoče (T1).
+
+Torej v $\mathbb Q$ ni najmanjše zgornje meje množice $A$. ∎
+
+#### Izrek T3 ⭐: Arhimedska lastnost
+Za vsak $x\in\mathbb R$ obstaja $n\in\mathbb N$, da je $n>x$.
+**Dokaz.** Sicer bi bila $\mathbb N$ navzgor omejena in bi imela $s=\sup\mathbb N$ (Dedekindov aksiom). Po T2 obstaja $n>s-1$, torej $n+1>s$ in $n+1\in\mathbb N$. Protislovje. ∎
+*Posledica:* za vsak $\varepsilon>0$ obstaja $n$ z $\frac1n<\varepsilon$.
+
+#### Izrek T4: Gostota $\mathbb Q$ v $\mathbb R$
+Za $a<b$ obstaja $q\in\mathbb Q$ z $a<q<b$.
+**Dokaz.** Po T3 izberi $n$ z $\frac1n<b-a$. Naj bo $m$ najmanjše celo število z $m>na$ (obstaja po T3). Potem $m-1\le na<m$, torej $a<\frac mn\le a+\frac1n<b$. ∎
+*Posledica:* med $a<b$ je tudi iracionalno število: $q\sqrt2$ za $q\in(\frac a{\sqrt2},\frac b{\sqrt2})$, $q\ne0$.
+
 ### Matematična indukcija
 - **Baza:** trditev za $n=1$ (ali prvi $n_0$).
 - **Korak:** predpostavi $P(n)$, dokaži $P(n+1)$. V izrazu za $n+1$ **poišči izraz za $n$** in uporabi predpostavko.
 - Deljivost: $a^{n+1}-b=a(a^n-b)+(ab-b)$.
 - Neenakost: v koraku pogosto potrebuješ še eno pomožno neenakost (npr. Bernoulli $(1+x)^n\ge1+nx$ ali $(1+\frac1n)^n<e$).
+
+**Izreki s predavanj** (teoretični del kolokvija: nauči se izjavo in dokaz)
+
+#### Izrek T5 ⭐: Bernoullijeva neenakost
+Za $x\ge-1$ in $n\in\mathbb N$ velja $(1+x)^n\ge1+nx$.
+**Dokaz (indukcija).** $n=1$: enakost. Korak: $(1+x)^{n+1}=(1+x)^n(1+x)\ge(1+nx)(1+x)=1+(n+1)x+nx^2\ge1+(n+1)x$; pri prvem neenačaju smo pomnožili z $1+x\ge0$. ∎
 
 ### Iracionalnost
 - **$\sqrt n$ je naravno ali iracionalno** (vaje 1.3). Torej: $\sqrt n$ racionalno ⟺ $n$ je popoln kvadrat.
@@ -56,6 +108,18 @@ Uporabno:
 - iracionalno $+$ iracionalno je lahko karkoli ($\sqrt2+(-\sqrt2)=0$)
 - **Trik za vsote korenov:** če je $r=\sqrt a+\sqrt b$ racionalen, kvadriraj ali uporabi $\sqrt b-\sqrt a=\frac{b-a}{r}$.
 - **Gostota:** med poljubnima $a<b$ obstajata racionalno in iracionalno število.
+
+**Izreki s predavanj** (teoretični del kolokvija: nauči se izjavo in dokaz)
+
+#### Izrek T1 ⭐: $\sqrt2$ ni racionalno število
+**Dokaz.** Denimo $\sqrt2=\frac pq$, okrajšano. Potem $p^2=2q^2$, torej je $p^2$ sod in zato $p$ sod: $p=2k$. Od tod $4k^2=2q^2$, $q^2=2k^2$, torej je tudi $q$ sod. Protislovje z okrajšanostjo. ∎
+*Posplošitev:* $\sqrt n$ je naravno ali iracionalno (vaje 1.3).
+
+#### Izrek T26: Decimalni zapis: periodičen ⟺ racionalen
+**Dokaz.** (⇒) Če $x=d'.d_1\dots d_k\overline{d_{k+1}\dots d_{k+m}}$, je $10^{k+m}x-10^kx$ celo število, torej $x=\frac{\text{celo}}{10^{k+m}-10^k}\in\mathbb Q$. (⇐) Pri deljenju $m:n$ so ostanki iz $\{0,1,\dots,n-1\}$; po največ $n$ korakih se ostanek ponovi (ali deljenje konča), od tam se cifre ponavljajo. ∎
+
+#### Izrek T27: Obstoj $n$-tega korena
+Za $x>0$ in $n\in\mathbb N$ obstaja natanko en $y>0$ z $y^n=x$. Dokaz: $E=\{t\ge0\mid t^n<x\}$, $y=\sup E$ (T25), pokaži, da $y^n<x$ in $y^n>x$ vodita v protislovje. Celoten dokaz: [[analiza/_rešitve/Lekcija 1 - rešitve|Lekcija 1 - rešitve]], naloga 32 (vaje 1.15).
 
 ---
 
@@ -180,6 +244,40 @@ Definicija: **Dedekindov rez** je $A\subset\mathbb Q$, za katero velja (1) $A\ne
 
 ---
 
+## F. Teoretične naloge (teoretični del kolokvija)
+
+**33. ⭐ Izreci in dokaži** (brez gledanja v teorijo, nato primerjaj):
+- a) $\sqrt2$ ni racionalno število. (T1)
+- b) Karakterizacija supremuma z $\varepsilon$. (T2)
+- c) Arhimedska lastnost; pri dokazu uporabi Dedekindov aksiom. (T3)
+- d) $\mathbb Q$ je gosta v $\mathbb R$. (T4)
+- e) Bernoullijeva neenakost. (T5)
+- f) $\mathbb Q$ nima lastnosti supremuma. (T6)
+- g) Dedekindov aksiom, dokaz z rezi. (T25)
+
+**34. ⭐ (P/N trditve s kolokvijev 2014/15–2020/21)** Ali je trditev pravilna (P) ali napačna (N)? Odgovor **utemelji**: dokaz ali protiprimer.
+- a) (2014/15) Vsaka podmnožica realnih števil ima natančno zgornjo mejo.
+- b) (2014/15) Če je $x$ racionalno število in $y$ iracionalno število, obstaja med njima tako racionalno število $z$, da je $x\ne z$.
+- c) (2015/16) Naj bo $A\subset\mathbb R$ taka neprazna podmnožica, da za vsak njen element $a\in A$ velja $a\le\pi$. Potem ima množica $A$ natančno zgornjo mejo.
+- d) (2015/16) Obstajata pozitivni iracionalni števili $x$ in $y$, da je število $x^y$ racionalno.
+- e) (2015/16) Množica $M=\{\frac q{2015}\mid q\in\mathbb Q\}$ je povsod gosta podmnožica realnih števil.
+- f) (2015/16) Vsaka navzdol omejena množica vsebuje najmanjši element.
+- g) (2016/17) Vsaka navzgor omejena množica $A\subset\mathbb R$ ima največji element.
+- h) (2016/17) Za vsako naravno število $n$ je $\binom n0+\binom n1+\binom n2+\dots+\binom n{n-1}+\binom nn=2^n$.
+- i) (2016/17) Naj bo število $q$ racionalno, število $r$ pa iracionalno. Število $qr$ je potem iracionalno.
+- j) (2017/18) Vsota dveh iracionalnih števil je vedno iracionalno število.
+- k) (2017/18) Množica $A=\{x\in\mathbb R\mid x^2<4\}$ določa nek Dedekindov rez.
+- l) (2018/19) Unija in presek dveh različnih Dedekindovih rezov sta spet Dedekindova reza.
+- m) (2018/19) Kvadratni koren pozitivnega iracionalnega števila je iracionalno število.
+- n) (2019/20) Podmnožica realnih števil $A=\{\sin(\frac1x)\mid x>0\}\subset\mathbb R$ ima natančno zgornjo mejo.
+- o) (2019/20) Naj bo $A$ Dedekindov rez, ki predstavlja število $x$. Množica $-A=\{-a\mid a\in A\}$ je potem Dedekindov rez, ki predstavlja število $-x$.
+- p) (2019/20) Če je realno število $x>0$ iracionalno, je za vsak $n\in\mathbb N$ iracionalno tudi število $\sqrt[n]x$.
+- q) (2020/21) Množica $A=\{q\in\mathbb Q\mid q^3+q<0\}$ določa Dedekindov rez.
+- r) (2020/21) Če je $A$ omejena množica iracionalnih števil, je tudi njen supremum iracionalno število.
+- s) (2020/21) Število $2020-\sqrt e$ je iracionalno.
+
+---
+
 ## Po reševanju
 - Napake mi pošlji (ali jih vpiši v [[analiza/Dnevnik napak|Dnevnik napak]]).
-- Jutri ([[analiza/Plan|Plan]], dan 2): kompleksna števila + ponovitev: 2 neenačbi in 1 sup/inf iz te lekcije.
+- Naslednja: [[analiza/Lekcije/Lekcija 2 - Kompleksna števila|Lekcija 2 - Kompleksna števila]].

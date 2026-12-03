@@ -273,3 +273,31 @@ $A=\{t\ge0\mid t^n<x\}$ je neprazna ($0\in A$) in omejena z $1+x$ (ker $(1+x)^n>
 - Če $y^n>x$: za majhen $h>0$ je $(y-h)^n>y^n-nhy^{n-1}>x$, torej je $y-h$ tudi zgornja meja, $y$ ni najmanjša.
 
 Torej $y^n=x$. Enoličnost: $t\mapsto t^n$ na $(0,\infty)$ strogo narašča.
+
+---
+
+## F. Teoretične naloge
+
+### 33. Izreci in dokaži
+Primerjaj s teorijo v [[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost|Lekciji 1]] (izreki T1–T6, T25). Preveri: ali si napisal **natančno izjavo** (vse predpostavke, npr. »neprazna« in »navzgor omejena« pri T25, $x\ge-1$ pri T5) in ali je vsak korak dokaza utemeljen.
+
+### 34. P/N trditve (uradni odgovori + utemeljitev)
+- a) **N.** $\emptyset$ ali $\mathbb N$ (ni navzgor omejena) nimata natančne zgornje meje v $\mathbb R$.
+- b) **P.** $x\ne y$, ker je eno racionalno, drugo ne. Po gostoti (T4) med njima leži racionalen $z$; ker leži strogo vmes, je $z\ne x$.
+- c) **P.** $A$ je neprazna in navzgor omejena s $\pi$, po Dedekindovem aksiomu (T25) ima supremum.
+- d) **P.** Vzemi $x=y=\sqrt2$. Če je $\sqrt2^{\sqrt2}$ racionalno, smo končali. Sicer vzemi $x=\sqrt2^{\sqrt2}$, $y=\sqrt2$: $x^y=\sqrt2^{2}=2$.
+- e) **P.** $M=\mathbb Q$ (vsak $r\in\mathbb Q$ je $\frac{2015r}{2015}$), $\mathbb Q$ pa je gosta v $\mathbb R$ (T4).
+- f) **N.** $(0,1)$ je navzdol omejena z $0$, a nima najmanjšega elementa ($\inf=0\notin(0,1)$).
+- g) **N.** $(0,1)$: $\sup=1$ ni element množice.
+- h) **P.** Binomska formula: $2^n=(1+1)^n=\sum_{k=0}^n\binom nk$.
+- i) **N.** $q=0$: $qr=0$ je racionalno. (Za $q\ne0$ trditev velja.)
+- j) **N.** $\sqrt2+(-\sqrt2)=0$.
+- k) **N.** Rez je podmnožica $\mathbb Q$, zaprta navzdol. $A=(-2,2)$ vsebuje $1$, ne pa $-3<1$, in ni podmnožica $\mathbb Q$.
+- l) **P.** Reza sta primerljiva: če $a\in A\setminus B$, je vsak $b\in B$ manjši od $a$ (sicer bi bil $a\le b$ in $a\in B$), torej $B\subseteq A$. Zato sta $A\cup B$ in $A\cap B$ kar večji oziroma manjši od obeh rezov.
+- m) **P.** Če bi bil $\sqrt x=q\in\mathbb Q$, bi bil $x=q^2\in\mathbb Q$.
+- n) **P.** $A\subseteq[-1,1]$ je neprazna in navzgor omejena, zato ima supremum (T25). Celo $\max A=1$ pri $x=\frac2\pi$.
+- o) **N.** $-A$ ni zaprta navzdol. Primer: $A=\{q\in\mathbb Q\mid q<0\}$ (število $0$), $-A=\{q>0\}$ vsebuje $1$, ne pa $-1<1$.
+- p) **P.** Če bi bil $\sqrt[n]x=q\in\mathbb Q$, bi bil $x=q^n\in\mathbb Q$.
+- q) **P.** $q^3+q=q(q^2+1)<0\iff q<0$. $A=\{q\in\mathbb Q\mid q<0\}$ je neprazna, različna od $\mathbb Q$, zaprta navzdol in brez največjega elementa: rez, ki predstavlja $0$.
+- r) **N.** $A=\{-\frac{\sqrt2}n\mid n\in\mathbb N\}$: vsi elementi so iracionalni, $\sup A=0\in\mathbb Q$.
+- s) **P.** Če bi bil $2020-\sqrt e=q\in\mathbb Q$, bi bil $\sqrt e=2020-q$ racionalen in $e=(\sqrt e)^2$ racionalen, protislovje ($e$ je iracionalno).

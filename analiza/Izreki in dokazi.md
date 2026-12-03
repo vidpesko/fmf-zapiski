@@ -10,6 +10,16 @@ Na kolokviju sta **2 teoretični nalogi s predavanj**, vsaka dvigne oceno za 1 (
 
 ⭐ = najverjetneje (osnovni izreki poglavja, kratki dokazi).
 
+**Kako je organizirano:** ta zapisek je **pregled vse teorije** za kolokvij. Iste izreke z dokazi najdeš tudi v lekcijah, vsakega pri temi, kjer ga potrebuješ, skupaj s teoretičnimi nalogami s kolokvijev (P/N trditve z utemeljitvijo). Ko se izrek v lekciji popravi ali doda, se posodobi tudi tukaj.
+
+| Poglavje | Izreki | Lekcija |
+|---|---|---|
+| A. Števila | T1–T6, T25–T28 | [[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost\|Lekcija 1]] |
+| B. Kompleksna števila | T7–T9, T29 | [[analiza/Lekcije/Lekcija 2 - Kompleksna števila\|Lekcija 2]] |
+| C. Moč množic | T10–T14 | Lekcija 3 (pet 4. 12.) |
+| D. Zaporedja, limite | T15–T18, T20, T24, T31–T35 | Lekcija 4 (sob 5. 12.) |
+| D. Izreki o konvergenci | T19, T30, T21, T22, T23 | Lekcija 5 (ned 6. 12.) |
+
 > **Preverjeno 2. 12.** z zapiski predavanj na tvojem računalniku (`Gradivo/Zapiski predavanj`: 1. števila, 2. zaporedja; zapiski so iz let 2017/18–2018/19) in s skripto Globevnik–Brojan (`skripta.pdf`, pogl. 1–2). Izreki, ki jih v zapiskih ni, so označeni *(ni v zapiskih)*: tisti so manj verjetni. Številke T so naše, ne s predavanj.
 
 ---
@@ -39,7 +49,15 @@ Za $x\ge-1$ in $n\in\mathbb N$ velja $(1+x)^n\ge1+nx$.
 **Dokaz (indukcija).** $n=1$: enakost. Korak: $(1+x)^{n+1}=(1+x)^n(1+x)\ge(1+nx)(1+x)=1+(n+1)x+nx^2\ge1+(n+1)x$; pri prvem neenačaju smo pomnožili z $1+x\ge0$. ∎
 
 ### T6 $\mathbb Q$ nima lastnosti supremuma
-$A=\{q\in\mathbb Q\mid q^2<2\}$ je navzgor omejena, a nima supremuma v $\mathbb Q$ (ker bi bil enak $\sqrt2\notin\mathbb Q$, T1). Zato potrebujemo $\mathbb R$ (Dedekindovi rezi). (V zapiskih: dokaz, da je $q=\frac{2a+2}{a+2}$ večji od $a$ in še vedno $q^2<2$.)
+$A=\{q\in\mathbb Q\mid q>0,\ q^2<2\}$ je navzgor omejena (z $2$), a v $\mathbb Q$ nima supremuma. Zato potrebujemo $\mathbb R$ (Dedekindovi rezi).
+**Dokaz (s predavanj).** Za racionalen $a>0$ naj bo $q=\frac{2a+2}{a+2}\in\mathbb Q$. Izračun:
+$q-a=\frac{2-a^2}{a+2}$
+$q^2-2=\frac{2(a^2-2)}{(a+2)^2}$
+- Če $a^2<2$: $q>a$ in $q^2<2$, torej $A$ nima največjega elementa.
+- Če $a^2>2$: $q<a$ in $q^2>2$, torej med racionalnimi zgornjimi mejami ni najmanjše.
+- $a^2=2$ ni mogoče (T1).
+
+Torej v $\mathbb Q$ ni najmanjše zgornje meje množice $A$. ∎
 
 ### T25 ⭐ Dedekindov aksiom (izrek o supremumu)
 Vsaka neprazna navzgor omejena množica $\mathcal A\subset\mathbb R$ ima natančno zgornjo mejo.
@@ -189,11 +207,7 @@ $\limsup a_n$ = največje stekališče, $\liminf a_n$ = najmanjše.
 ---
 
 ## Kako se učiti
-- Vsak dan se nauči izreke iz poglavja te lekcije (glej [[analiza/Plan|Plan]]), ~30–45 min:
-  - L1 (števila): T1–T6, T25–T28
-  - L2 (kompleksna): T7–T9, T29
-  - L3 (moč): T10–T14
-  - L4 (limite): T15–T18, T20, T24, T31–T35
-  - L5 (konvergenca): T19, T30, T21, T22, T23
+- Izreke se učiš sproti v lekcijah (tabela zgoraj): preberi dokaz, ga pokrij in napiši sam. Teoretične naloge v vsaki lekciji (razdelek F) so za preverjanje.
+- Ta zapisek uporabi za ponavljanje celote, npr. v nedeljo in ponedeljek pred kolokvijem.
 - Test: pokrij dokaz, napiši izjavo in dokaz na prazen list, primerjaj.
 - Na plonk listku naj bodo **izjave in ključni koraki** (ideja v eni vrstici), ne celi dokazi.
