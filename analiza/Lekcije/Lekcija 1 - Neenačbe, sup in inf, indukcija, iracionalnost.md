@@ -159,7 +159,7 @@ Za $x>0$ in $n\in\mathbb N$ obstaja natanko en $y>0$ z $y^n=x$. Dokaz: $E=\{t\ge
 - b) $B=\{x\in(0,1)\mid x$ ima v decimalnem zapisu vsaj eno enko$\}$
 - c) $C_c=\left\{\dfrac{1}{1+e^{cx}}\;\middle|\;x\ge0\right\}$, kjer je $c\in\mathbb R$.
 
-**7. (vaje 1.12)** Naj bosta $A$ in $B$ podmnožici v $\mathbb R$. Vsota in razlika množic sta definirani s predpisom $A\pm B=\{a\pm b\mid a\in A,\ b\in B\}$. Dokaži spodnje enakosti. Kdaj so te formule smiselne?
+**7. ⭐ (vaje 1.12; dokazna)** Naj bosta $A$ in $B$ podmnožici v $\mathbb R$. Vsota in razlika množic sta definirani s predpisom $A\pm B=\{a\pm b\mid a\in A,\ b\in B\}$. Dokaži spodnje enakosti. Kdaj so te formule smiselne?
 - a) $\inf(A+B)=\inf A+\inf B$
 - b) $\sup(A+B)=\sup A+\sup B$
 - c) $\inf(A-B)=\inf A-\sup B$
@@ -240,13 +240,22 @@ Definicija: **Dedekindov rez** je $A\subset\mathbb Q$, za katero velja (1) $A\ne
 
 **31. (vaje 1.14)** Definirajmo rez $\sqrt2=\{q\in\mathbb Q\mid q<0$ ali $q^2<2\}$. Dokaži, da velja $\sqrt2\cdot\sqrt2=2^*$.
 
-**32. (vaje 1.15)** Z uporabo Dedekindovega aksioma dokaži, da za vsak realen $x>0$ in vsak $n\in\mathbb N$ obstaja natanko eno realno število $y=\sqrt[n]x>0$, da velja $y^n=x$.
+**32. (vaje 1.15; dokazna)** Z uporabo Dedekindovega aksioma dokaži, da za vsak realen $x>0$ in vsak $n\in\mathbb N$ obstaja natanko eno realno število $y=\sqrt[n]x>0$, da velja $y^n=x$.
 
 ---
 
 ## F. Teoretične naloge (teoretični del kolokvija)
 
-**33. ⭐ Izreci in dokaži** (brez gledanja v teorijo, nato primerjaj):
+Letošnji **teoretični nalogi** sta najverjetneje **dokazni nalogi** kot 4. in 5. naloga kolokvija 2025/26 (moč množice zaporedij s Cauchyjevim pogojem; dokaz z definicijo supremuma za nov pojem). Pri takih nalogah ni recepta: prebereš definicijo in dokažeš z izreki iz teorije. Za to poglavje so take naloge:
+- iz te lekcije: 7 (supremum vsote množic), 18 in 19 (indukcija), 28 in 29 (iracionalnost), 32 (obstoj korena z Dedekindovim aksiomom);
+- s kolokvijev: 33 in 34 spodaj.
+
+**33. ⭐ (kolokvij 2019/20, 2. naloga)** Liho število otrok (predpostavimo, da so vsaj trije) se razporedi po travniku, tako da razdalja med nobenima dvema otrokoma ni enaka. Na znak vsak vzame svoj vodni balon in ga vrže v osebo, ki mu je najbližje, in jo zadene ter zmoči. Z indukcijo dokaži, da vsaj ena oseba ostane suha. (Namig: kaj se zgodi z dvojico, ki si je najbližje?)
+
+**34. ⭐ (kolokvij 2015/16, 3. naloga a)** Pokaži, da za vsak $n\in\mathbb N$ velja enakost
+$$\underbrace{\sqrt{2+\sqrt{2+\dots+\sqrt{2+\sqrt2}}}}_{n\text{ korenov}}=2\cos\frac{\pi}{2^{n+1}}.$$
+
+**35. Izreci in dokaži** (brez gledanja v teorijo, nato primerjaj):
 - a) $\sqrt2$ ni racionalno število. (T1)
 - b) Karakterizacija supremuma z $\varepsilon$. (T2)
 - c) Arhimedska lastnost; pri dokazu uporabi Dedekindov aksiom. (T3)
@@ -255,7 +264,7 @@ Definicija: **Dedekindov rez** je $A\subset\mathbb Q$, za katero velja (1) $A\ne
 - f) $\mathbb Q$ nima lastnosti supremuma. (T6)
 - g) Dedekindov aksiom, dokaz z rezi. (T25)
 
-**34. ⭐ (P/N trditve s kolokvijev 2014/15–2020/21)** Ali je trditev pravilna (P) ali napačna (N)? Odgovor **utemelji**: dokaz ali protiprimer.
+**36. (P/N trditve s kolokvijev 2014/15–2020/21; za preverjanje definicij)** Ali je trditev pravilna (P) ali napačna (N)? Odgovor **utemelji**: dokaz ali protiprimer.
 - a) (2014/15) Vsaka podmnožica realnih števil ima natančno zgornjo mejo.
 - b) (2014/15) Če je $x$ racionalno število in $y$ iracionalno število, obstaja med njima tako racionalno število $z$, da je $x\ne z$.
 - c) (2015/16) Naj bo $A\subset\mathbb R$ taka neprazna podmnožica, da za vsak njen element $a\in A$ velja $a\le\pi$. Potem ima množica $A$ natančno zgornjo mejo.

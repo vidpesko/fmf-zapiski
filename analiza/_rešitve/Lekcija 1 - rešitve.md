@@ -278,10 +278,25 @@ Torej $y^n=x$. Enoličnost: $t\mapsto t^n$ na $(0,\infty)$ strogo narašča.
 
 ## F. Teoretične naloge
 
-### 33. Izreci in dokaži
+### 33. (kolokvij 2019/20, 2. naloga)
+Indukcija po številu otrok $2k+1$, $k\ge1$.
+- **Baza** ($3$ otroci $A,B,C$): naj bosta $A$ in $B$ najbližja para. Vržeta drug v drugega, zato $C$ ostane suh.
+- **Korak** ($2k+1\to2k+3$): naj bosta $A,B$ najbližja dvojica; zmočita drug drugega. Preostalih je $2k+1$ otrok.
+  - Če nihče od njih ne vrže v $A$ ali $B$, mečejo samo med seboj in po indukcijski predpostavki eden ostane suh.
+  - Če kdo od njih vrže v $A$ ali $B$, potem preostalih $2k+1$ otrok dobi največ $2k$ balonov, zato vsaj eden ostane suh.
+
+Točkovanje: baza 3, korak 4, primer, ko predpostavke ne moremo uporabiti, 3 (od 10). Ključno: razdeli na primera in ne pozabi drugega.
+
+### 34. (kolokvij 2015/16, 3. naloga a)
+- **Baza** $n=1$: $\sqrt2=2\cos\frac\pi4$.
+- **Korak:** po predpostavki je $n+1$ korenov enako $\sqrt{2+2\cos\frac\pi{2^{n+1}}}$. Z $1+\cos2t=2\cos^2t$ za $t=\frac\pi{2^{n+2}}$:
+$\sqrt{2(1+\cos2t)}=\sqrt{4\cos^2t}=2\lvert\cos t\rvert=2\cos\frac\pi{2^{n+2}}$,
+ker je $t\in(0,\frac\pi2)$ in zato $\cos t>0$. ∎
+
+### 35. Izreci in dokaži
 Primerjaj s teorijo v [[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost|Lekciji 1]] (izreki T1–T6, T25). Preveri: ali si napisal **natančno izjavo** (vse predpostavke, npr. »neprazna« in »navzgor omejena« pri T25, $x\ge-1$ pri T5) in ali je vsak korak dokaza utemeljen.
 
-### 34. P/N trditve (uradni odgovori + utemeljitev)
+### 36. P/N trditve (uradni odgovori + utemeljitev)
 - a) **N.** $\emptyset$ ali $\mathbb N$ (ni navzgor omejena) nimata natančne zgornje meje v $\mathbb R$.
 - b) **P.** $x\ne y$, ker je eno racionalno, drugo ne. Po gostoti (T4) med njima leži racionalen $z$; ker leži strogo vmes, je $z\ne x$.
 - c) **P.** $A$ je neprazna in navzgor omejena s $\pi$, po Dedekindovem aksiomu (T25) ima supremum.

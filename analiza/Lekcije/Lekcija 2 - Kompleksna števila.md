@@ -246,13 +246,21 @@ $$M=\{z\in\mathbb C\mid\operatorname{Re}(z^2)=0\},\qquad M'=\{z\in\mathbb C\mid-
 
 ## F. Teoretične naloge (teoretični del kolokvija)
 
-**40. ⭐ Izreci in dokaži** (brez gledanja v teorijo, nato primerjaj):
+Letošnji **teoretični nalogi** sta najverjetneje **dokazni nalogi** kot 4. in 5. naloga kolokvija 2025/26 (moč množice zaporedij s Cauchyjevim pogojem; dokaz z definicijo supremuma za nov pojem). Pri takih nalogah ni recepta: prebereš definicijo in dokažeš z izreki iz teorije. Za to poglavje so take naloge:
+- iz te lekcije: 19 b, 28 (kvadrati nad stranicami, lani 1. naloga), 29, 31, 36, 37;
+- s kolokvijev: 40 spodaj.
+
+**40. ⭐ (kolokvij 2013/14, 2. naloga)** Dan je izraz $f(z)=\dfrac{(1+i)(z-2-i)}{z-1}$.
+- a) Naj bo $z\ne1$ kompleksno število, za katero velja $\lvert z-i-1\rvert=1$. Dokaži, da je $f(z)$ čisto imaginarno kompleksno število.
+- b) Določi množico $A=\{z\mid f(z^3)=2i\}$.
+
+**41. Izreci in dokaži** (brez gledanja v teorijo, nato primerjaj):
 - a) $\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$ in trikotniška neenakost $\lvert z+w\rvert\le\lvert z\rvert+\lvert w\rvert$. (T7)
 - b) Množenje v polarni obliki in de Moivrova formula. (T8)
 - c) Enačba $z^n=w$, $w\ne0$, ima natanko $n$ rešitev. (T9)
 - d) Inverz kompleksnega števila $(a,b)\ne0$ in pravila za konjugacijo. (T29)
 
-**41. ⭐ (P/N trditve s kolokvijev 2014/15–2020/21)** Ali je trditev pravilna (P) ali napačna (N)? Odgovor **utemelji**: dokaz ali protiprimer.
+**42. (P/N trditve s kolokvijev 2014/15–2020/21; za preverjanje definicij)** Ali je trditev pravilna (P) ali napačna (N)? Odgovor **utemelji**: dokaz ali protiprimer.
 - a) (2014/15) Obstajata taki kompleksni števili $z,w\in\mathbb C$, da je $\lvert z\rvert=2$, $\lvert w\rvert=3$ in $\lvert z-2w\rvert=9$.
 - b) (2014/15) Enačba $z^n=z_0$, kjer je $n$ naravno število, ima $n$ različnih kompleksnih rešitev za vsako kompleksno število $z_0$.
 - c) (2015/16) Enačba $z^{2015}=z^2$ ima 2014 različnih kompleksnih rešitev.

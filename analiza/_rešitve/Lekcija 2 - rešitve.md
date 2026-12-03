@@ -359,10 +359,22 @@ Slika prvega dela je $\{\operatorname{Im}>0,\lvert z\rvert>1\}$, drugega $\{\ope
 
 ## F. Teoretične naloge
 
-### 40. Izreci in dokaži
+### 40. (kolokvij 2013/14, 2. naloga)
+**a)** Naj bo $w=z-1-i$, torej $\lvert w\rvert=1$ in $z=1+i+w$. Potem $z-2-i=w-1$, $z-1=w+i$ ($w\ne-i$, ker $z\ne1$):
+$f(z)=\frac{(1+i)(w-1)}{w+i}=\frac{(1+i)(w-1)(\bar w-i)}{\lvert w+i\rvert^2}$.
+Z $w\bar w=1$: $(w-1)(\bar w-i)=1+i-iw-\bar w$, nato
+$(1+i)(1+i-iw-\bar w)=2i-i(w+\bar w)+(w-\bar w)=2i\,(1-\operatorname{Re}w+\operatorname{Im}w)$.
+Števec je čisto imaginaren, imenovalec realen, torej je $f(z)$ čisto imaginarno. ∎
+
+**b)** $w=z^3$: $(1+i)(w-2-i)=2i(w-1)$
+$w(1+i-2i)=(1+i)(2+i)-2i=1+i$
+$w=\frac{1+i}{1-i}=i$
+$z^3=i$: $z=e^{i(\frac\pi6+\frac{2k\pi}3)}$, torej $A=\left\{\frac{\sqrt3}2+\frac i2,\ -\frac{\sqrt3}2+\frac i2,\ -i\right\}$.
+
+### 41. Izreci in dokaži
 Primerjaj s teorijo v [[analiza/Lekcije/Lekcija 2 - Kompleksna števila|Lekciji 2]] (izreki T7, T8, T9, T29). Pri T9 ne pozabi pokazati, da so rešitve za $k=0,\dots,n-1$ **različne** in da drugih ni.
 
-### 41. P/N trditve (uradni odgovori + utemeljitev)
+### 42. P/N trditve (uradni odgovori + utemeljitev)
 - a) **N.** $\lvert z-2w\rvert\le\lvert z\rvert+2\lvert w\rvert=8<9$ (trikotniška neenakost, T7).
 - b) **N.** Za $z_0=0$ je edina rešitev $z=0$. (Za $z_0\ne0$ trditev velja, T9.)
 - c) **P.** $z^2(z^{2013}-1)=0$: $z=0$ ali eden od 2013 različnih korenov enote, skupaj 2014.

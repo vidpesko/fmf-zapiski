@@ -15,7 +15,13 @@ Snov 1. kolokvija = **sklopi 1–3** z vaj: števila, kompleksna števila in mo�
 - Teme: (1) indukcija, $\mathbb Q$ vs. iracionalna, max/sup/inf; (2) kompleksna števila; (3) bijekcije; (4) zaporedja: limite, rekurzije 1. in 2. reda, izreki, ki povejo, da zaporedje konvergira; (5) teoretična.
 - **Ocena:** 3 računske naloge = največ 8; vsaka teoretična +1.
 - Dovoljen **A4 plonk listek**.
-- **Oblika teoretičnih nalog ni znana.** Na prejšnjih 1. kolokvijih ni bilo nikoli naloge »izreci in dokaži«; teorija je prišla samo kot **P/N trditve** (tip H), leta 2021/22 z naslovom »Naloga iz teorije«. Zato vadimo oboje: izreke z dokazi in P/N trditve z utemeljitvijo (razdelek F v vsaki lekciji).
+- **Teoretični nalogi = dokazni nalogi** (vid, 3. 12., po besedah asistenta): naloge kot 4. in 5. lani (moč množice zaporedij s Cauchyjevim pogojem; dokaz z definicijo supremuma za nov pojem). Na prejšnjih 1. kolokvijih ni bilo nikoli naloge »izreci in dokaži«; teorija je prišla samo kot **P/N trditve** (tip H), leta 2021/22 z naslovom »Naloga iz teorije«. Zato je v vsaki lekciji razdelek F z dokaznimi nalogami s kolokvijev, izreki in P/N trditvami.
+
+Dokazne naloge na starih kolokvijih (po poglavjih):
+- števila: indukcija z baloni (2019/20), gnezdeni koreni $=2\cos\frac\pi{2^{n+1}}$ (2015/16), $\log_2n$ (2018/19), $n!>\frac{n^n}{e^n}$ (2017/18);
+- kompleksna: $f(z)$ je čisto imaginarno (2013/14), $\bar z=\frac1z$ (2016/17), polinomi $p$ in $q$ (2021/22), kvadrati nad stranicami (2025/26);
+- moč: množice zaporedij in kodiranje z zapisom števil (2025/26), injekcije iz množic v $\mathbb C$ (2017/18, 2018/19);
+- zaporedja: $\liminf a_n+\limsup b_n\le\limsup(a_n+b_n)\le\limsup a_n+\limsup b_n$ (2021/22), Cauchyjeva zaporedja (2020/21), Hofstadterjevo zaporedje (2022/23), Hölderjeve funkcije in supremum (2025/26).
 
 ## Tipi nalog po pogostosti (stari kolokviji)
 
@@ -51,7 +57,7 @@ Snov 1. kolokvija = **sklopi 1–3** z vaj: števila, kompleksna števila in mo�
 
 ## Kolokvij 2025/26 (dodan 3. 12.)
 Lanski kolokvij (11. 12. 2025) je **najbližji letošnjemu**, zato je glavna simulacija v ponedeljek: [[analiza/Testi/Kolokvij 2025-26|Kolokvij 2025-26]].
-- 5 računskih nalog po 20 točk, **brez teoretičnih nalog in brez P/N** (letos sta namesto dveh računskih dve teoretični).
+- 5 nalog po 20 točk, brez P/N. Naloge 1–3 so računske, 4 in 5 pa dokazni, kar je **točno letošnja oblika** (3 računske + 2 teoretični).
 - 1. naloga je skoraj dobesedno vaje 2.10 (kvadrati nad stranicami štirikotnika): naloge z vaj se ponavljajo, zato jih rešuj vse.
 - Zaporedja so spet 40 točk (limita + rekurzija), moč množic je povezana z zaporedji in Cauchyjevim pogojem.
 - Točkovanje pri rekurziji: sama pajkova skica ne zadošča, utemeljiti je treba omejenost in monotonost (8 + 8 + 4 točke).
