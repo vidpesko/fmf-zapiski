@@ -24,7 +24,7 @@ Rešitve odpri šele, ko nalogo rešiš ali se zatakneš za več kot 10 min.
 
 ### Neenačbe (recept)
 1. **Definicijsko območje:** pod korenom $\ge0$, imenovalec $\ne0$.
-2. **Primeri:** razbij realno os na intervale, kjer imajo izrazi v $\lvert\cdot\rvert$ in imenovalci stalen predznak.
+2. **Primeri:** razbij realno os na intervale, kjer imajo izrazi znotraj absolutnih vrednosti in imenovalci stalen predznak (vsak je na celem intervalu ali pozitiven ali negativen).
 3. **Kvadriranje** je ekvivalentno samo, ko sta obe strani $\ge0$. Če je ena stran negativna, je neenačba v tistem primeru takoj rešena (ali nerešljiva).
 4. **Ulomek:** z imenovalcem množiš samo, ko poznaš njegov predznak. Druga pot: vse prenesi na eno stran, $\frac{P(x)}{Q(x)}>0$, in naredi tabelo predznakov ničel $P$ in $Q$.
 5. **Polinom 3. stopnje:** celoštevilske ničle so delitelji prostega člena; razcep s Hornerjem.
