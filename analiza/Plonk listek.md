@@ -22,6 +22,11 @@ Osnova je postavljena vnaprej; vsako lekcijo dopolnimo z recepti in triki, ki ji
 - $\max A$ obstaja ⟺ $\sup A\in A$.
 - Aksiom: vsaka neprazna navzgor omejena $A\subset\mathbb R$ ima $\sup$.
 - Za $\{f(n)\}$: zapiši $f(n)=c\pm\frac{\cdot}{\cdot}$ in poglej monotonost.
+- Zapis na testu (npr. $\{1+\frac1n\}$):
+  1. Monotonost (izpiši prve 3 elemente).
+  2. Dosežena stran: meja + element v $A$ ⟹ $\max=\sup$ (ali $\min=\inf$).
+  3. Druga stran: (i) meja, (ii) za vsak $\varepsilon>0$ Arhimed: $n>\frac1\varepsilon$ ⟹ element bližje kot $\varepsilon$.
+  4. Je ta vrednost v $A$? Če ne, min/max ne obstaja.
 
 **Indukcija**
 - Baza $n=1$ (ali $n_0$), korak $n\Rightarrow n+1$: v izrazu za $n+1$ **poišči** izraz za $n$.
@@ -117,6 +122,21 @@ Rotacija okoli $s$ za kot $\alpha$: $z\mapsto s+e^{i\alpha}(z-s)$
 - $(-\frac\pi2,\frac\pi2)\to\mathbb R$: $\tan x$.
 - Hotel: $[0,1)\to(0,1)$, $0\mapsto\frac12$, $\frac1n\mapsto\frac1{n+1}$, ostalo fiksno.
 - $\mathbb N\times\mathbb N\to\mathbb N$: $(m,n)\mapsto2^{m-1}(2n-1)$.
+- $\mathbb Z\to\mathbb N_0$: $k\mapsto2k$ ($k\ge0$), $k\mapsto-2k-1$ ($k<0$).
+- Ni števna: $\mathcal P(\mathbb N)$, $\{0,1\}^{\mathbb N}$, $\mathbb R\setminus\mathbb Q$, $\mathbb Z^{\mathbb N}$. Cantor: $\lvert A\rvert<\lvert\mathcal P(A)\rvert$.
+
+**Recepti in triki (lekcija 3)**
+- Števnost: razvrsti v zaporedje (tabela $n\mapsto$ element), ali injekcija v $\mathbb N$/$\mathbb Q$, ali števna unija števnih ($A=\bigcup_mA_m$, $A_m\sim\mathbb N^m$).
+- $\mathbb N^m\to\mathbb N$: $(a_1,\dots,a_m)\mapsto2^{a_1}3^{a_2}\cdots p_m^{a_m}$.
+- Neštevnost: injekcija iz $\mathcal P(\mathbb N)$ (podmnožica $S$ $\mapsto$ element, ki si zapomni $S$).
+- Kosi: vsak kos v svoj disjunktni interval ($\arctan$ da $(-\frac\pi2,\frac\pi2)$), nato CBS. Za injektivnost: slike kosov disjunktne.
+- Zaporedje $\to$ število: **desetiško** $0{,}x_1x_2\ldots$ (brez števke 9 ni dvojnih zapisov).
+- Število $\to$ zaporedje: **dvojiško**, zapis brez repa enic.
+- Množica odprtih disjunktnih intervalov $\to\mathbb Q$: v vsakem izberi racionalno število.
+- Izreži števno: $C\cup S\to C\cup T$, na $C$ identiteta, $S\to T$ bijekcija.
+- Lok $e^{it}\mapsto t$; $[0,1]\to S^1$: $x\mapsto e^{i\pi x}$.
+- $\lvert\mathbb R^2\rvert=\lvert\mathbb R\rvert$: prepletanje decimalk.
+- Bijekcija na kvadrat s »podaljšano« daljico: skrči **celo** premico (staro + novo), ne le dodanega dela.
 
 ## 4. Limite zaporedij (tip B)
 

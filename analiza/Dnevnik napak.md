@@ -10,6 +10,17 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 
 | Datum | Naloga | Tip | Napaka | Zakaj | Pravilo za naprej |
 |---|---|---|---|---|---|
+| 3. 12. | L1, 1 a | C | Ko je bila neenačba $(x-3)^2>(3-2x)(x+1)^2$, sem faktoriziral vsako stran posebej ($3-2x$ zapisal kot $x-\frac32$, brez faktorja $-2$). | Produkta na obeh straneh ne moreš primerjati; pri izpostavljanju sem izgubil koeficient. | Pri polinomski neenačbi **vse na eno stran**, primerjaj z $0$, šele nato faktoriziraj (Horner). $a-bx=-b(x-\frac ab)$. |
+| 3. 12. | L1, 1 a | C | Nisem dokončal primera $x+1<0$ ($x<-1$ in $x\ge3$). | Pozabil sem presek pogojev v primeru. | Vsak primer zaključi s presekom: »prazno« ali interval. |
+| 3. 12. | L1, 1 b | C | Diskriminanta $16-2$ namesto $16-4\cdot1\cdot1=12$; v faktorju napačen predznak ($x-2+\dots$ namesto $x+2-\sqrt3$). | Površnost pri formuli $D=b^2-4ac$. | $D=b^2-4ac$ vedno izpiši s številkami. Pri kvadratni neenačbi ne faktoriziraj: parabola navzgor je $<0$ **med** ničlama. |
+| 4. 12. | L1, 2 | C | Števec $2x^2-5x-3$ je bil pravilen, ničle pa sem dobil $6$ in $-1$ namesto $3$ in $-\frac12$: v formuli $x_{1,2}=\frac{-b\pm\sqrt D}{2a}$ nisem delil z imenovalcem $2$. | Ulomek v ulomku ($\frac{\frac52\pm\frac72}{2}$), zadnji korak izpustil. | Razcep preveri z enim številom: pri $x=0$ mora $2(x-x_1)(x-x_2)$ dati isto kot števec ($-3$). Raje reši $2x^2-5x-3=0$ brez deljenja z $2$. |
+| 4. 12. | L1, 2 | C | V tabeli predznakov na $(-\infty,-1)$ napisal $-$, čeprav so vsi štirje faktorji negativni (produkt je $+$). | Tabelo sem pisal po stolpcih pri ničlah, ne po intervalih. | Stolpci tabele so **intervali**. Za skrajno desni interval je vse $+$; pri vsaki enojni ničli se predznak zamenja. |
+| 4. 12. | L1, 4 | C | Neenačbo $\frac{\lvert x+4\rvert}{x+1}<\sqrt{x+2}$ sem kvadriral brez delitve na primere. | Leva stran je za $x<-1$ negativna, kvadriranje tam ni ekvivalentno. | Pred kvadriranjem preveri, da sta **obe strani $\ge0$**; sicer razdeli na primere po predznaku. |
+| 4. 12. | L1, 6 a | C | Za $A=\{1+\frac1n\}$ rekel $\inf=\min=2$ in sup ni dosežen (strani zamenjane). | Nisem preveril, ali členi naraščajo ali padajo. | Najprej izpiši prve 3 elemente. Če padajo, je prvi element **max**, inf je limita. |
+| 4. 12. | L1, 6 b | C | Pri dokazu $\inf B=0$ sem **izbral** konkreten $\varepsilon=0{,}0\ldots01$ in zapisal »$\varepsilon$ ni največja spodnja meja«. | Narobe razumljena karakterizacija z $\varepsilon$. | $\varepsilon>0$ je **poljuben**; zanj poiščeš element (Arhimed: $10^{-k}<\varepsilon$). Dokazuješ, da $\inf+\varepsilon$ **ni spodnja meja**. |
 
 ## Ponavljajoči se vzorci
-_(izpolnimo, ko se nabere nekaj napak)_
+- **Računske napake pri preoblikovanju** (L1 1a, 1b, 2: formula za kvadratno enačbo): po vsakem koraku preveri z enim številom, npr. $x=0$.
+- **Kvadriranje brez preverjanja predznaka** (L1 4): kvadriraš samo, ko sta obe strani $\ge0$.
+- **Karakterizacija z $\varepsilon$** (L1 6 a, b): $\varepsilon$ je poljuben, element iščeš ti.
+- **Tabela predznakov** (L1 2): stolpci so intervali, predznak se menja pri enojnih ničlah.
