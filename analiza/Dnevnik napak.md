@@ -17,8 +17,10 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 | 4. 12. | L1, 2 | C | V tabeli predznakov na $(-\infty,-1)$ napisal $-$, čeprav so vsi štirje faktorji negativni (produkt je $+$). | Tabelo sem pisal po stolpcih pri ničlah, ne po intervalih. | Stolpci tabele so **intervali**. Za skrajno desni interval je vse $+$; pri vsaki enojni ničli se predznak zamenja. |
 | 4. 12. | L1, 4 | C | Neenačbo $\frac{\lvert x+4\rvert}{x+1}<\sqrt{x+2}$ sem kvadriral brez delitve na primere. | Leva stran je za $x<-1$ negativna, kvadriranje tam ni ekvivalentno. | Pred kvadriranjem preveri, da sta **obe strani $\ge0$**; sicer razdeli na primere po predznaku. |
 | 4. 12. | L1, 6 a | C | Za $A=\{1+\frac1n\}$ rekel $\inf=\min=2$ in sup ni dosežen (strani zamenjane). | Nisem preveril, ali členi naraščajo ali padajo. | Najprej izpiši prve 3 elemente. Če padajo, je prvi element **max**, inf je limita. |
+| 4. 12. | L1, 6 b | C | Pri dokazu $\inf B=0$ sem **izbral** konkreten $\varepsilon=0{,}0\ldots01$ in zapisal »$\varepsilon$ ni največja spodnja meja«. | Narobe razumljena karakterizacija z $\varepsilon$. | $\varepsilon>0$ je **poljuben**; zanj poiščeš element (Arhimed: $10^{-k}<\varepsilon$). Dokazuješ, da $\inf+\varepsilon$ **ni spodnja meja**. |
 
 ## Ponavljajoči se vzorci
 - **Računske napake pri preoblikovanju** (L1 1a, 1b, 2: formula za kvadratno enačbo): po vsakem koraku preveri z enim številom, npr. $x=0$.
 - **Kvadriranje brez preverjanja predznaka** (L1 4): kvadriraš samo, ko sta obe strani $\ge0$.
+- **Karakterizacija z $\varepsilon$** (L1 6 a, b): $\varepsilon$ je poljuben, element iščeš ti.
 - **Tabela predznakov** (L1 2): stolpci so intervali, predznak se menja pri enojnih ničlah.
