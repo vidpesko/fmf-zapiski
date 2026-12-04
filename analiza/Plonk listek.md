@@ -22,6 +22,11 @@ Osnova je postavljena vnaprej; vsako lekcijo dopolnimo z recepti in triki, ki ji
 - $\max A$ obstaja ⟺ $\sup A\in A$.
 - Aksiom: vsaka neprazna navzgor omejena $A\subset\mathbb R$ ima $\sup$.
 - Za $\{f(n)\}$: zapiši $f(n)=c\pm\frac{\cdot}{\cdot}$ in poglej monotonost.
+- Zapis na testu (npr. $\{1+\frac1n\}$):
+  1. Monotonost (izpiši prve 3 elemente).
+  2. Dosežena stran: meja + element v $A$ ⟹ $\max=\sup$ (ali $\min=\inf$).
+  3. Druga stran: (i) meja, (ii) za vsak $\varepsilon>0$ Arhimed: $n>\frac1\varepsilon$ ⟹ element bližje kot $\varepsilon$.
+  4. Je ta vrednost v $A$? Če ne, min/max ne obstaja.
 
 **Indukcija**
 - Baza $n=1$ (ali $n_0$), korak $n\Rightarrow n+1$: v izrazu za $n+1$ **poišči** izraz za $n$.
