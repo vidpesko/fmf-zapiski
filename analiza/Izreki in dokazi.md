@@ -16,7 +16,7 @@ Na kolokviju sta **2 teoretični nalogi s predavanj**, vsaka dvigne oceno za 1 (
 |---|---|---|
 | A. Števila | T1–T6, T25–T28 | [[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost\|Lekcija 1]] |
 | B. Kompleksna števila | T7–T9, T29 | [[analiza/Lekcije/Lekcija 2 - Kompleksna števila\|Lekcija 2]] |
-| C. Moč množic | T10–T14 | Lekcija 3 (pet 4. 12.) |
+| C. Moč množic | T10–T14 | [[analiza/Lekcije/Lekcija 3 - Moč množic\|Lekcija 3]] |
 | D. Zaporedja, limite | T15–T18, T20, T24, T31–T35 | Lekcija 4 (sob 5. 12.) |
 | D. Izreki o konvergenci | T19, T30, T21, T22, T23 | Lekcija 5 (ned 6. 12.) |
 

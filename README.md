@@ -57,6 +57,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 ### Lekcije
 1. [[analiza/Lekcije/Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost|Lekcija 1 - Neenačbe, sup in inf, indukcija, iracionalnost]] (sre 2. 12.)
 2. [[analiza/Lekcije/Lekcija 2 - Kompleksna števila|Lekcija 2 - Kompleksna števila]] (čet 3. 12.)
+3. [[analiza/Lekcije/Lekcija 3 - Moč množic|Lekcija 3 - Moč množic]] (pet 4. 12.)
 
 ### Pregled in ponavljanje
 - [[analiza/Izreki in dokazi|Izreki in dokazi]]: izreki s predavanj z dokazi (2 teoretični nalogi)
@@ -72,6 +73,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 - [[analiza/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]]
 - [[analiza/_rešitve/Lekcija 1 - rešitve|Lekcija 1 - rešitve]]
 - [[analiza/_rešitve/Lekcija 2 - rešitve|Lekcija 2 - rešitve]]
+- [[analiza/_rešitve/Lekcija 3 - rešitve|Lekcija 3 - rešitve]]
 - [[analiza/_rešitve/Kolokvij 2025-26 - rešitve|Kolokvij 2025-26 - rešitve]]
 
 ---
