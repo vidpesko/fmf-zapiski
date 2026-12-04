@@ -15,7 +15,9 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 | 3. 12. | L1, 1 b | C | Diskriminanta $16-2$ namesto $16-4\cdot1\cdot1=12$; v faktorju napačen predznak ($x-2+\dots$ namesto $x+2-\sqrt3$). | Površnost pri formuli $D=b^2-4ac$. | $D=b^2-4ac$ vedno izpiši s številkami. Pri kvadratni neenačbi ne faktoriziraj: parabola navzgor je $<0$ **med** ničlama. |
 | 4. 12. | L1, 2 | C | Števec $2x^2-5x-3$ je bil pravilen, ničle pa sem dobil $6$ in $-1$ namesto $3$ in $-\frac12$: v formuli $x_{1,2}=\frac{-b\pm\sqrt D}{2a}$ nisem delil z imenovalcem $2$. | Ulomek v ulomku ($\frac{\frac52\pm\frac72}{2}$), zadnji korak izpustil. | Razcep preveri z enim številom: pri $x=0$ mora $2(x-x_1)(x-x_2)$ dati isto kot števec ($-3$). Raje reši $2x^2-5x-3=0$ brez deljenja z $2$. |
 | 4. 12. | L1, 2 | C | V tabeli predznakov na $(-\infty,-1)$ napisal $-$, čeprav so vsi štirje faktorji negativni (produkt je $+$). | Tabelo sem pisal po stolpcih pri ničlah, ne po intervalih. | Stolpci tabele so **intervali**. Za skrajno desni interval je vse $+$; pri vsaki enojni ničli se predznak zamenja. |
+| 4. 12. | L1, 4 | C | Neenačbo $\frac{\lvert x+4\rvert}{x+1}<\sqrt{x+2}$ sem kvadriral brez delitve na primere. | Leva stran je za $x<-1$ negativna, kvadriranje tam ni ekvivalentno. | Pred kvadriranjem preveri, da sta **obe strani $\ge0$**; sicer razdeli na primere po predznaku. |
 
 ## Ponavljajoči se vzorci
 - **Računske napake pri preoblikovanju** (L1 1a, 1b, 2: formula za kvadratno enačbo): po vsakem koraku preveri z enim številom, npr. $x=0$.
+- **Kvadriranje brez preverjanja predznaka** (L1 4): kvadriraš samo, ko sta obe strani $\ge0$.
 - **Tabela predznakov** (L1 2): stolpci so intervali, predznak se menja pri enojnih ničlah.
