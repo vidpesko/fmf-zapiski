@@ -21,9 +21,11 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 | 6. 12. | L2, 3 b | A | $\operatorname{Re}z^2$ sem prebral kot $(\operatorname{Re}z)^2=x^2$ (dobil parabolo). | Narobe prebran zapis. | $\operatorname{Re}z^2=\operatorname{Re}(z^2)=x^2-y^2$. Najprej izračunaj $z^2$, nato vzemi realni del. |
 | 6. 12. | L2, 6 | A | Pri skici unije dveh primerov sem hiperbolo $xy=1$ uporabil kot mejo povsod, tudi v primeru $y>x$, kjer pogoja $xy>1$ ni. Polmer kroga označil 2 namesto $\sqrt2$. | Mejo iz enega primera sem prenesel v drugega. | Pri uniji primerov vsak primer nariši **samo v svojem območju** (z njegovimi pogoji), šele nato združi. Robne točke preveri posebej (prazen krogec). |
 | 6. 12. | L2, 12 b | A | Za $-8+8\sqrt3i$ dvom med $\varphi=\frac\pi3$ in $-\frac\pi3$; pravilno je $\frac{2\pi}3$ (II. kvadrant). | $\arctan\frac yx$ da kot le v I. ali IV. kvadrantu. | Najprej skiciraj točko. Če je $x<0$, kotu iz $\arctan$ prištej $\pi$. Preveri: $r(\cos\varphi+i\sin\varphi)$ mora vrniti prvotno število. |
+| 6. 12. | L2, 12 b | A | $2(-\cos\frac\pi3+i\sin\frac\pi3)$ izračunal kot $-\sqrt3+i$ (vrednosti za $\frac\pi6$). | Zamenjal $\cos$ in $\sin$ za $\frac\pi3$ in $\frac\pi6$. | $\cos\frac\pi3=\frac12$, $\sin\frac\pi3=\frac{\sqrt3}2$. Preveri z zasukom: sosednji koren $=z_1\cdot e^{i2\pi/n}$ (pri $n=4$ množi z $i$). |
 
 ## Ponavljajoči se vzorci
 - **Računske napake pri preoblikovanju** (L1 1a, 1b, 2: formula za kvadratno enačbo): po vsakem koraku preveri z enim številom, npr. $x=0$.
 - **Kvadriranje brez preverjanja predznaka** (L1 4): kvadriraš samo, ko sta obe strani $\ge0$.
 - **Karakterizacija z $\varepsilon$** (L1 6 a, b): $\varepsilon$ je poljuben, element iščeš ti.
+- **Vrednosti $\cos$/$\sin$ standardnih kotov** (L2 12 b): na plonk listek tabela kotov $\frac\pi6,\frac\pi4,\frac\pi3$.
 - **Tabela predznakov** (L1 2): stolpci so intervali, predznak se menja pri enojnih ničlah.
