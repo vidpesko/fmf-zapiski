@@ -10,6 +10,25 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 
 | Datum | Naloga | Tip | Napaka | Zakaj | Pravilo za naprej |
 |---|---|---|---|---|---|
+| 3. 12. | L1, 1 a | C | Ko je bila neenačba $(x-3)^2>(3-2x)(x+1)^2$, sem faktoriziral vsako stran posebej ($3-2x$ zapisal kot $x-\frac32$, brez faktorja $-2$). | Produkta na obeh straneh ne moreš primerjati; pri izpostavljanju sem izgubil koeficient. | Pri polinomski neenačbi **vse na eno stran**, primerjaj z $0$, šele nato faktoriziraj (Horner). $a-bx=-b(x-\frac ab)$. |
+| 3. 12. | L1, 1 a | C | Nisem dokončal primera $x+1<0$ ($x<-1$ in $x\ge3$). | Pozabil sem presek pogojev v primeru. | Vsak primer zaključi s presekom: »prazno« ali interval. |
+| 3. 12. | L1, 1 b | C | Diskriminanta $16-2$ namesto $16-4\cdot1\cdot1=12$; v faktorju napačen predznak ($x-2+\dots$ namesto $x+2-\sqrt3$). | Površnost pri formuli $D=b^2-4ac$. | $D=b^2-4ac$ vedno izpiši s številkami. Pri kvadratni neenačbi ne faktoriziraj: parabola navzgor je $<0$ **med** ničlama. |
+| 4. 12. | L1, 2 | C | Števec $2x^2-5x-3$ je bil pravilen, ničle pa sem dobil $6$ in $-1$ namesto $3$ in $-\frac12$: v formuli $x_{1,2}=\frac{-b\pm\sqrt D}{2a}$ nisem delil z imenovalcem $2$. | Ulomek v ulomku ($\frac{\frac52\pm\frac72}{2}$), zadnji korak izpustil. | Razcep preveri z enim številom: pri $x=0$ mora $2(x-x_1)(x-x_2)$ dati isto kot števec ($-3$). Raje reši $2x^2-5x-3=0$ brez deljenja z $2$. |
+| 4. 12. | L1, 2 | C | V tabeli predznakov na $(-\infty,-1)$ napisal $-$, čeprav so vsi štirje faktorji negativni (produkt je $+$). | Tabelo sem pisal po stolpcih pri ničlah, ne po intervalih. | Stolpci tabele so **intervali**. Za skrajno desni interval je vse $+$; pri vsaki enojni ničli se predznak zamenja. |
+| 4. 12. | L1, 4 | C | Neenačbo $\frac{\lvert x+4\rvert}{x+1}<\sqrt{x+2}$ sem kvadriral brez delitve na primere. | Leva stran je za $x<-1$ negativna, kvadriranje tam ni ekvivalentno. | Pred kvadriranjem preveri, da sta **obe strani $\ge0$**; sicer razdeli na primere po predznaku. |
+| 4. 12. | L1, 6 a | C | Za $A=\{1+\frac1n\}$ rekel $\inf=\min=2$ in sup ni dosežen (strani zamenjane). | Nisem preveril, ali členi naraščajo ali padajo. | Najprej izpiši prve 3 elemente. Če padajo, je prvi element **max**, inf je limita. |
+| 4. 12. | L1, 6 b | C | Pri dokazu $\inf B=0$ sem **izbral** konkreten $\varepsilon=0{,}0\ldots01$ in zapisal »$\varepsilon$ ni največja spodnja meja«. | Narobe razumljena karakterizacija z $\varepsilon$. | $\varepsilon>0$ je **poljuben**; zanj poiščeš element (Arhimed: $10^{-k}<\varepsilon$). Dokazuješ, da $\inf+\varepsilon$ **ni spodnja meja**. |
+| 6. 12. | L2, 3 b | A | $\operatorname{Re}z^2$ sem prebral kot $(\operatorname{Re}z)^2=x^2$ (dobil parabolo). | Narobe prebran zapis. | $\operatorname{Re}z^2=\operatorname{Re}(z^2)=x^2-y^2$. Najprej izračunaj $z^2$, nato vzemi realni del. |
+| 6. 12. | L2, 6 | A | Pri skici unije dveh primerov sem hiperbolo $xy=1$ uporabil kot mejo povsod, tudi v primeru $y>x$, kjer pogoja $xy>1$ ni. Polmer kroga označil 2 namesto $\sqrt2$. | Mejo iz enega primera sem prenesel v drugega. | Pri uniji primerov vsak primer nariši **samo v svojem območju** (z njegovimi pogoji), šele nato združi. Robne točke preveri posebej (prazen krogec). |
+| 6. 12. | L2, 12 b | A | Za $-8+8\sqrt3i$ dvom med $\varphi=\frac\pi3$ in $-\frac\pi3$; pravilno je $\frac{2\pi}3$ (II. kvadrant). | $\arctan\frac yx$ da kot le v I. ali IV. kvadrantu. | Najprej skiciraj točko. Če je $x<0$, kotu iz $\arctan$ prištej $\pi$. Preveri: $r(\cos\varphi+i\sin\varphi)$ mora vrniti prvotno število. |
+| 6. 12. | L2, 12 b | A | $2(-\cos\frac\pi3+i\sin\frac\pi3)$ izračunal kot $-\sqrt3+i$ (vrednosti za $\frac\pi6$). | Zamenjal $\cos$ in $\sin$ za $\frac\pi3$ in $\frac\pi6$. | $\cos\frac\pi3=\frac12$, $\sin\frac\pi3=\frac{\sqrt3}2$. Preveri z zasukom: sosednji koren $=z_1\cdot e^{i2\pi/n}$ (pri $n=4$ množi z $i$). |
+| 6. 12. | L2, 14 | A | V formuli $z=\frac{-b\pm\sqrt D}{2a}$ v števec napisal $b^2$ namesto $-b$. | Zamenjal dele formule (po računanju $D$ ostal pri $b^2$). | Formulo najprej izpiši s črkami, šele nato vstavi. Preveri z Vieto: $z_1+z_2=-\frac ba$. |
+| 6. 12. | L2, 15 | A | $\lvert z\rvert=\sqrt{x^2-y^2}$ namesto $\sqrt{x^2+y^2}$. | Zamešal z $\operatorname{Re}z^2=x^2-y^2$. | $\lvert z\rvert$ je dolžina (Pitagora): vedno **vsota** $\sqrt{x^2+y^2}$. |
+| 6. 12. | L2, 15 | A | Po kvadriranju v primeru $y=-1$ obdržal $x=0$, čeprav sem sam postavil pogoj $x^2-1\ge0$. | Pogoja pred kvadriranjem nisem uporabil na koncu. | Po kvadriranju **vsako rešitev preveri s pogojem** (ali v prvotni enačbi). |
 
 ## Ponavljajoči se vzorci
-_(izpolnimo, ko se nabere nekaj napak)_
+- **Računske napake pri preoblikovanju** (L1 1a, 1b, 2: formula za kvadratno enačbo): po vsakem koraku preveri z enim številom, npr. $x=0$.
+- **Kvadriranje brez preverjanja predznaka** (L1 4, L2 15): kvadriraš samo, ko sta obe strani $\ge0$, in na koncu rešitve preveriš s tem pogojem.
+- **Karakterizacija z $\varepsilon$** (L1 6 a, b): $\varepsilon$ je poljuben, element iščeš ti.
+- **Vrednosti $\cos$/$\sin$ standardnih kotov** (L2 12 b): na plonk listek tabela kotov $\frac\pi6,\frac\pi4,\frac\pi3$.
+- **Tabela predznakov** (L1 2): stolpci so intervali, predznak se menja pri enojnih ničlah.
