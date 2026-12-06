@@ -18,6 +18,7 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 | 4. 12. | L1, 4 | C | Neenačbo $\frac{\lvert x+4\rvert}{x+1}<\sqrt{x+2}$ sem kvadriral brez delitve na primere. | Leva stran je za $x<-1$ negativna, kvadriranje tam ni ekvivalentno. | Pred kvadriranjem preveri, da sta **obe strani $\ge0$**; sicer razdeli na primere po predznaku. |
 | 4. 12. | L1, 6 a | C | Za $A=\{1+\frac1n\}$ rekel $\inf=\min=2$ in sup ni dosežen (strani zamenjane). | Nisem preveril, ali členi naraščajo ali padajo. | Najprej izpiši prve 3 elemente. Če padajo, je prvi element **max**, inf je limita. |
 | 4. 12. | L1, 6 b | C | Pri dokazu $\inf B=0$ sem **izbral** konkreten $\varepsilon=0{,}0\ldots01$ in zapisal »$\varepsilon$ ni največja spodnja meja«. | Narobe razumljena karakterizacija z $\varepsilon$. | $\varepsilon>0$ je **poljuben**; zanj poiščeš element (Arhimed: $10^{-k}<\varepsilon$). Dokazuješ, da $\inf+\varepsilon$ **ni spodnja meja**. |
+| 6. 12. | L2, 3 b | A | $\operatorname{Re}z^2$ sem prebral kot $(\operatorname{Re}z)^2=x^2$ (dobil parabolo). | Narobe prebran zapis. | $\operatorname{Re}z^2=\operatorname{Re}(z^2)=x^2-y^2$. Najprej izračunaj $z^2$, nato vzemi realni del. |
 
 ## Ponavljajoči se vzorci
 - **Računske napake pri preoblikovanju** (L1 1a, 1b, 2: formula za kvadratno enačbo): po vsakem koraku preveri z enim številom, npr. $x=0$.
