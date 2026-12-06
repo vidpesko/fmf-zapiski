@@ -24,10 +24,11 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 | 6. 12. | L2, 12 b | A | $2(-\cos\frac\pi3+i\sin\frac\pi3)$ izračunal kot $-\sqrt3+i$ (vrednosti za $\frac\pi6$). | Zamenjal $\cos$ in $\sin$ za $\frac\pi3$ in $\frac\pi6$. | $\cos\frac\pi3=\frac12$, $\sin\frac\pi3=\frac{\sqrt3}2$. Preveri z zasukom: sosednji koren $=z_1\cdot e^{i2\pi/n}$ (pri $n=4$ množi z $i$). |
 | 6. 12. | L2, 14 | A | V formuli $z=\frac{-b\pm\sqrt D}{2a}$ v števec napisal $b^2$ namesto $-b$. | Zamenjal dele formule (po računanju $D$ ostal pri $b^2$). | Formulo najprej izpiši s črkami, šele nato vstavi. Preveri z Vieto: $z_1+z_2=-\frac ba$. |
 | 6. 12. | L2, 15 | A | $\lvert z\rvert=\sqrt{x^2-y^2}$ namesto $\sqrt{x^2+y^2}$. | Zamešal z $\operatorname{Re}z^2=x^2-y^2$. | $\lvert z\rvert$ je dolžina (Pitagora): vedno **vsota** $\sqrt{x^2+y^2}$. |
+| 6. 12. | L2, 15 | A | Po kvadriranju v primeru $y=-1$ obdržal $x=0$, čeprav sem sam postavil pogoj $x^2-1\ge0$. | Pogoja pred kvadriranjem nisem uporabil na koncu. | Po kvadriranju **vsako rešitev preveri s pogojem** (ali v prvotni enačbi). |
 
 ## Ponavljajoči se vzorci
 - **Računske napake pri preoblikovanju** (L1 1a, 1b, 2: formula za kvadratno enačbo): po vsakem koraku preveri z enim številom, npr. $x=0$.
-- **Kvadriranje brez preverjanja predznaka** (L1 4): kvadriraš samo, ko sta obe strani $\ge0$.
+- **Kvadriranje brez preverjanja predznaka** (L1 4, L2 15): kvadriraš samo, ko sta obe strani $\ge0$, in na koncu rešitve preveriš s tem pogojem.
 - **Karakterizacija z $\varepsilon$** (L1 6 a, b): $\varepsilon$ je poljuben, element iščeš ti.
 - **Vrednosti $\cos$/$\sin$ standardnih kotov** (L2 12 b): na plonk listek tabela kotov $\frac\pi6,\frac\pi4,\frac\pi3$.
 - **Tabela predznakov** (L1 2): stolpci so intervali, predznak se menja pri enojnih ničlah.
