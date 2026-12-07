@@ -26,6 +26,7 @@ Vsaka napaka: kje, kaj sem naredil narobe, **zakaj**, in pravilo, da se ne ponov
 | 6. 12. | L2, 15 | A | $\lvert z\rvert=\sqrt{x^2-y^2}$ namesto $\sqrt{x^2+y^2}$. | Zamešal z $\operatorname{Re}z^2=x^2-y^2$. | $\lvert z\rvert$ je dolžina (Pitagora): vedno **vsota** $\sqrt{x^2+y^2}$. |
 | 6. 12. | L2, 15 | A | Po kvadriranju v primeru $y=-1$ obdržal $x=0$, čeprav sem sam postavil pogoj $x^2-1\ge0$. | Pogoja pred kvadriranjem nisem uporabil na koncu. | Po kvadriranju **vsako rešitev preveri s pogojem** (ali v prvotni enačbi). |
 | 7. 12. | L3, 6 b | D | Za $B\subseteq A$ (nepadajoča 0/1 zaporedja) sem vzel isto injekcijo $f:B\to\mathbb R$ kot pri a) in hotel dokazati $\lvert B\rvert=\lvert\mathbb R\rvert$. | Podmnožica množice z močjo $\mathbb R$ ima lahko manjšo moč; ena injekcija da le $\le$. | Najprej izpiši nekaj elementov: če jih lahko **oštevilčiš** (en parameter $k\in\mathbb N$), je množica števna, išči bijekcijo z $\mathbb N$. |
+| 7. 12. | L3, 9 | D | Za injekcijo $\mathbb R\times\{0,1\}\to\mathbb R$ sem uporabil $\tan x$ in zapisal sliko $[-\frac\pi2,\frac\pi2]$. | Zamenjal smer: $\tan$ slika $(-\frac\pi2,\frac\pi2)\to\mathbb R$, na $\mathbb R$ ni definiran povsod in ni injektiven. | $\mathbb R\to$ omejen interval: $\arctan$, slika je **odprt** $(-\frac\pi2,\frac\pi2)$. Pred uporabo preveri: domena, kodomena, injektivnost. |
 
 ## Ponavljajoči se vzorci
 - **Računske napake pri preoblikovanju** (L1 1a, 1b, 2: formula za kvadratno enačbo): po vsakem koraku preveri z enim številom, npr. $x=0$.
