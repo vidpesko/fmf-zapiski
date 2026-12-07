@@ -64,6 +64,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 ### Pregled in ponavljanje
 - [[analiza/Izreki in dokazi|Izreki in dokazi]]: izreki s predavanj z dokazi (2 teoretični nalogi)
 - [[analiza/Plonk listek|Plonk listek]]: definicije, formule, recepti, triki
+- [[analiza/Plonk listek A4.pdf|Plonk listek A4.pdf]]: plonk listek za tiskanje (A4, obojestransko)
 - [[analiza/Dnevnik napak|Dnevnik napak]]: napake in pravila, da se ne ponovijo
 - [[analiza/Analiza starih kolokvijev|Analiza starih kolokvijev]]: kateri tipi nalog pridejo in koliko točk prinesejo
 
