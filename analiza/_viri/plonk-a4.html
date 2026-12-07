@@ -103,21 +103,22 @@ $|\mathbb R^2|=|\mathbb R|$: prepletanje decimalk $0{,}x_1y_1x_2y_2\ldots$</p>
 Ni limita: $\exists\varepsilon\gt 0\ \forall N\ \exists n\ge N:\ |a_n-a|\ge\varepsilon$.<br>
 <b>Stekališče</b> $s$: v vsaki okolici neskončno členov $\iff\exists$ podzaporedje $a_{n_k}\to s$.<br>
 $\limsup$ = največje, $\liminf$ = najmanjše stekališče. $s=\limsup\iff\forall\varepsilon$: $a_n\gt s+\varepsilon$ za končno, $a_n\gt s-\varepsilon$ za neskončno $n$. $\limsup(-a_n)=-\liminf a_n$.</div>
-<p><b>Po definiciji:</b> poenostavi $|a_n-a|$ → oceni navzgor ($|\cos|\le1$, imenovalec navzdol) $\le\frac C{2n-1}$ → $N\gt \frac12(\frac C\varepsilon+1)$ → »Naj bo $\varepsilon\gt 0$ poljuben, $N\gt \dots$ (Arhimed). Za $n\ge N$: $|a_n-a|\le\dots\lt \varepsilon$.«</p>
 <p><b>Izreki:</b> limita enolična · konvergentno ⇒ omejeno (obrat ne: $(-1)^n$) · računska pravila · sendvič · podzaporedje konv. ima isto limito; dve podzap. z različno limito ⇒ divergira · $a_n\le b_n$ ⇒ $\lim a_n\le\lim b_n$ · omejeno ⇒ ima stekališče/konv. podzaporedje (B–W) · rep določa limito · $z_n\to z\iff\operatorname{Re},\operatorname{Im}$ konvergirata.</p>
-<p><b>Posebne:</b> $q^n\to0$ ($|q|\lt 1$) · $\sqrt[n]a\to1$ ($a\gt 0$) · $\sqrt[n]n\to1$ · $\frac{n^k}{q^n}\to0$ ($q\gt 1$) · $\frac{q^n}{n!}\to0$ · $\ln n\ll n^\alpha\ll q^n\ll n!\ll n^n$<br>
-$(1+\frac xn)^n\to e^x$ · $(1-\frac1n)^n\to\frac1e$ · $(1+\frac1n)^n$ narašča, $\lt 3$</p>
-<div class="box"><b>$1^\infty$:</b> $a_n\to1$, $b_n\to\infty$ ⇒ $\lim a_n^{b_n}=e^{\lim(a_n-1)b_n}$. Osnova $\not\to1$: ni ta tip ($2^n\to\infty$).</div>
-<ul>
-<li><b>Racionalno:</b> deli z najvišjo potenco v imenovalcu.</li>
-<li><b>Koreni $\infty-\infty$:</b> $\sqrt A-\sqrt B=\frac{A-B}{\sqrt A+\sqrt B}$.</li>
-<li><b>Vsota $k$ členov:</b> preštej člene! $k\cdot$najmanjši $\le$ vsota $\le k\cdot$največji.</li>
-<li><b>$\sqrt[n]{a_1^n+\dots+a_k^n}$:</b> $M\le\cdot\le\sqrt[n]k\,M$, $M=\max$.</li>
-<li><b>Kvocient:</b> $\frac{a_{n+1}}{a_n}\le q\lt 1$ ⇒ pada, $\ge0$, $L=qL$ ⇒ $L=0$. $\frac{a_{n+1}}{a_n}\to a$ ⇒ $\sqrt[n]{a_n}\to a$.</li>
-<li><b>Logaritem:</b> $n\log(1+\frac cn)=\log(1+\frac cn)^n\to c$ (zveznost).</li>
-<li><b>Cesàro:</b> $x_n\to x$ ⇒ $\frac{x_1+\dots+x_n}n\to x$, $\sqrt[n]{x_1\cdots x_n}\to x$.</li>
-<li><b>Stekališča:</b> razdeli po ostankih ($n\bmod2,3,4,6$); pri vsakem napiši podzaporedje ($a_{4k+2}$). $\cos\frac{n\pi}2$: $1,0,-1,0$ za $n\equiv0,1,2,3$. Neomejeno podzaporedje ne da realnega stekališča.</li>
-</ul>
+<div class="box"><b>RECEPT ZA LIMITE (1–11)</b>
+<ol style="padding-left:3.6mm">
+<li><b>Po definiciji:</b> poenostavi $|a_n-a|$ (skupni imenovalec) → oceni navzgor (števec gor: $|\cos|\le1$; imenovalec dol) $\le\frac C{2n-1}$ → reši $\frac C{2n-1}\lt\varepsilon$: $N\gt\frac12(\frac C\varepsilon+1)$ → »Naj bo $\varepsilon\gt0$ poljuben, $N\gt\dots$ (Arhimed). Za $n\ge N$: $|a_n-a|\le\dots\lt\varepsilon$.«</li>
+<li><b>Racionalno:</b> deli z <b>najvišjo potenco $n$ v imenovalcu</b>. $\frac{2n^3+6n-3}{7n-3n^3+2}=\frac{2+6/n^2-3/n^3}{7/n^2-3+2/n^3}\to-\frac23$.</li>
+<li><b>Koreni $\infty-\infty$:</b> konjugirano $\sqrt A-\sqrt B=\frac{A-B}{\sqrt A+\sqrt B}$. $n(\sqrt{n^2+4}-n)=\frac{4n}{\sqrt{n^2+4}+n}\to2$.</li>
+<li><b>$1^\infty$:</b> $(1+\frac xn)^n\to e^x$; $a_n\to1$, $b_n\to\infty$ ⇒ $a_n^{b_n}\to e^{\lim(a_n-1)b_n}$. $(1+\frac2n)^{2n+3}\to e^4$, $(\frac n{n+1})^n=\frac1{(1+\frac1n)^n}\to\frac1e$. <b>Osnova $\not\to1$: ni ta tip</b> ($(\frac{2n-1}{n+2})^n\to\infty$).</li>
+<li><b>Vsota $k$ členov (sendvič):</b> <b>preštej člene!</b> $k\cdot$najmanjši $\le$ vsota $\le k\cdot$največji. $\frac n{\sqrt{n^2+n}}\le\sum_{i=1}^n\frac1{\sqrt{n^2+i}}\le\frac n{\sqrt{n^2+1}}$, obe $\to1$.</li>
+<li><b>$\sqrt[n]{a_1^n+\dots+a_k^n}$:</b> izpostavi največjega: $M\le\cdot\le\sqrt[n]k\,M$, $\sqrt[n]k\to1$. $\sqrt[n]{1^n+\dots+2022^n}\to2022$.</li>
+<li><b>Kvocient:</b> $a_n\gt0$, $\frac{a_{n+1}}{a_n}\le q\lt1$ od nekod ⇒ pada, $\ge0$ ⇒ konv.; $L=qL$ ⇒ $L=0$. $\frac{1000^n}{n!}\to0$. Tudi: $\frac{a_{n+1}}{a_n}\to a\gt0$ ⇒ $\sqrt[n]{a_n}\to a$.</li>
+<li><b>Hitrost rasti:</b> $\ln n\ll n^\alpha\ll q^n\ll n!\ll n^n$ ($\alpha\gt0,q\gt1$). Posebne: $q^n\to0$ ($|q|\lt1$), $\sqrt[n]a\to1$ ($a\gt0$), $\sqrt[n]n\to1$, $(1+\frac1n)^n$ narašča, $\lt3$.</li>
+<li><b>Logaritem</b> (zvezen): $\lim\log a_n=\log\lim a_n$. $n\log_2(1-\frac1{2n})=\log_2(1-\frac1{2n})^n\to\log_2e^{-1/2}$.</li>
+<li><b>Stekališča:</b> razdeli po ostankih ($n\bmod2,3,4,6$), limita vsakega podzaporedja; morajo pokriti vse $n$. $\limsup$ = največja, $\liminf$ = najmanjša; napiši podzaporedje ($a_{4k+2}\to\dots$). $\cos\frac{n\pi}2$: $1,0,-1,0$ za $n\equiv0,1,2,3$. Neomejeno podzap. ⇒ ni realnega stekališča. sup/inf: preveri še prve člene.</li>
+<li><b>Divergenca:</b> dve podzaporedji z različno limito (T31) ali neomejenost (T16).</li>
+</ol>
+<b>Cesàro:</b> $x_n\to x$ ⇒ $\frac{x_1+\dots+x_n}n\to x$, $\sqrt[n]{x_1\cdots x_n}\to x$.</div>
 
 <h1>5. Štirje izreki o konvergenci</h1>
 <div class="box">
