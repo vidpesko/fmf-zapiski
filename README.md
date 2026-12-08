@@ -72,6 +72,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 - [[analiza/Diagnostika|Diagnostika]]: začetni test (1. 12.)
 - [[analiza/Testi/Kolokvij 2025-26|Kolokvij 2025-26]]: glavna simulacija (pon 7. 12., na čas; ne odpiraj prej)
 - [[analiza/Testi/Kolokvij 2024-25|Kolokvij 2024-25]]: druga simulacija (tor 8. 12., na čas)
+- [[analiza/Testi/Priprava na kolokvij (vaje)|Priprava na kolokvij (vaje)]]: 5 nalog z vaj, **preglej pred testom**
 
 ### Rešitve (odpri šele po reševanju)
 - [[analiza/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]]
