@@ -44,7 +44,7 @@ td,th { border: 0.3pt solid #666; padding: 0.1mm 0.9mm; text-align:center; }
 <div class="box">$M=\sup A\iff$ (1) $a\le M\ \forall a\in A$ <b>in</b> (2) $\forall\varepsilon\gt 0\ \exists a\in A:\ a\gt M-\varepsilon$.<br>
 $m=\inf A\iff$ (1) $a\ge m\ \forall a$ <b>in</b> (2) $\forall\varepsilon\gt 0\ \exists a:\ a\lt m+\varepsilon$.<br>
 $\max A$ obstaja $\iff\sup A\in A$. Dedekind: neprazna navzgor omejena $A\subset\mathbb R$ ima sup.</div>
-<p><b>Zapis na testu</b> (npr. $A=\{1+\frac1n\}$):</p>
+<p><b>Zapis na testu:</b></p>
 <ol>
 <li>Izpiši 3 elemente → narašča/pada.</li>
 <li>Dosežena stran: meja + element v $A$ ⇒ $\max=\sup$ (ali $\min=\inf$).</li>
@@ -56,13 +56,13 @@ $\max A$ obstaja $\iff\sup A\in A$. Dedekind: neprazna navzgor omejena $A\subset
 <h2>Indukcija, iracionalnost</h2>
 <div class="box"><b>Indukcija:</b> Baza ($n_0$) ✓ → Korak: »Predpostavimo $P(n)$ (IP).« Zapiši <b>cilj</b> $P(n+1)$, v njem poišči $P(n)$ → »Po principu mat. indukcije velja $\forall n$.«
 <ol style="padding-left:3.6mm">
-<li><b>Enakost z vsoto:</b> vsota do $n+1$ = [vsota do $n$] + zadnji člen; IP v oklepaj; <b>izpostavi</b> skupni faktor (npr. $\frac{n+1}6$), faktorizacijo preveri z razširitvijo cilja.</li>
+<li><b>Enakost z vsoto:</b> vsota do $n+1$ = [vsota do $n$] + zadnji člen; IP v oklepaj; <b>izpostavi</b> skupni faktor , faktorizacijo preveri z razširitvijo cilja.</li>
 <li><b>Neenakost:</b> $P(n+1)$ izrazi s $P(n)$: $(n+1)!=(n+1)\,n!\gt(n+1)\cdot$IP; nato pokaži, da je ostanek $\ge$ potrebno (pogosto $(1+\frac1n)^n\lt e$, Bernoulli).</li>
-<li><b>Deljivost:</b> izraz za $n+1$ = (večkratnik izraza za $n$) + (deljivo). $2^{3(n+1)}=8\cdot2^{3n}$, $8=7+1$; $a^{n+1}-1=a(a^n-1)+(a-1)$; ostanki ($8\equiv1\ (7)$).</li>
+<li><b>Deljivost:</b> izraz za $n+1$ = (večkratnik izraza za $n$) + (deljivo). $q^{k(n+1)}=q^k\cdot q^{kn}$, zapiši $q^k=m\cdot d+1$ ($d$ = delitelj); $a^{n+1}-1=a(a^n-1)+(a-1)$; ali ostanki: $q^k\equiv1\ (d)$ ⇒ $q^{kn}\equiv1$.</li>
 <li><b>Rekurzija (meje):</b> iz IP $m\le a_n\le M$ uporabi $f$ na celi neenakosti (kvadriranje le za $\ge0$, $\sqrt{}$ in $+$, $\cdot c\gt0$ ohranijo).</li>
 </ol></div>
-<p>$\sqrt n$ je naravno ali iracionalno. Dokaz: $=\frac pq$ okrajšano, $p^2=nq^2$ → praštevilo deli oba. $\log_2n\in\mathbb Q$ ⇒ $2^p=n^q$ ⇒ $n=2^k$.</p>
-<p>$\mathbb Q\pm$ irac. = irac.; $\mathbb Q\setminus\{0\}\cdot$ irac. = irac.; irac.+irac. je lahko racionalno. $(\sqrt2^{\sqrt2})^{\sqrt2}=2$.</p>
+<p>Iracionalnost: predpostavi $=\frac pq$ okrajšano, kvadriraj/potenciraj, praštevilo deli oba $p,q$ → protislovje. Enoličen razcep na praštevila.</p>
+<p>$\mathbb Q\pm$ irac. = irac.; $\mathbb Q\setminus\{0\}\cdot$ irac. = irac.; irac.+irac. je lahko racionalno.</p>
 <p>Bernoulli: $(1+x)^n\ge1+nx$, $x\ge-1$ · $\frac1{k!}\le\frac1{2^{k-1}}$ · $ab\le\frac{a^2+b^2}2$ · $\sqrt{ab}\le\frac{a+b}2$<br>
 $(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k$ · $\binom{n+1}k=\binom n{k-1}+\binom nk$ · $\sum\binom nk=2^n$<br>
 $1+q+\dots+q^{n}=\frac{q^{n+1}-1}{q-1}$ · $1+2+\dots+n=\frac{n(n+1)}2$</p>
@@ -78,7 +78,7 @@ De Moivre: $(re^{i\varphi})^n=r^ne^{in\varphi}$</p>
 <tr><th>$\cos$</th><td>1</td><td>$\frac{\sqrt3}2$</td><td>$\frac{\sqrt2}2$</td><td>$\frac12$</td><td>0</td><td>$-\frac12$</td><td>$-\frac{\sqrt2}2$</td><td>$-\frac{\sqrt3}2$</td><td>$-1$</td></tr>
 <tr><th>$\sin$</th><td>0</td><td>$\frac12$</td><td>$\frac{\sqrt2}2$</td><td>$\frac{\sqrt3}2$</td><td>1</td><td>$\frac{\sqrt3}2$</td><td>$\frac{\sqrt2}2$</td><td>$\frac12$</td><td>0</td></tr>
 <tr><th>$\tan$</th><td>0</td><td>$\frac{\sqrt3}3$</td><td>1</td><td>$\sqrt3$</td><td>—</td><td>$-\sqrt3$</td><td>$-1$</td><td>$-\frac{\sqrt3}3$</td><td>0</td></tr></table>
-<div class="box"><b>Koreni</b> $z^n=Re^{i\theta}$: $z_k=\sqrt[n]R\,e^{i\frac{\theta+2k\pi}n}$, $k=0,\dots,n-1$; sosednja se razlikujeta za $\frac{2\pi}n$ (pravilni $n$-kotnik). $\sqrt[3]{2\sqrt2}=\sqrt2$: piši kot $2^{3/2}$.</div>
+<div class="box"><b>Koreni</b> $z^n=Re^{i\theta}$: $z_k=\sqrt[n]R\,e^{i\frac{\theta+2k\pi}n}$, $k=0,\dots,n-1$; sosednja se razlikujeta za $\frac{2\pi}n$ (pravilni $n$-kotnik). $\sqrt[n]{R}$: piši $R$ kot potenco ($2\sqrt2=2^{3/2}$).</div>
 <p><b>Rotacija</b> okoli $s$ za $\alpha$: $z\mapsto s+e^{i\alpha}(z-s)$; $\cdot i$ = $90°$ v pozitivno smer.<br>
 Kvadrat (središče $s$, oglišče $a$): $s+i^k(a-s)$. Kvadrat nad stranico $ab$: središče $\frac{a+b}2\mp\frac i2(b-a)$; naslednje oglišče $b\pm i(b-a)$.<br>
 Enakostr. trikotnik, težišče $s$: $s+\omega^k(a-s)$, $\omega=e^{2\pi i/3}=-\frac12+\frac{\sqrt3}2i$, $1+\omega+\omega^2=0$, $\omega^3=1$.<br>
@@ -94,7 +94,7 @@ Unija primerov: vsak primer nariši <b>samo v svojem območju</b>; robne točke 
 <p><b>Bijekcija:</b> predpis; injektivna (strogo monotona ali $f(x)=f(y)\Rightarrow x=y$); surjektivna (reši $y=f(x)$, $x$ v domeni) ali napiši $f^{-1}$.</p>
 <p>$(0,1)\to(a,b)$: $a+(b-a)x$ · $(0,1)\to\mathbb R$: $\tan(\pi x-\frac\pi2)$ · $\mathbb R\to(-\frac\pi2,\frac\pi2)$: $\arctan$ · $(a,\infty)\to\mathbb R$: $\ln(x-a)$ · $\mathbb R\to(0,\infty)$: $e^x$ · $(0,1)\to(0,\infty)$: $\frac x{1-x}$ · $\mathbb N^2\to\mathbb N$: $2^{m-1}(2n-1)$ · $\mathbb N^m\to\mathbb N$: $2^{a_1}3^{a_2}\cdots$ · $\mathbb Z\to\mathbb N_0$: $2k$ ($k\ge0$), $-2k-1$ ($k\lt 0$) · lok $e^{it}\mapsto t$</p>
 <div class="box"><b>Hotel</b> $[0,1]\to[0,1)$: $1\mapsto\frac12$, $\frac1n\mapsto\frac1{n+1}$ ($n\ge2$), ostalo fiksno. Splošno: $C\cup S\to C\cup T$, $S,T$ števni: na $C$ id, $S\to T$ bijekcija.</div>
-<p><b>Kosi:</b> vsak kos injektivno v <b>svoj</b> disjunktni interval ($(n,n+1)$), nato CBS. Pri podaljšani daljici skrči <b>celo</b> premico.<br>
+<p><b>Kosi:</b> vsak kos injektivno v <b>svoj</b> disjunktni interval ($(n,n+1)$), nato CBS. Kos, ki se prekriva: premakni/skrči <b>celoten</b> kos (hotel).<br>
 <b>Zaporedje → število:</b> desetiško $0{,}x_1x_2\ldots$ s števkami brez 9 (enolično). <b>Število → zaporedje:</b> dvojiško, brez repa enic.<br>
 <b>Števnost:</b> razvrsti v zaporedje / injekcija v $\mathbb N$ ali $\mathbb Q$ (izberi racionalno v vsakem intervalu) / števna unija. <b>Neštevnost:</b> injekcija iz $\mathcal P(\mathbb N)$ ali $\{0,1\}^{\mathbb N}$.<br>
 $|\mathbb R^2|=|\mathbb R|$: prepletanje decimalk $0{,}x_1y_1x_2y_2\ldots$</p>
@@ -141,14 +141,14 @@ $\limsup$ = največje, $\liminf$ = najmanjše stekališče. $s=\limsup\iff\foral
 <div class="box"><b>RECEPT ZA LIMITE (1–11)</b>
 <ol style="padding-left:3.6mm">
 <li><b>Po definiciji:</b> poenostavi $|a_n-a|$ (skupni imenovalec) → oceni navzgor (števec gor: $|\cos|\le1$; imenovalec dol) $\le\frac C{2n-1}$ → reši $\frac C{2n-1}\lt\varepsilon$: $N\gt\frac12(\frac C\varepsilon+1)$ → »Naj bo $\varepsilon\gt0$ poljuben, $N\gt\dots$ (Arhimed). Za $n\ge N$: $|a_n-a|\le\dots\lt\varepsilon$.«</li>
-<li><b>Racionalno:</b> deli z <b>najvišjo potenco $n$ v imenovalcu</b>. $\frac{2n^3+6n-3}{7n-3n^3+2}=\frac{2+6/n^2-3/n^3}{7/n^2-3+2/n^3}\to-\frac23$.</li>
-<li><b>Koreni $\infty-\infty$:</b> konjugirano $\sqrt A-\sqrt B=\frac{A-B}{\sqrt A+\sqrt B}$. $n(\sqrt{n^2+4}-n)=\frac{4n}{\sqrt{n^2+4}+n}\to2$.</li>
-<li><b>$1^\infty$:</b> $(1+\frac xn)^n\to e^x$; $a_n\to1$, $b_n\to\infty$ ⇒ $a_n^{b_n}\to e^{\lim(a_n-1)b_n}$. $(1+\frac2n)^{2n+3}\to e^4$, $(\frac n{n+1})^n=\frac1{(1+\frac1n)^n}\to\frac1e$. <b>Osnova $\not\to1$: ni ta tip</b> ($(\frac{2n-1}{n+2})^n\to\infty$).</li>
-<li><b>Vsota $k$ členov (sendvič):</b> <b>preštej člene!</b> $k\cdot$najmanjši $\le$ vsota $\le k\cdot$največji. $\frac n{\sqrt{n^2+n}}\le\sum_{i=1}^n\frac1{\sqrt{n^2+i}}\le\frac n{\sqrt{n^2+1}}$, obe $\to1$.</li>
-<li><b>$\sqrt[n]{a_1^n+\dots+a_k^n}$:</b> izpostavi največjega: $M\le\cdot\le\sqrt[n]k\,M$, $\sqrt[n]k\to1$. $\sqrt[n]{1^n+\dots+2022^n}\to2022$.</li>
-<li><b>Kvocient:</b> $a_n\gt0$, $\frac{a_{n+1}}{a_n}\le q\lt1$ od nekod ⇒ pada, $\ge0$ ⇒ konv.; $L=qL$ ⇒ $L=0$. $\frac{1000^n}{n!}\to0$. Tudi: $\frac{a_{n+1}}{a_n}\to a\gt0$ ⇒ $\sqrt[n]{a_n}\to a$.</li>
+<li><b>Racionalno:</b> deli z <b>najvišjo potenco $n$ v imenovalcu</b>. Ista stopnja: razmerje vodilnih koef.; višja zgoraj: $\pm\infty$; višja spodaj: 0.</li>
+<li><b>Koreni $\infty-\infty$:</b> konjugirano $\sqrt A-\sqrt B=\frac{A-B}{\sqrt A+\sqrt B}$. Nato deli z najvišjo potenco ($\sqrt{n^2+c}=n\sqrt{1+\frac c{n^2}}$).</li>
+<li><b>$1^\infty$:</b> $(1+\frac xn)^n\to e^x$; $a_n\to1$, $b_n\to\infty$ ⇒ $a_n^{b_n}\to e^{\lim(a_n-1)b_n}$. $(1-\frac1n)^n\to\frac1e$; obrni ulomek: $(\frac{n}{n+c})^n=1/(1+\frac cn)^n$. <b>Osnova $\not\to1$: ni ta tip</b> (osnova $\to c\gt1$: $\ge q^n\to\infty$; $0\le c\lt1$: $\to0$).</li>
+<li><b>Vsota $k$ členov (sendvič):</b> <b>preštej člene!</b> $k\cdot$najmanjši $\le$ vsota $\le k\cdot$največji. Meji: deli z najvišjo potenco; obe isto ⇒ sendvič.</li>
+<li><b>$\sqrt[n]{a_1^n+\dots+a_k^n}$:</b> izpostavi največjega: $M\le\cdot\le\sqrt[n]k\,M$, $\sqrt[n]k\to1$.</li>
+<li><b>Kvocient:</b> $a_n\gt0$, $\frac{a_{n+1}}{a_n}\le q\lt1$ od nekod ⇒ pada, $\ge0$ ⇒ konv.; $L=qL$ ⇒ $L=0$. Tudi: $\frac{a_{n+1}}{a_n}\to a\gt0$ ⇒ $\sqrt[n]{a_n}\to a$.</li>
 <li><b>Hitrost rasti:</b> $\ln n\ll n^\alpha\ll q^n\ll n!\ll n^n$ ($\alpha\gt0,q\gt1$). Posebne: $q^n\to0$ ($|q|\lt1$), $\sqrt[n]a\to1$ ($a\gt0$), $\sqrt[n]n\to1$, $(1+\frac1n)^n$ narašča, $\lt3$.</li>
-<li><b>Logaritem</b> (zvezen): $\lim\log a_n=\log\lim a_n$. $n\log_2(1-\frac1{2n})=\log_2(1-\frac1{2n})^n\to\log_2e^{-1/2}$.</li>
+<li><b>Logaritem</b> (zvezen): $\lim\log a_n=\log\lim a_n$. $n\log(1+\frac cn)=\log(1+\frac cn)^n\to\log e^c$.</li>
 <li><b>Stekališča:</b> razdeli po ostankih ($n\bmod2,3,4,6$), limita vsakega podzaporedja; morajo pokriti vse $n$. $\limsup$ = največja, $\liminf$ = najmanjša; napiši podzaporedje ($a_{4k+2}\to\dots$). $\cos\frac{n\pi}2$: $1,0,-1,0$ za $n\equiv0,1,2,3$. Neomejeno podzap. ⇒ ni realnega stekališča. sup/inf: preveri še prve člene.</li>
 <li><b>Divergenca:</b> dve podzaporedji z različno limito (T31) ali neomejenost (T16).</li>
 </ol>
@@ -178,14 +178,14 @@ $f$ pada → podzaporedji $a_{2k-1}$, $a_{2k}$ z $g=f\circ f$; obe $\to L$ ⇒ $
 <div class="box"><b>Linearna</b> $a_{n+2}=pa_{n+1}+qa_n$: $\lambda^2=p\lambda+q$.<br>
 Različna: $C_1\lambda_1^n+C_2\lambda_2^n$ · dvojni: $(C_1+C_2n)\lambda^n$ · kompleksna $re^{\pm i\varphi}$: $r^n(C_1\cos n\varphi+C_2\sin n\varphi)$. $C_i$ iz začetnih (pazi: $a_0$ ali $a_1$?), preveri $a_2$.<br>
 Konvergira $\iff$ koeficient pri vsakem $|\lambda|\gt 1$ (in $\lambda=-1$) je 0. $C\ne0$: $|a_n|\ge|C||\lambda|^n-|D|\to\infty$.<br>
-Invarianta: $a_{n+2}+\frac13a_{n+1}=a_{n+1}+\frac13a_n$.<br>
+Invarianta: poišči $c$, da je $a_{n+2}+ca_{n+1}=a_{n+1}+ca_n$ (konstanta).<br>
 <b>Štetje:</b> zadnja plošča: $t_n=k_1t_{n-1}+k_2t_{n-2}$, $t_0=1$, $t_1=k_1$.<br>
 Fibonacci: $\frac1{\sqrt5}\big(\varphi^n-\psi^n\big)$, $\varphi,\psi=\frac{1\pm\sqrt5}2$.</div>
 
 <h1>7. Dokazne naloge: predloge</h1>
 <ul>
-<li><b>Nov pojem s sup</b> (lani 5.): preberi definicijo, zapiši kaj je $A$; zgornja meja + $\varepsilon$-del (T2), Arhimed.</li>
-<li><b>Moč množice zaporedij</b> (lani 4.): zaporedje ↔ parametri ($C,D$) ali števke; dve injekciji + CBS; Cauchy/konvergenca kot pogoj, ki ga ohraniš.</li>
+<li><b>Nov pojem s sup</b>: preberi definicijo, zapiši kaj je $A$; zgornja meja + $\varepsilon$-del (T2), Arhimed.</li>
+<li><b>Moč množice zaporedij</b>: zaporedje ↔ parametri ($C,D$) ali števke; dve injekciji + CBS; Cauchy/konvergenca kot pogoj, ki ga ohraniš.</li>
 <li><b>$\sigma$ injektivna:</b> $\sigma(n)\lt N$ le za končno $n$ ⇒ $a_{\sigma(n)}\to a$.</li>
 <li><b>$\limsup(a_n+b_n)\le\limsup a_n+\limsup b_n$:</b> zunaj $+\varepsilon$ končno členov obeh.</li>
 <li><b>Protiprimeri:</b> $(-1)^n$ · $0,1,0,2,0,3$ · $\frac{(-1)^n}n$ · $n$ · $H_n=\sum\frac1k$ · $\mathbb Q$ oštevilčen (vsa realna stekališča) · $c_n=1$ za $n=2^k$.</li>
