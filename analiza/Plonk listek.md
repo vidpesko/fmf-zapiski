@@ -8,6 +8,8 @@ tags: [analiza, plonk-listek]
 
 Osnova je postavljena vnaprej; vsako lekcijo dopolnimo z recepti in triki, ki jih predelaš.
 
+**Za tiskanje (A4, obojestransko):** [[analiza/Plonk listek A4.pdf|Plonk listek A4.pdf]] (osnutek 7. 12.; vir: `analiza/_viri/plonk-a4.html`). Kar dodaš med reševanjem, mi pošlji, da ga posodobim.
+
 ## 1. Števila, neenačbe, sup/inf (tipa C, F)
 
 **Neenačbe – recept**

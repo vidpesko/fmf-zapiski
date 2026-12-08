@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="sl"><head><meta charset="utf-8">
+<title>Plonk listek Analiza 1</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+@page { size: A4; margin: 5mm; }
+html,body { margin:0; padding:0; background:#fff; color:#000; }
+body { font-family: Carlito, 'Liberation Sans', sans-serif; font-size: 9.2pt; line-height: 1.2; }
+.page { width: 200mm; height: 286mm; overflow: hidden; column-count: 3; column-gap: 3mm; column-rule: 0.3pt solid #999; column-fill: auto; page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+h1 { font-size: 9.6pt; margin: 0 0 0.6mm; padding: 0.3mm 1mm; background:#000; color:#fff; break-after: avoid; }
+h2 { font-size: 8.8pt; margin: 1mm 0 0.3mm; border-bottom: 0.4pt solid #000; break-after: avoid; }
+p { margin: 0 0 0.6mm; }
+ul,ol { margin: 0 0 0.6mm; padding-left: 3.2mm; }
+li { margin: 0; }
+.katex { font-size: 1.02em; }
+.box { border: 0.5pt solid #000; padding: 0.5mm 0.8mm; margin: 0.4mm 0 0.8mm; break-inside: avoid; }
+.warn { border: 0.8pt solid #000; background:#eee; padding: 0.5mm 0.8mm; margin: 0.4mm 0 0.8mm; break-inside: avoid; }
+b { font-weight: 700; }
+table { border-collapse: collapse; margin: 0.3mm 0 0.8mm; }
+td,th { border: 0.3pt solid #666; padding: 0.1mm 0.9mm; text-align:center; }
+</style></head><body>
+
+<!-- ================= STRAN 1 ================= -->
+<div class="page">
+
+<h1>1. Števila, neenačbe, sup/inf</h1>
+<h2>Neenačbe</h2>
+<ol>
+<li>Def. območje: koren $\ge0$, imenovalec $\ne0$.</li>
+<li>Primeri po predznaku izrazov v $|\cdot|$ in imenovalca.</li>
+<li>Kvadriraj <b>samo</b>, ko sta obe strani $\ge0$; na koncu rešitve preveri.</li>
+<li>Z imenovalcem množi le, ko poznaš predznak (ali z $(\text{imen.})^2$).</li>
+<li>Polinom: <b>vse na eno stran</b>, primerjaj z 0, Horner, tabela predznakov.</li>
+<li>Vsak primer: presek z območjem primera; na koncu unija.</li>
+</ol>
+<p>$x_{1,2}=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$ (deli z $2a$!) · Vieta: $x_1+x_2=-\frac ba$, $x_1x_2=\frac ca$ · $ax^2+bx+c=a(x-x_1)(x-x_2)$, preveri pri $x=0$.</p>
+<p>Tabela predznakov: stolpci so <b>intervali</b>; skrajno desno vse $+$; pri enojni ničli menjava, pri dvojni ne.</p>
+<p>$|A|\ge|B|\iff A^2\ge B^2$ · $|x-a|\lt r\iff a-r\lt x\lt a+r$ · subst. $t=\sqrt{x+a}\ge0$.</p>
+
+<h2>Supremum, infimum</h2>
+<div class="box">$M=\sup A\iff$ (1) $a\le M\ \forall a\in A$ <b>in</b> (2) $\forall\varepsilon\gt 0\ \exists a\in A:\ a\gt M-\varepsilon$.<br>
+$m=\inf A\iff$ (1) $a\ge m\ \forall a$ <b>in</b> (2) $\forall\varepsilon\gt 0\ \exists a:\ a\lt m+\varepsilon$.<br>
+$\max A$ obstaja $\iff\sup A\in A$. Dedekind: neprazna navzgor omejena $A\subset\mathbb R$ ima sup.</div>
+<p><b>Zapis na testu</b> (npr. $A=\{1+\frac1n\}$):</p>
+<ol>
+<li>Izpiši 3 elemente → narašča/pada.</li>
+<li>Dosežena stran: meja + element v $A$ ⇒ $\max=\sup$ (ali $\min=\inf$).</li>
+<li>Druga stran: (i) je meja, (ii) $\varepsilon\gt 0$ <b>poljuben</b>; Arhimed: $n\gt \frac1\varepsilon$ ⇒ element bližje od $\varepsilon$. (Dokazuješ, da $m+\varepsilon$ ni spodnja meja.)</li>
+<li>Je vrednost v $A$? Če ne, min/max ne obstaja.</li>
+</ol>
+<p>Arhimed: $\forall x\ \exists n\in\mathbb N:\ n\gt x$ ⇒ $\frac1n\lt \varepsilon$. $\mathbb Q$ je gosta v $\mathbb R$. $\sup(A+B)=\sup A+\sup B$, $\sup(-A)=-\inf A$.</p>
+
+<h2>Indukcija, iracionalnost</h2>
+<div class="box"><b>Indukcija:</b> Baza ($n_0$) ✓ → Korak: »Predpostavimo $P(n)$ (IP).« Zapiši <b>cilj</b> $P(n+1)$, v njem poišči $P(n)$ → »Po principu mat. indukcije velja $\forall n$.«
+<ol style="padding-left:3.6mm">
+<li><b>Enakost z vsoto:</b> vsota do $n+1$ = [vsota do $n$] + zadnji člen; IP v oklepaj; <b>izpostavi</b> skupni faktor (npr. $\frac{n+1}6$), faktorizacijo preveri z razširitvijo cilja.</li>
+<li><b>Neenakost:</b> $P(n+1)$ izrazi s $P(n)$: $(n+1)!=(n+1)\,n!\gt(n+1)\cdot$IP; nato pokaži, da je ostanek $\ge$ potrebno (pogosto $(1+\frac1n)^n\lt e$, Bernoulli).</li>
+<li><b>Deljivost:</b> izraz za $n+1$ = (večkratnik izraza za $n$) + (deljivo). $2^{3(n+1)}=8\cdot2^{3n}$, $8=7+1$; $a^{n+1}-1=a(a^n-1)+(a-1)$; ostanki ($8\equiv1\ (7)$).</li>
+<li><b>Rekurzija (meje):</b> iz IP $m\le a_n\le M$ uporabi $f$ na celi neenakosti (kvadriranje le za $\ge0$, $\sqrt{}$ in $+$, $\cdot c\gt0$ ohranijo).</li>
+</ol></div>
+<p>$\sqrt n$ je naravno ali iracionalno. Dokaz: $=\frac pq$ okrajšano, $p^2=nq^2$ → praštevilo deli oba. $\log_2n\in\mathbb Q$ ⇒ $2^p=n^q$ ⇒ $n=2^k$.</p>
+<p>$\mathbb Q\pm$ irac. = irac.; $\mathbb Q\setminus\{0\}\cdot$ irac. = irac.; irac.+irac. je lahko racionalno. $(\sqrt2^{\sqrt2})^{\sqrt2}=2$.</p>
+<p>Bernoulli: $(1+x)^n\ge1+nx$, $x\ge-1$ · $\frac1{k!}\le\frac1{2^{k-1}}$ · $ab\le\frac{a^2+b^2}2$ · $\sqrt{ab}\le\frac{a+b}2$<br>
+$(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k$ · $\binom{n+1}k=\binom n{k-1}+\binom nk$ · $\sum\binom nk=2^n$<br>
+$1+q+\dots+q^{n}=\frac{q^{n+1}-1}{q-1}$ · $1+2+\dots+n=\frac{n(n+1)}2$</p>
+
+<h1>2. Kompleksna števila</h1>
+<p>$z=x+iy=re^{i\varphi}=r(\cos\varphi+i\sin\varphi)$, $r=|z|=\sqrt{x^2+y^2}$ (<b>vsota!</b>)</p>
+<p>$|z|^2=z\bar z$ · $\operatorname{Re}z=\frac{z+\bar z}2$ · $\operatorname{Im}z=\frac{z-\bar z}{2i}$ · $\frac1z=\frac{\bar z}{|z|^2}$<br>
+$\operatorname{Re}(z^2)=x^2-y^2$, $\operatorname{Im}(z^2)=2xy$ (<b>ne</b> $(\operatorname{Re}z)^2$!)<br>
+$|zw|=|z||w|$ · $\arg(zw)=\arg z+\arg w$ · $\overline{zw}=\bar z\bar w$ · $|z+w|\le|z|+|w|$, $\big||z|-|w|\big|\le|z-w|$<br>
+De Moivre: $(re^{i\varphi})^n=r^ne^{in\varphi}$</p>
+<p><b>Kot:</b> skiciraj točko! $\varphi=\arctan\frac yx$, če $x\gt 0$; $+\pi$, če $x\lt 0$. Preveri: $r(\cos\varphi+i\sin\varphi)$ vrne $z$.</p>
+<table><tr><th>$\varphi$</th><td>$0$</td><td>$\frac\pi6$</td><td>$\frac\pi4$</td><td>$\frac\pi3$</td><td>$\frac\pi2$</td><td>$\frac{2\pi}3$</td><td>$\frac{3\pi}4$</td><td>$\frac{5\pi}6$</td><td>$\pi$</td></tr>
+<tr><th>$\cos$</th><td>1</td><td>$\frac{\sqrt3}2$</td><td>$\frac{\sqrt2}2$</td><td>$\frac12$</td><td>0</td><td>$-\frac12$</td><td>$-\frac{\sqrt2}2$</td><td>$-\frac{\sqrt3}2$</td><td>$-1$</td></tr>
+<tr><th>$\sin$</th><td>0</td><td>$\frac12$</td><td>$\frac{\sqrt2}2$</td><td>$\frac{\sqrt3}2$</td><td>1</td><td>$\frac{\sqrt3}2$</td><td>$\frac{\sqrt2}2$</td><td>$\frac12$</td><td>0</td></tr>
+<tr><th>$\tan$</th><td>0</td><td>$\frac{\sqrt3}3$</td><td>1</td><td>$\sqrt3$</td><td>—</td><td>$-\sqrt3$</td><td>$-1$</td><td>$-\frac{\sqrt3}3$</td><td>0</td></tr></table>
+<div class="box"><b>Koreni</b> $z^n=Re^{i\theta}$: $z_k=\sqrt[n]R\,e^{i\frac{\theta+2k\pi}n}$, $k=0,\dots,n-1$; sosednja se razlikujeta za $\frac{2\pi}n$ (pravilni $n$-kotnik). $\sqrt[3]{2\sqrt2}=\sqrt2$: piši kot $2^{3/2}$.</div>
+<p><b>Rotacija</b> okoli $s$ za $\alpha$: $z\mapsto s+e^{i\alpha}(z-s)$; $\cdot i$ = $90°$ v pozitivno smer.<br>
+Kvadrat (središče $s$, oglišče $a$): $s+i^k(a-s)$. Kvadrat nad stranico $ab$: središče $\frac{a+b}2\mp\frac i2(b-a)$; naslednje oglišče $b\pm i(b-a)$.<br>
+Enakostr. trikotnik, težišče $s$: $s+\omega^k(a-s)$, $\omega=e^{2\pi i/3}=-\frac12+\frac{\sqrt3}2i$, $1+\omega+\omega^2=0$, $\omega^3=1$.<br>
+$w=\pm iv\iff|w|=|v|$ in $w\perp v$.</p>
+<p><b>Množice:</b> $|z-a|=r$ krožnica · $|z-a|=|z-b|$ simetrala · $|z-a|+|z-b|=2c$ elipsa · $|z-a|=k|z-b|$, $k\ne1$: krožnica · $\arg z=\alpha$: poltrak $\{te^{i\alpha},t\gt 0\}$ · premica pod kotom $\alpha$ skozi 0: $y=\tan\alpha\cdot x$.<br>
+Unija primerov: vsak primer nariši <b>samo v svojem območju</b>; robne točke posebej.</p>
+<p><b>Triki:</b> $z\in\mathbb R\iff z=\bar z$ · $z\in i\mathbb R\iff z=-\bar z\iff\operatorname{Re}z=0$ · $|z|=1\iff\bar z=\frac1z$ · $z^n=\bar z$: $z=0$ ali $z^{n+1}=|z|^2$ · le $z^k$: subst. $w=z^k$ · $\sqrt{a+bi}$: $(u+iv)^2$ ⇒ $u^2-v^2=a$, $2uv=b$ · realni koef. ⇒ ničle v konj. parih · $|e^{i\varphi}-1|=2|\sin\frac\varphi2|$ · $1+e^{i\varphi}=2\cos\frac\varphi2e^{i\varphi/2}$ · $\sum_{k=0}^ne^{ik\varphi}=\frac{e^{i(n+1)\varphi}-1}{e^{i\varphi}-1}$ · $\cos n\varphi$: binomsko $(\cos\varphi+i\sin\varphi)^n$ · enačba z $|z|$, $\bar z$: $z=x+iy$ ali primerjaj $|\cdot|$ in arg.</p>
+
+<h1>3. Moč množic</h1>
+<p>$|A|=|B|\iff$ bijekcija. <b>CBS:</b> injekciji $A\to B$, $B\to A$ ⇒ $|A|=|B|$. Cantor: $|A|\lt |\mathcal P(A)|$.</p>
+<p><b>Števne:</b> $\mathbb N,\mathbb Z,\mathbb Q,\mathbb N^m$, števna unija števnih, končne podmn. $\mathbb N$, končna zaporedja.<br>
+<b>Moč $\mathbb R$:</b> vsak interval, $\mathbb R^n$, $\mathbb C$, $\{0,1\}^{\mathbb N}$, $\mathcal P(\mathbb N)$, $\mathbb R\setminus\mathbb Q$, $\mathbb N^{\mathbb N}$.</p>
+<p><b>Bijekcija:</b> predpis; injektivna (strogo monotona ali $f(x)=f(y)\Rightarrow x=y$); surjektivna (reši $y=f(x)$, $x$ v domeni) ali napiši $f^{-1}$.</p>
+<p>$(0,1)\to(a,b)$: $a+(b-a)x$ · $(0,1)\to\mathbb R$: $\tan(\pi x-\frac\pi2)$ · $\mathbb R\to(-\frac\pi2,\frac\pi2)$: $\arctan$ · $(a,\infty)\to\mathbb R$: $\ln(x-a)$ · $\mathbb R\to(0,\infty)$: $e^x$ · $(0,1)\to(0,\infty)$: $\frac x{1-x}$ · $\mathbb N^2\to\mathbb N$: $2^{m-1}(2n-1)$ · $\mathbb N^m\to\mathbb N$: $2^{a_1}3^{a_2}\cdots$ · $\mathbb Z\to\mathbb N_0$: $2k$ ($k\ge0$), $-2k-1$ ($k\lt 0$) · lok $e^{it}\mapsto t$</p>
+<div class="box"><b>Hotel</b> $[0,1]\to[0,1)$: $1\mapsto\frac12$, $\frac1n\mapsto\frac1{n+1}$ ($n\ge2$), ostalo fiksno. Splošno: $C\cup S\to C\cup T$, $S,T$ števni: na $C$ id, $S\to T$ bijekcija.</div>
+<p><b>Kosi:</b> vsak kos injektivno v <b>svoj</b> disjunktni interval ($(n,n+1)$), nato CBS. Pri podaljšani daljici skrči <b>celo</b> premico.<br>
+<b>Zaporedje → število:</b> desetiško $0{,}x_1x_2\ldots$ s števkami brez 9 (enolično). <b>Število → zaporedje:</b> dvojiško, brez repa enic.<br>
+<b>Števnost:</b> razvrsti v zaporedje / injekcija v $\mathbb N$ ali $\mathbb Q$ (izberi racionalno v vsakem intervalu) / števna unija. <b>Neštevnost:</b> injekcija iz $\mathcal P(\mathbb N)$ ali $\{0,1\}^{\mathbb N}$.<br>
+$|\mathbb R^2|=|\mathbb R|$: prepletanje decimalk $0{,}x_1y_1x_2y_2\ldots$</p>
+<h1>Trigonometrija</h1>
+<div class="box"><b>Definicijska območja → zaloge vrednosti</b><br>
+$\sin,\cos:\mathbb R\to[-1,1]$, perioda $2\pi$; $\sin$ lih, $\cos$ sod.<br>
+$\tan=\frac{\sin}{\cos}:\mathbb R\setminus\{\frac\pi2+k\pi\}\to\mathbb R$, perioda $\pi$, lih.<br>
+$\tan:(-\frac\pi2,\frac\pi2)\to\mathbb R$ <b>bijekcija</b>, narašča.<br>
+$\arctan:\mathbb R\to(-\frac\pi2,\frac\pi2)$ <b>odprt!</b>, narašča, bijekcija; $\arctan n\to\frac\pi2$, $\arctan(-n)\to-\frac\pi2$.<br>
+$\arcsin:[-1,1]\to[-\frac\pi2,\frac\pi2]$ · $\arccos:[-1,1]\to[0,\pi]$ (pada) · $\operatorname{arccot}:\mathbb R\to(0,\pi)$<br>
+$\arctan(\tan x)=x$ le za $x\in(-\frac\pi2,\frac\pi2)$; $\tan(\arctan x)=x$ vedno.</div>
+<p><b>Predznaki po kvadrantih</b> (I, II, III, IV): $\sin$: $+,+,-,-$ · $\cos$: $+,-,-,+$ · $\tan$: $+,-,+,-$.</p>
+<p><b>Simetrije:</b> $\sin(\pi-x)=\sin x$, $\cos(\pi-x)=-\cos x$ · $\sin(x+\pi)=-\sin x$, $\cos(x+\pi)=-\cos x$, $\tan(x+\pi)=\tan x$ · $\sin(\frac\pi2-x)=\cos x$ · $\sin(-x)=-\sin x$, $\cos(-x)=\cos x$.<br>
+Npr. $\cos\frac{4\pi}3=-\cos\frac\pi3=-\frac12$, $\tan\frac{4\pi}3=\tan\frac\pi3=\sqrt3$, $\sin\frac{7\pi}6=-\frac12$.</p>
+<p><b>Identitete:</b> $\sin^2x+\cos^2x=1$ · $1+\tan^2x=\frac1{\cos^2x}$<br>
+$\sin(x\pm y)=\sin x\cos y\pm\cos x\sin y$<br>
+$\cos(x\pm y)=\cos x\cos y\mp\sin x\sin y$<br>
+$\sin2x=2\sin x\cos x$<br>
+$\cos2x=\cos^2x-\sin^2x=2\cos^2x-1=1-2\sin^2x$<br>
+$\cos^2x=\frac{1+\cos2x}2$, $\sin^2x=\frac{1-\cos2x}2$<br>
+$\cos x=\frac{e^{ix}+e^{-ix}}2$, $\sin x=\frac{e^{ix}-e^{-ix}}{2i}$</p>
+<div class="box"><b>Periodična zaporedja</b> (razdeli po $n\bmod p$):<br>
+$(-1)^n=\cos n\pi$; $\sin n\pi=0$ · $\cos\frac{n\pi}2$: $1,0,-1,0$ · $\sin\frac{n\pi}2$: $0,1,0,-1$ ($n\equiv0,1,2,3$ mod 4)<br>
+$\cos\frac{n\pi}3$: $1,\frac12,-\frac12,-1,-\frac12,\frac12$ ($n\equiv0..5$ mod 6)<br>
+$\tan\frac{n\pi}3$: $0,\sqrt3,-\sqrt3$ · $\tan\frac{2n\pi}3$: $0,-\sqrt3,\sqrt3$ ($n\equiv0,1,2$ mod 3)<br>
+$i^n$: $1,i,-1,-i$ · $\omega^n$ ($\omega=e^{2\pi i/3}$): $1,\omega,\omega^2$<br>
+$|\sin|,|\cos|\le1$ ⇒ $\frac{\sin n}n\to0$ (sendvič).</div>
+<h1>Moji dodatki</h1>
+<p style="color:#666">(prostor za to, kar dodaš med reševanjem)</p>
+</div>
+
+<!-- ================= STRAN 2 ================= -->
+<div class="page">
+
+<h1>4. Limite zaporedij</h1>
+<div class="box">$\lim a_n=a\iff\forall\varepsilon\gt 0\ \exists N\ \forall n\ge N:\ |a_n-a|\lt \varepsilon$ (zunaj okolice končno členov).<br>
+Ni limita: $\exists\varepsilon\gt 0\ \forall N\ \exists n\ge N:\ |a_n-a|\ge\varepsilon$.<br>
+<b>Stekališče</b> $s$: v vsaki okolici neskončno členov $\iff\exists$ podzaporedje $a_{n_k}\to s$.<br>
+$\limsup$ = največje, $\liminf$ = najmanjše stekališče. $s=\limsup\iff\forall\varepsilon$: $a_n\gt s+\varepsilon$ za končno, $a_n\gt s-\varepsilon$ za neskončno $n$. $\limsup(-a_n)=-\liminf a_n$.</div>
+<p><b>Izreki:</b> limita enolična · konvergentno ⇒ omejeno (obrat ne: $(-1)^n$) · računska pravila · sendvič · podzaporedje konv. ima isto limito; dve podzap. z različno limito ⇒ divergira · $a_n\le b_n$ ⇒ $\lim a_n\le\lim b_n$ · omejeno ⇒ ima stekališče/konv. podzaporedje (B–W) · rep določa limito · $z_n\to z\iff\operatorname{Re},\operatorname{Im}$ konvergirata.</p>
+<div class="box"><b>RECEPT ZA LIMITE (1–11)</b>
+<ol style="padding-left:3.6mm">
+<li><b>Po definiciji:</b> poenostavi $|a_n-a|$ (skupni imenovalec) → oceni navzgor (števec gor: $|\cos|\le1$; imenovalec dol) $\le\frac C{2n-1}$ → reši $\frac C{2n-1}\lt\varepsilon$: $N\gt\frac12(\frac C\varepsilon+1)$ → »Naj bo $\varepsilon\gt0$ poljuben, $N\gt\dots$ (Arhimed). Za $n\ge N$: $|a_n-a|\le\dots\lt\varepsilon$.«</li>
+<li><b>Racionalno:</b> deli z <b>najvišjo potenco $n$ v imenovalcu</b>. $\frac{2n^3+6n-3}{7n-3n^3+2}=\frac{2+6/n^2-3/n^3}{7/n^2-3+2/n^3}\to-\frac23$.</li>
+<li><b>Koreni $\infty-\infty$:</b> konjugirano $\sqrt A-\sqrt B=\frac{A-B}{\sqrt A+\sqrt B}$. $n(\sqrt{n^2+4}-n)=\frac{4n}{\sqrt{n^2+4}+n}\to2$.</li>
+<li><b>$1^\infty$:</b> $(1+\frac xn)^n\to e^x$; $a_n\to1$, $b_n\to\infty$ ⇒ $a_n^{b_n}\to e^{\lim(a_n-1)b_n}$. $(1+\frac2n)^{2n+3}\to e^4$, $(\frac n{n+1})^n=\frac1{(1+\frac1n)^n}\to\frac1e$. <b>Osnova $\not\to1$: ni ta tip</b> ($(\frac{2n-1}{n+2})^n\to\infty$).</li>
+<li><b>Vsota $k$ členov (sendvič):</b> <b>preštej člene!</b> $k\cdot$najmanjši $\le$ vsota $\le k\cdot$največji. $\frac n{\sqrt{n^2+n}}\le\sum_{i=1}^n\frac1{\sqrt{n^2+i}}\le\frac n{\sqrt{n^2+1}}$, obe $\to1$.</li>
+<li><b>$\sqrt[n]{a_1^n+\dots+a_k^n}$:</b> izpostavi največjega: $M\le\cdot\le\sqrt[n]k\,M$, $\sqrt[n]k\to1$. $\sqrt[n]{1^n+\dots+2022^n}\to2022$.</li>
+<li><b>Kvocient:</b> $a_n\gt0$, $\frac{a_{n+1}}{a_n}\le q\lt1$ od nekod ⇒ pada, $\ge0$ ⇒ konv.; $L=qL$ ⇒ $L=0$. $\frac{1000^n}{n!}\to0$. Tudi: $\frac{a_{n+1}}{a_n}\to a\gt0$ ⇒ $\sqrt[n]{a_n}\to a$.</li>
+<li><b>Hitrost rasti:</b> $\ln n\ll n^\alpha\ll q^n\ll n!\ll n^n$ ($\alpha\gt0,q\gt1$). Posebne: $q^n\to0$ ($|q|\lt1$), $\sqrt[n]a\to1$ ($a\gt0$), $\sqrt[n]n\to1$, $(1+\frac1n)^n$ narašča, $\lt3$.</li>
+<li><b>Logaritem</b> (zvezen): $\lim\log a_n=\log\lim a_n$. $n\log_2(1-\frac1{2n})=\log_2(1-\frac1{2n})^n\to\log_2e^{-1/2}$.</li>
+<li><b>Stekališča:</b> razdeli po ostankih ($n\bmod2,3,4,6$), limita vsakega podzaporedja; morajo pokriti vse $n$. $\limsup$ = največja, $\liminf$ = najmanjša; napiši podzaporedje ($a_{4k+2}\to\dots$). $\cos\frac{n\pi}2$: $1,0,-1,0$ za $n\equiv0,1,2,3$. Neomejeno podzap. ⇒ ni realnega stekališča. sup/inf: preveri še prve člene.</li>
+<li><b>Divergenca:</b> dve podzaporedji z različno limito (T31) ali neomejenost (T16).</li>
+</ol>
+<b>Cesàro:</b> $x_n\to x$ ⇒ $\frac{x_1+\dots+x_n}n\to x$, $\sqrt[n]{x_1\cdots x_n}\to x$.</div>
+
+<h1>5. Štirje izreki o konvergenci</h1>
+<div class="box">
+<b>T19</b> Monotono: konvergentno $\iff$ omejeno; narašča ⇒ $\lim=\sup a_n$. <i>Dokaz:</i> $a=\sup$, po $\varepsilon$-karakt. $a_M\gt a-\varepsilon$, narašča ⇒ $a-\varepsilon\lt a_n\le a$ za $n\ge M$.<br>
+<b>T30</b> Vloženi intervali $[a_n,b_n]\supseteq[a_{n+1},b_{n+1}]$, $b_n-a_n\to0$ ⇒ natanko en $c$ v vseh. <i>Dokaz:</i> $a_n$ narašča, $b_n$ pada, omejeni (T19), razlika $\to0$ ⇒ ista limita.<br>
+<b>T21</b> Cauchy: $\forall\varepsilon\,\exists N\,\forall m,n\ge N:|a_m-a_n|\lt \varepsilon$. Konv. $\iff$ Cauchy. <i>⇒:</i> $|a_m-a_n|\le|a_m-a|+|a-a_n|\lt 2\varepsilon$. <i>⇐:</i> omejeno ($\varepsilon=1$) → B–W stekališče $s$ → če bi bilo zunaj $(s-\varepsilon,s+\varepsilon)$ neskončno členov, bi bilo drugo stekališče $t$; členi blizu $s$ in $t$ so $\ge\frac\varepsilon3$ narazen, protislovje.<br>
+<b>T22</b> Omejeno + natanko eno stekališče ⇒ konvergira (omejenost nujna: $0,1,0,2,\dots$).<br>
+<b>T23</b> $(1+\frac1n)^n$: binomsko $=\sum\frac1{k!}(1-\frac1n)\cdots(1-\frac{k-1}n)$; narašča (oklepaji rastejo, več členov), $\lt 1+1+\frac12+\frac14+\dots=3$.</div>
+<p><b>Kateri:</b> rekurzije/pozitivne vsote/produkti → T19; dve zaporedji $a_n\le b_n$ → T30; mešani predznaki, $|a_{n+1}-a_n|\le Cq^n$ → Cauchy; znana stekališča → T22.<br>
+<b>Cauchyjeva ocena:</b> $|a_m-a_n|\le\sum_{k=n}^{m-1}|a_{k+1}-a_k|$ (teleskop). $|a_{k+1}-a_k|\le\frac1{2^k}$ ⇒ $\lt \frac1{2^{n-1}}$. Pozor: $|a_{n+1}-a_n|\to0$ <b>ni</b> dovolj ($H_n$).</p>
+
+<h1>6. Rekurzivna zaporedja</h1>
+<div class="box"><b>$a_{n+1}=f(a_n)$</b> (8+8+4 točk; skica ni dokaz)
+<ol>
+<li><b>Kandidati:</b> $L=f(L)$; faktoriziraj $f(x)-x$ (predznak = smer).</li>
+<li><b>Pajkova skica:</b> $y=f(x)$, $y=x$, iz $a_1$ navpično-vodoravno.</li>
+<li><b>Omejenost (indukcija):</b> $a_n\lt L$ ⇒ $a_{n+1}=f(a_n)\lt f(L)=L$, če $f$ narašča.</li>
+<li><b>Monotonost:</b> $a_{n+1}-a_n=f(a_n)-a_n$, predznak na intervalu iz 3. Ali: $f$ narašča in $a_2\gt a_1$ ⇒ indukcija.</li>
+<li><b>T19</b> ⇒ konvergira. <b>Limita:</b> $L=f(L)$, kandidat v pravem intervalu.</li>
+<li><b>Drug $a_1$:</b> intervali med negibnimi točkami. Narašča nad največjo negibno točko ⇒ divergira (limita bi bila $\ge a_1$).</li>
+</ol>
+$f$ pada → podzaporedji $a_{2k-1}$, $a_{2k}$ z $g=f\circ f$; obe $\to L$ ⇒ $a_n\to L$.</div>
+<div class="box"><b>Linearna</b> $a_{n+2}=pa_{n+1}+qa_n$: $\lambda^2=p\lambda+q$.<br>
+Različna: $C_1\lambda_1^n+C_2\lambda_2^n$ · dvojni: $(C_1+C_2n)\lambda^n$ · kompleksna $re^{\pm i\varphi}$: $r^n(C_1\cos n\varphi+C_2\sin n\varphi)$. $C_i$ iz začetnih (pazi: $a_0$ ali $a_1$?), preveri $a_2$.<br>
+Konvergira $\iff$ koeficient pri vsakem $|\lambda|\gt 1$ (in $\lambda=-1$) je 0. $C\ne0$: $|a_n|\ge|C||\lambda|^n-|D|\to\infty$.<br>
+Invarianta: $a_{n+2}+\frac13a_{n+1}=a_{n+1}+\frac13a_n$.<br>
+<b>Štetje:</b> zadnja plošča: $t_n=k_1t_{n-1}+k_2t_{n-2}$, $t_0=1$, $t_1=k_1$.<br>
+Fibonacci: $\frac1{\sqrt5}\big(\varphi^n-\psi^n\big)$, $\varphi,\psi=\frac{1\pm\sqrt5}2$.</div>
+
+<h1>7. Dokazne naloge: predloge</h1>
+<ul>
+<li><b>Nov pojem s sup</b> (lani 5.): preberi definicijo, zapiši kaj je $A$; zgornja meja + $\varepsilon$-del (T2), Arhimed.</li>
+<li><b>Moč množice zaporedij</b> (lani 4.): zaporedje ↔ parametri ($C,D$) ali števke; dve injekciji + CBS; Cauchy/konvergenca kot pogoj, ki ga ohraniš.</li>
+<li><b>$\sigma$ injektivna:</b> $\sigma(n)\lt N$ le za končno $n$ ⇒ $a_{\sigma(n)}\to a$.</li>
+<li><b>$\limsup(a_n+b_n)\le\limsup a_n+\limsup b_n$:</b> zunaj $+\varepsilon$ končno členov obeh.</li>
+<li><b>Protiprimeri:</b> $(-1)^n$ · $0,1,0,2,0,3$ · $\frac{(-1)^n}n$ · $n$ · $H_n=\sum\frac1k$ · $\mathbb Q$ oštevilčen (vsa realna stekališča) · $c_n=1$ za $n=2^k$.</li>
+</ul>
+
+<h1>Pasti (dnevnik napak)</h1>
+<div class="warn">
+• $x_{1,2}$: deli z $2a$; števec $-b$ (ne $b^2$); preveri z Vieto.<br>
+• Kvadriranje le pri obeh straneh $\ge0$; rešitve preveri s pogojem.<br>
+• Sup/inf: najprej 3 elementi (narašča/pada?). $\varepsilon$ je poljuben.<br>
+• Tabela predznakov po intervalih.<br>
+• $|z|=\sqrt{x^2+y^2}$; $\operatorname{Re}z^2=x^2-y^2$.<br>
+• Kot: skica, $x\lt 0$ ⇒ $+\pi$; $\cos\frac\pi3=\frac12$.<br>
+• Skica unije: vsak primer v svojem območju.<br>
+• Rekurzija: vsak korak z indukcijo; sklep »monotono + omejeno ⇒ konvergira (T19)«.<br>
+• Vedno na koncu sklep v enem stavku.</div>
+</div>
+
+<script>
+renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+</script>
+</body></html>
