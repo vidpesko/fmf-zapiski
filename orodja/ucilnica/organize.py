@@ -12,7 +12,7 @@ Pravila:
   zamenja, stara gre v <Predmet>/.stare verzije/<datum>/ (nič se ne izbriše).
 - <Predmet>/Učilnica.md: pregled razdelkov, povezav, obvestil in besedil s strani.
 """
-import hashlib, json, os, re, shutil, sys, zipfile, unicodedata
+import hashlib, io, json, os, re, shutil, sys, zipfile, unicodedata
 from datetime import date
 
 PREDMETI = {  # ime predmeta na učilnici -> mapa v Matematika/
@@ -42,6 +42,30 @@ def kategorija(ime, razdelek):
             if re.search(rx, t): return k
     return "Ostalo"
 
+def expand(z, files, it, croot):
+    """Yield (file, bytes). Arhive .zip pri gradivih razpakira v mapo z imenom arhiva;
+    .rar preskoči, če mapa s tem imenom že obstaja (sicer jo shrani kot je)."""
+    for f in files:
+        data = z.read(f["path"])
+        low = f["name"].lower()
+        if it.get("type") == "resource" and low.endswith((".zip", ".rar")):
+            stem = re.sub(r"\s*\(\d+\)$", "", os.path.splitext(os.path.basename(f["name"]))[0])
+            if low.endswith(".zip"):
+                try:
+                    inner = zipfile.ZipFile(io.BytesIO(data))
+                    for zi in inner.infolist():
+                        if zi.is_dir() or "__MACOSX" in zi.filename or os.path.basename(zi.filename).startswith("."): continue
+                        parts = [p for p in nfc(zi.filename).split("/") if p]
+                        if parts and parts[0] == stem: parts = parts[1:]
+                        yield {"name": "/".join([stem] + parts)}, inner.read(zi)
+                    continue
+                except zipfile.BadZipFile:
+                    pass
+            else:
+                found = any(stem in dn for _, dn, _ in os.walk(croot))
+                if found: continue
+        yield f, data
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry" in sys.argv
@@ -63,6 +87,7 @@ def main():
                 if f.startswith(".") or os.path.getsize(p) > 300e6: continue
                 try: index.setdefault(sha1(open(p, "rb").read()), p)
                 except OSError: pass
+        claimed = {}
         md = [f"# {c['fullname']} — učilnica", "", f"Preneseno: {man['fetched'][:16].replace('T', ' ')} UTC · vir: {man['site']}/course/view.php?id={c['id']}", ""]
         for s in c["sections"]:
             title = s["title"] or f"Razdelek {s['number']}"
@@ -71,13 +96,18 @@ def main():
             for it in s["items"]:
                 name = it.get("name") or ""
                 kat = kategorija(name, title)
-                multi = it.get("type") == "folder" or len(it.get("files", [])) > 1
+                files = list({f["path"]: f for f in it.get("files", [])}.values())  # dedupe
+                multi = it.get("type") in ("folder", "assign", "forum", "page") or len(files) > 1
                 links = []
-                for f in it.get("files", []):
-                    data = z.read(f["path"])
+                for f, data in expand(z, files, it, croot):
                     h = sha1(data)
+                    if it.get("type") == "forum":
+                        kat = kategorija(f["name"], "")
                     rel = os.path.join(kat, safe(name) if multi else "", *[safe(p) for p in f["name"].split("/")])
                     dest = os.path.join(croot, rel)
+                    if dest in claimed and claimed[dest] != h:  # name clash within this run
+                        rel = os.path.join(kat, safe(name), *[safe(p) for p in f["name"].split("/")]); dest = os.path.join(croot, rel)
+                    claimed[dest] = h
                     if h in index:
                         stats["nespremenjeno" if os.path.normpath(index[h]) == os.path.normpath(dest) else "že obstaja drugje"] += 1
                         links.append(os.path.relpath(index[h], croot)); continue
@@ -98,7 +128,11 @@ def main():
                 md.append(line)
                 for l in links: md.append(f"  - [{os.path.basename(l)}](<{l}>)")
                 if it.get("text") and it.get("type") != "forum": md += ["", "  " + it["text"].replace("\n", "\n  "), ""]
+                seenp = set()
                 for p in it.get("posts", []):
+                    key = (p.get("time"), p.get("subject"), p.get("text"))
+                    if key in seenp: continue
+                    seenp.add(key)
                     md += [f"  - _{p.get('time','')[:10]}_ **{p.get('subject','')}**", "", "    " + (p.get("text") or "").replace("\n", "\n    "), ""]
             md.append("")
         if not dry:

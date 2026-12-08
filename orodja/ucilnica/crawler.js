@@ -98,10 +98,13 @@
             } else if (cm.module === 'forum') {
               const { doc } = await getDoc(`/mod/forum/view.php?id=${cm.id}`);
               const ds = [...new Set([...doc.querySelectorAll('a[href*="discuss.php?d="]')].map(a => a.href.split('#')[0]))];
-              it.posts = [];
+              it.posts = []; const seenPosts = new Set();
               for (const d of ds) {
                 const { doc: dd } = await getDoc(d);
-                for (const post of dd.querySelectorAll('[data-region="post"], .forumpost')) {
+                let posts = [...dd.querySelectorAll('[data-region="post"]')]; if (!posts.length) posts = [...dd.querySelectorAll('.forumpost')];
+                for (const post of posts) {
+                  const pid = post.getAttribute('data-post-id') || post.id || text(post).slice(0, 200);
+                  if (seenPosts.has(pid)) continue; seenPosts.add(pid);
                   const subj = text(post.querySelector('[data-region-content="forum-post-core-subject"], .subject, h3, h4'));
                   const time = post.querySelector('time'); const body = post.querySelector('.post-content-container, .posting');
                   const files = [];

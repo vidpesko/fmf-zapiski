@@ -109,3 +109,8 @@ fmf-zapiski/
     ├── Lekcije/                   ← dnevne lekcije
     └── _rešitve/
 ```
+
+---
+
+## Orodja
+- [[orodja/ucilnica/README|Prenos gradiva z učilnice]]: pred vsakim testom prenese vse z učilnice FMF in razvrsti v iCloud `Matematika/<Predmet>/`.
