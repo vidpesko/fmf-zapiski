@@ -10,7 +10,7 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 |---|---|---|
 | Logika in množice | 1. kolokvij opravljen (tor 1. 12. 2026) | [[Logika in množice]] |
 | Analiza | 1. kolokvij, **tor 8. 12. 2026** (3 računske + 2 teoretični, A4 listek) | [[analiza/Analiza\|Analiza]] |
-| Algebra | — | _še ni zapiskov_ |
+| Algebra | 1. kolokvij, **tor 22. 12. 2026 ob 16.00** (4 naloge × 25 točk, 120 min) | [[algebra/Algebra\|Algebra]] |
 | Proseminar | — | _še ni zapiskov_ |
 
 ---
@@ -87,11 +87,34 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 
 ---
 
+## Algebra (`algebra/`)
+
+**Začni tukaj:** [[algebra/Algebra|Algebra]] · [[algebra/Plan|Plan]]
+
+### Lekcije
+1. [[algebra/Lekcije/Lekcija 1 - Vektorji, linearne kombinacije in razmerja|Lekcija 1 - Vektorji, linearne kombinacije in razmerja]] (sre 9. 12.)
+
+### Pregled in ponavljanje
+- [[algebra/Izreki in dokazi|Izreki in dokazi]]: teorija s predavanj z dokazi (za dokazno 4. nalogo)
+- [[algebra/Plonk listek|Plonk listek]]: formule, recepti, triki
+- [[algebra/Dnevnik napak|Dnevnik napak]]: napake in pravila, da se ne ponovijo
+- [[algebra/Analiza starih kolokvijev|Analiza starih kolokvijev]]: kateri tipi nalog pridejo in koliko točk prinesejo
+
+### Testi
+- [[algebra/Diagnostika|Diagnostika]]: začetni test (sre 9. 12.)
+
+### Rešitve (odpri šele po reševanju)
+- [[algebra/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]]
+- [[algebra/_rešitve/Lekcija 1 - rešitve|Lekcija 1 - rešitve]]
+
+---
+
 ## Struktura
 
 ```
 fmf-zapiski/
 ├── README.md                      ← to kazalo
+├── algebra/                      ← enaka struktura kot analiza
 ├── analiza/
 │   ├── Analiza.md                 ← vstopna stran predmeta
 │   ├── Plan.md, Plonk listek.md, Dnevnik napak.md, …
