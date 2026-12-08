@@ -135,7 +135,7 @@ def main():
                     seenp.add(key)
                     md += [f"  - _{p.get('time','')[:10]}_ **{p.get('subject','')}**", "", "    " + (p.get("text") or "").replace("\n", "\n    "), ""]
             md.append("")
-        if not dry:
+        if not dry and not man.get("partial"):  # delni prenosi (OneDrive) ne prepišejo Učilnica.md
             os.makedirs(croot, exist_ok=True)
             with open(os.path.join(croot, "Učilnica.md"), "w") as fh: fh.write("\n".join(md))
     print(json.dumps(stats, ensure_ascii=False))
