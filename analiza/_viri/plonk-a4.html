@@ -40,6 +40,10 @@ td,th { border: 0.3pt solid #666; padding: 0.1mm 0.9mm; text-align:center; }
 <p>Tabela predznakov: stolpci so <b>intervali</b>; skrajno desno vse $+$; pri enojni ničli menjava, pri dvojni ne.</p>
 <p>$|A|\ge|B|\iff A^2\ge B^2$ · $|x-a|\lt r\iff a-r\lt x\lt a+r$ · subst. $t=\sqrt{x+a}\ge0$.</p>
 
+<div class="box"><b>Racionalna funkcija</b> $f=\frac pq$ (najprej okrajšaj):<br>
+<b>Ničle:</b> ničle $p$ · <b>Poli:</b> ničle $q$ (navpična asimptota; lih red → menja predznak, sod → ne) · <b>Začetna vr.:</b> $f(0)$<br>
+<b>Asimptota</b> ($x\to\pm\infty$): $\deg p\lt\deg q$: $y=0$ · $\deg p=\deg q$: $y=\frac{\text{vodilni }p}{\text{vodilni }q}$ · $\deg p=\deg q+1$: poševna $y=kx+n$ (deljenje polinomov)<br>
+Trik: $\frac{x^2+a}{x^2+b}=1+\frac{a-b}{x^2+b}$ → monotonost po $x^2$ vidna. Za $x\in\mathbb Z$/$\mathbb N$: graf + vrednosti v celih točkah ob polih; utemelji z neenačbo.</div>
 <h2>Supremum, infimum</h2>
 <div class="box">$M=\sup A\iff$ (1) $a\le M\ \forall a\in A$ <b>in</b> (2) $\forall\varepsilon\gt 0\ \exists a\in A:\ a\gt M-\varepsilon$.<br>
 $m=\inf A\iff$ (1) $a\ge m\ \forall a$ <b>in</b> (2) $\forall\varepsilon\gt 0\ \exists a:\ a\lt m+\varepsilon$.<br>
@@ -109,24 +113,8 @@ $\arctan(\tan x)=x$ le za $x\in(-\frac\pi2,\frac\pi2)$; $\tan(\arctan x)=x$ vedn
 <p><b>Predznaki po kvadrantih</b> (I, II, III, IV): $\sin$: $+,+,-,-$ · $\cos$: $+,-,-,+$ · $\tan$: $+,-,+,-$.</p>
 <p><b>Simetrije:</b> $\sin(\pi-x)=\sin x$, $\cos(\pi-x)=-\cos x$ · $\sin(x+\pi)=-\sin x$, $\cos(x+\pi)=-\cos x$, $\tan(x+\pi)=\tan x$ · $\sin(\frac\pi2-x)=\cos x$ · $\sin(-x)=-\sin x$, $\cos(-x)=\cos x$.<br>
 Npr. $\cos\frac{4\pi}3=-\cos\frac\pi3=-\frac12$, $\tan\frac{4\pi}3=\tan\frac\pi3=\sqrt3$, $\sin\frac{7\pi}6=-\frac12$.</p>
-<p><b>Identitete:</b> $\sin^2x+\cos^2x=1$ · $1+\tan^2x=\frac1{\cos^2x}$<br>
-$\sin(x\pm y)=\sin x\cos y\pm\cos x\sin y$<br>
-$\cos(x\pm y)=\cos x\cos y\mp\sin x\sin y$<br>
-$\sin2x=2\sin x\cos x$<br>
-$\cos2x=\cos^2x-\sin^2x=2\cos^2x-1=1-2\sin^2x$<br>
-$\cos^2x=\frac{1+\cos2x}2$, $\sin^2x=\frac{1-\cos2x}2$<br>
-<b>Polovični kot:</b> $\sin\frac x2=\pm\sqrt{\frac{1-\cos x}2}$, $\cos\frac x2=\pm\sqrt{\frac{1+\cos x}2}$ (predznak po kvadrantu $\frac x2$)<br>
-$1-\cos x=2\sin^2\frac x2$, $1+\cos x=2\cos^2\frac x2$, $\sin x=2\sin\frac x2\cos\frac x2$<br>
-$\tan\frac x2=\frac{\sin x}{1+\cos x}=\frac{1-\cos x}{\sin x}$, $\operatorname{ctg}\frac x2=\frac{\sin x}{1-\cos x}$<br>
-$\cos x=\frac{e^{ix}+e^{-ix}}2$, $\sin x=\frac{e^{ix}-e^{-ix}}{2i}$</p>
-<div class="box"><b>Periodična zaporedja</b> (razdeli po $n\bmod p$):<br>
-$(-1)^n=\cos n\pi$; $\sin n\pi=0$ · $\cos\frac{n\pi}2$: $1,0,-1,0$ · $\sin\frac{n\pi}2$: $0,1,0,-1$ ($n\equiv0,1,2,3$ mod 4)<br>
-$\cos\frac{n\pi}3$: $1,\frac12,-\frac12,-1,-\frac12,\frac12$ ($n\equiv0..5$ mod 6)<br>
-$\tan\frac{n\pi}3$: $0,\sqrt3,-\sqrt3$ · $\tan\frac{2n\pi}3$: $0,-\sqrt3,\sqrt3$ ($n\equiv0,1,2$ mod 3)<br>
-$i^n$: $1,i,-1,-i$ · $\omega^n$ ($\omega=e^{2\pi i/3}$): $1,\omega,\omega^2$<br>
-$|\sin|,|\cos|\le1$ ⇒ $\frac{\sin n}n\to0$ (sendvič).</div>
-<h1>Moji dodatki</h1>
-<p style="color:#666">(prostor za to, kar dodaš med reševanjem)</p>
+
+
 </div>
 
 <!-- ================= STRAN 2 ================= -->
@@ -202,6 +190,23 @@ Fibonacci: $\frac1{\sqrt5}\big(\varphi^n-\psi^n\big)$, $\varphi,\psi=\frac{1\pm\
 • Skica unije: vsak primer v svojem območju.<br>
 • Rekurzija: vsak korak z indukcijo; sklep »monotono + omejeno ⇒ konvergira (T19)«.<br>
 • Vedno na koncu sklep v enem stavku.</div>
+<div class="box"><b>Periodična zaporedja</b> (razdeli po $n\bmod p$):<br>
+$(-1)^n=\cos n\pi$; $\sin n\pi=0$ · $\cos\frac{n\pi}2$: $1,0,-1,0$ · $\sin\frac{n\pi}2$: $0,1,0,-1$ ($n\equiv0,1,2,3$ mod 4)<br>
+$\cos\frac{n\pi}3$: $1,\frac12,-\frac12,-1,-\frac12,\frac12$ ($n\equiv0..5$ mod 6)<br>
+$\tan\frac{n\pi}3$: $0,\sqrt3,-\sqrt3$ · $\tan\frac{2n\pi}3$: $0,-\sqrt3,\sqrt3$ ($n\equiv0,1,2$ mod 3)<br>
+$i^n$: $1,i,-1,-i$ · $\omega^n$ ($\omega=e^{2\pi i/3}$): $1,\omega,\omega^2$<br>
+$|\sin|,|\cos|\le1$ ⇒ $\frac{\sin n}n\to0$ (sendvič).</div>
+<h2>Trigonometrija: identitete</h2>
+<p><b>Identitete:</b> $\sin^2x+\cos^2x=1$ · $1+\tan^2x=\frac1{\cos^2x}$<br>
+$\sin(x\pm y)=\sin x\cos y\pm\cos x\sin y$<br>
+$\cos(x\pm y)=\cos x\cos y\mp\sin x\sin y$<br>
+$\sin2x=2\sin x\cos x$<br>
+$\cos2x=\cos^2x-\sin^2x=2\cos^2x-1=1-2\sin^2x$<br>
+$\cos^2x=\frac{1+\cos2x}2$, $\sin^2x=\frac{1-\cos2x}2$<br>
+<b>Polovični kot:</b> $\sin\frac x2=\pm\sqrt{\frac{1-\cos x}2}$, $\cos\frac x2=\pm\sqrt{\frac{1+\cos x}2}$ (predznak po kvadrantu $\frac x2$)<br>
+$1-\cos x=2\sin^2\frac x2$, $1+\cos x=2\cos^2\frac x2$, $\sin x=2\sin\frac x2\cos\frac x2$<br>
+$\tan\frac x2=\frac{\sin x}{1+\cos x}=\frac{1-\cos x}{\sin x}$, $\operatorname{ctg}\frac x2=\frac{\sin x}{1-\cos x}$<br>
+$\cos x=\frac{e^{ix}+e^{-ix}}2$, $\sin x=\frac{e^{ix}-e^{-ix}}{2i}$</p>
 </div>
 
 <script>
