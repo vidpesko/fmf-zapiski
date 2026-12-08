@@ -70,7 +70,8 @@ De Moivre: $(re^{i\varphi})^n=r^ne^{in\varphi}$</p>
 <p><b>Kot:</b> skiciraj točko! $\varphi=\arctan\frac yx$, če $x\gt 0$; $+\pi$, če $x\lt 0$. Preveri: $r(\cos\varphi+i\sin\varphi)$ vrne $z$.</p>
 <table><tr><th>$\varphi$</th><td>$0$</td><td>$\frac\pi6$</td><td>$\frac\pi4$</td><td>$\frac\pi3$</td><td>$\frac\pi2$</td><td>$\frac{2\pi}3$</td><td>$\frac{3\pi}4$</td><td>$\frac{5\pi}6$</td><td>$\pi$</td></tr>
 <tr><th>$\cos$</th><td>1</td><td>$\frac{\sqrt3}2$</td><td>$\frac{\sqrt2}2$</td><td>$\frac12$</td><td>0</td><td>$-\frac12$</td><td>$-\frac{\sqrt2}2$</td><td>$-\frac{\sqrt3}2$</td><td>$-1$</td></tr>
-<tr><th>$\sin$</th><td>0</td><td>$\frac12$</td><td>$\frac{\sqrt2}2$</td><td>$\frac{\sqrt3}2$</td><td>1</td><td>$\frac{\sqrt3}2$</td><td>$\frac{\sqrt2}2$</td><td>$\frac12$</td><td>0</td></tr></table>
+<tr><th>$\sin$</th><td>0</td><td>$\frac12$</td><td>$\frac{\sqrt2}2$</td><td>$\frac{\sqrt3}2$</td><td>1</td><td>$\frac{\sqrt3}2$</td><td>$\frac{\sqrt2}2$</td><td>$\frac12$</td><td>0</td></tr>
+<tr><th>$\tan$</th><td>0</td><td>$\frac{\sqrt3}3$</td><td>1</td><td>$\sqrt3$</td><td>—</td><td>$-\sqrt3$</td><td>$-1$</td><td>$-\frac{\sqrt3}3$</td><td>0</td></tr></table>
 <div class="box"><b>Koreni</b> $z^n=Re^{i\theta}$: $z_k=\sqrt[n]R\,e^{i\frac{\theta+2k\pi}n}$, $k=0,\dots,n-1$; sosednja se razlikujeta za $\frac{2\pi}n$ (pravilni $n$-kotnik). $\sqrt[3]{2\sqrt2}=\sqrt2$: piši kot $2^{3/2}$.</div>
 <p><b>Rotacija</b> okoli $s$ za $\alpha$: $z\mapsto s+e^{i\alpha}(z-s)$; $\cdot i$ = $90°$ v pozitivno smer.<br>
 Kvadrat (središče $s$, oglišče $a$): $s+i^k(a-s)$. Kvadrat nad stranico $ab$: središče $\frac{a+b}2\mp\frac i2(b-a)$; naslednje oglišče $b\pm i(b-a)$.<br>
@@ -91,6 +92,30 @@ Unija primerov: vsak primer nariši <b>samo v svojem območju</b>; robne točke 
 <b>Zaporedje → število:</b> desetiško $0{,}x_1x_2\ldots$ s števkami brez 9 (enolično). <b>Število → zaporedje:</b> dvojiško, brez repa enic.<br>
 <b>Števnost:</b> razvrsti v zaporedje / injekcija v $\mathbb N$ ali $\mathbb Q$ (izberi racionalno v vsakem intervalu) / števna unija. <b>Neštevnost:</b> injekcija iz $\mathcal P(\mathbb N)$ ali $\{0,1\}^{\mathbb N}$.<br>
 $|\mathbb R^2|=|\mathbb R|$: prepletanje decimalk $0{,}x_1y_1x_2y_2\ldots$</p>
+<h1>Trigonometrija</h1>
+<div class="box"><b>Definicijska območja → zaloge vrednosti</b><br>
+$\sin,\cos:\mathbb R\to[-1,1]$, perioda $2\pi$; $\sin$ lih, $\cos$ sod.<br>
+$\tan=\frac{\sin}{\cos}:\mathbb R\setminus\{\frac\pi2+k\pi\}\to\mathbb R$, perioda $\pi$, lih.<br>
+$\tan:(-\frac\pi2,\frac\pi2)\to\mathbb R$ <b>bijekcija</b>, narašča.<br>
+$\arctan:\mathbb R\to(-\frac\pi2,\frac\pi2)$ <b>odprt!</b>, narašča, bijekcija; $\arctan n\to\frac\pi2$, $\arctan(-n)\to-\frac\pi2$.<br>
+$\arcsin:[-1,1]\to[-\frac\pi2,\frac\pi2]$ · $\arccos:[-1,1]\to[0,\pi]$ (pada) · $\operatorname{arccot}:\mathbb R\to(0,\pi)$<br>
+$\arctan(\tan x)=x$ le za $x\in(-\frac\pi2,\frac\pi2)$; $\tan(\arctan x)=x$ vedno.</div>
+<p><b>Predznaki po kvadrantih</b> (I, II, III, IV): $\sin$: $+,+,-,-$ · $\cos$: $+,-,-,+$ · $\tan$: $+,-,+,-$.</p>
+<p><b>Simetrije:</b> $\sin(\pi-x)=\sin x$, $\cos(\pi-x)=-\cos x$ · $\sin(x+\pi)=-\sin x$, $\cos(x+\pi)=-\cos x$, $\tan(x+\pi)=\tan x$ · $\sin(\frac\pi2-x)=\cos x$ · $\sin(-x)=-\sin x$, $\cos(-x)=\cos x$.<br>
+Npr. $\cos\frac{4\pi}3=-\cos\frac\pi3=-\frac12$, $\tan\frac{4\pi}3=\tan\frac\pi3=\sqrt3$, $\sin\frac{7\pi}6=-\frac12$.</p>
+<p><b>Identitete:</b> $\sin^2x+\cos^2x=1$ · $1+\tan^2x=\frac1{\cos^2x}$<br>
+$\sin(x\pm y)=\sin x\cos y\pm\cos x\sin y$<br>
+$\cos(x\pm y)=\cos x\cos y\mp\sin x\sin y$<br>
+$\sin2x=2\sin x\cos x$<br>
+$\cos2x=\cos^2x-\sin^2x=2\cos^2x-1=1-2\sin^2x$<br>
+$\cos^2x=\frac{1+\cos2x}2$, $\sin^2x=\frac{1-\cos2x}2$<br>
+$\cos x=\frac{e^{ix}+e^{-ix}}2$, $\sin x=\frac{e^{ix}-e^{-ix}}{2i}$</p>
+<div class="box"><b>Periodična zaporedja</b> (razdeli po $n\bmod p$):<br>
+$(-1)^n=\cos n\pi$; $\sin n\pi=0$ · $\cos\frac{n\pi}2$: $1,0,-1,0$ · $\sin\frac{n\pi}2$: $0,1,0,-1$ ($n\equiv0,1,2,3$ mod 4)<br>
+$\cos\frac{n\pi}3$: $1,\frac12,-\frac12,-1,-\frac12,\frac12$ ($n\equiv0..5$ mod 6)<br>
+$\tan\frac{n\pi}3$: $0,\sqrt3,-\sqrt3$ · $\tan\frac{2n\pi}3$: $0,-\sqrt3,\sqrt3$ ($n\equiv0,1,2$ mod 3)<br>
+$i^n$: $1,i,-1,-i$ · $\omega^n$ ($\omega=e^{2\pi i/3}$): $1,\omega,\omega^2$<br>
+$|\sin|,|\cos|\le1$ ⇒ $\frac{\sin n}n\to0$ (sendvič).</div>
 <h1>Moji dodatki</h1>
 <p style="color:#666">(prostor za to, kar dodaš med reševanjem)</p>
 </div>
