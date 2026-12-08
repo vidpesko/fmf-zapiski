@@ -54,7 +54,13 @@ $\max A$ obstaja $\iff\sup A\in A$. Dedekind: neprazna navzgor omejena $A\subset
 <p>Arhimed: $\forall x\ \exists n\in\mathbb N:\ n\gt x$ ⇒ $\frac1n\lt \varepsilon$. $\mathbb Q$ je gosta v $\mathbb R$. $\sup(A+B)=\sup A+\sup B$, $\sup(-A)=-\inf A$.</p>
 
 <h2>Indukcija, iracionalnost</h2>
-<p>Baza $n_0$; korak $n\Rightarrow n+1$: v izrazu za $n+1$ <b>poišči</b> izraz za $n$. Deljivost: $a^{n+1}-1=a(a^n-1)+(a-1)$; ostanki ($8\equiv1\ (7)$).</p>
+<div class="box"><b>Indukcija:</b> Baza ($n_0$) ✓ → Korak: »Predpostavimo $P(n)$ (IP).« Zapiši <b>cilj</b> $P(n+1)$, v njem poišči $P(n)$ → »Po principu mat. indukcije velja $\forall n$.«
+<ol style="padding-left:3.6mm">
+<li><b>Enakost z vsoto:</b> vsota do $n+1$ = [vsota do $n$] + zadnji člen; IP v oklepaj; <b>izpostavi</b> skupni faktor (npr. $\frac{n+1}6$), faktorizacijo preveri z razširitvijo cilja.</li>
+<li><b>Neenakost:</b> $P(n+1)$ izrazi s $P(n)$: $(n+1)!=(n+1)\,n!\gt(n+1)\cdot$IP; nato pokaži, da je ostanek $\ge$ potrebno (pogosto $(1+\frac1n)^n\lt e$, Bernoulli).</li>
+<li><b>Deljivost:</b> izraz za $n+1$ = (večkratnik izraza za $n$) + (deljivo). $2^{3(n+1)}=8\cdot2^{3n}$, $8=7+1$; $a^{n+1}-1=a(a^n-1)+(a-1)$; ostanki ($8\equiv1\ (7)$).</li>
+<li><b>Rekurzija (meje):</b> iz IP $m\le a_n\le M$ uporabi $f$ na celi neenakosti (kvadriranje le za $\ge0$, $\sqrt{}$ in $+$, $\cdot c\gt0$ ohranijo).</li>
+</ol></div>
 <p>$\sqrt n$ je naravno ali iracionalno. Dokaz: $=\frac pq$ okrajšano, $p^2=nq^2$ → praštevilo deli oba. $\log_2n\in\mathbb Q$ ⇒ $2^p=n^q$ ⇒ $n=2^k$.</p>
 <p>$\mathbb Q\pm$ irac. = irac.; $\mathbb Q\setminus\{0\}\cdot$ irac. = irac.; irac.+irac. je lahko racionalno. $(\sqrt2^{\sqrt2})^{\sqrt2}=2$.</p>
 <p>Bernoulli: $(1+x)^n\ge1+nx$, $x\ge-1$ · $\frac1{k!}\le\frac1{2^{k-1}}$ · $ab\le\frac{a^2+b^2}2$ · $\sqrt{ab}\le\frac{a+b}2$<br>
