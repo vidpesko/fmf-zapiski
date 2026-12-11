@@ -1,7 +1,7 @@
 ---
 predmet: Algebra 1
 tags: [algebra, lekcija, tip-B]
-datum: 2026-12-09
+datum: 2026-12-11
 ---
 # Lekcija 1: Vektorji, linearne kombinacije in razmerja
 
@@ -9,12 +9,17 @@ datum: 2026-12-09
 
 **Tip B** iz [[algebra/Analiza starih kolokvijev|Analiza starih kolokvijev]]: 9 od 12 kolokvijev, 25 točk (zadnja leta tudi kot del drugih nalog). Recept iz te lekcije (»izrazi točko na dva načina in primerjaj koeficiente«) potrebuješ tudi v analitični geometriji in pri vektorskih prostorih. Vir: vaje *Vektorji v $\mathbb R^3$*, razdelek 1 (naloge 1.1–1.9), domača naloga 1 (naloge 1–3) in kolokviji 2012/13–2021/22.
 
-**Čas: ~2 h** (danes najprej diagnostika).
-1. Teorija (25 min): pri vsakem izreku preberi dokaz, nato ga pokrij in napiši sam.
-2. Naloge z ⭐ (~1.5 h), vključno s teoretičnimi nalogami v razdelku D.
-3. Ostale naloge so za utrjevanje, če ostane čas.
+**Čas: ~2.5 h** (danes najprej diagnostika, 75 min).
 
-Rešitve odpri šele, ko nalogo rešiš ali se zatakneš za več kot 10 min. Uradne rešitve vaj so tudi v `Vaje/01Vektorji_resitve.pdf`, rešene na roko pa v `Vaje/Gradivo za ŠTUDENTE (ALG 1)/01 Vektorji.pdf`.
+### Kako delaš (hitra povratna informacija)
+Cilj: vsako napako opaziš **takoj**, ko še veš, kaj si mislil, ne šele na koncu lekcije.
+1. **Teorija** (25 min): pri vsakem izreku preberi dokaz, nato ga pokrij in napiši sam. Primerjaj takoj.
+2. **Ena naloga naenkrat:** reši jo, nato v tabelo [[#Sledenje]] **najprej** vpiši zaupanje (1 = ugibam, 2 = verjetno prav, 3 = prepričan), **šele nato** preveri rezultat v [[#Rezultati]] na dnu (samo končni odgovori, brez postopka). Pred tem naredi **preizkus** (razdelek »Kako preveriš sam«).
+3. Če je narobe: najprej sam poišči napako (5 min), šele nato odpri [[algebra/_rešitve/Lekcija 1 - rešitve|rešitev]]. Napako takoj vpiši v [[algebra/Dnevnik napak|Dnevnik napak]] (zakaj + pravilo). **Napaka z zaupanjem 3 je najpomembnejša:** pomeni, da je občutek zavajal.
+4. **Po vsakem bloku (A, B, C, D)** mi pošlji fotografijo ali odgovore; pregledam sproti (samo namigi).
+5. **⏱ Naloga na čas** (na koncu dneva, 25 min, brez zapiskov): naloga **15**. Oceni se po rešitvi, kot bi jo ocenil asistent (25 točk).
+
+Prednost imajo naloge z ⭐. Ostale so za utrjevanje, če ostane čas. Uradni rezultati vaj so tudi v `Vaje/01Vektorji_resitve.pdf`, rešene na roko pa v `Vaje/Gradivo za ŠTUDENTE (ALG 1)/01 Vektorji.pdf`.
 
 ---
 
@@ -73,6 +78,12 @@ Pri **ravnini v prostoru** (npr. »trikotnik $EFG$ odreže daljico $AT$«): $\ov
 $$\frac{p_{PQR}}{p_{A,\,A+\vec a,\,A+\vec b}}=\left|\det\begin{pmatrix}q_1-p_1&r_1-p_1\\q_2-p_2&r_2-p_2\end{pmatrix}\right|.$$
 Če je $\vec a=\overrightarrow{AB}$, $\vec b=\overrightarrow{AC}$, je imenovalec kar ploščina $ABC$. (Zakaj to velja, vidiš v lekciji 2: $\overrightarrow{PQ}\times\overrightarrow{PR}=\det(\dots)\,\vec a\times\vec b$.) Podobno za prostornine s $3\times3$ determinanto.
 
+### Kako preveriš sam (preizkus pred pogledom v rezultate)
+- **Parametra v mejah:** presečišče daljic mora imeti $\lambda,\mu\in(0,1)$. Če dobiš $\lambda=\frac32$, je napaka (ali pa se sekata nosilki, ne daljici).
+- **Obe enačbi:** dobljena $\lambda,\mu$ vstavi v **obe** enačbi za koeficienta, ne samo v tisto, iz katere si ju izrazil.
+- **Konkreten primer:** postavi lik v koordinate (npr. $A(0,0)$, $B(1,0)$, $C(0,1)$ ali kvadrat), izračunaj presečišče s premicama in preveri razmerje. Razmerja so pri afinih preslikavah enaka, zato za trikotnik in paralelogram vedno smeš vzeti »najlepšega«.
+- **Smiselnost:** razmerje ploščin mora biti med $0$ in $1$; težišče deli v $2:1$.
+
 ---
 
 ## A. Linearne kombinacije in razmerja (vaje, razdelek 1)
@@ -116,7 +127,7 @@ $$\frac{p_{PQR}}{p_{A,\,A+\vec a,\,A+\vec b}}=\left|\det\begin{pmatrix}q_1-p_1&r
 - a) V kakšnem razmerju točka $S$ razdeli daljico $AG$?
 - b) Določi ploščino trikotnika $BSG$.
 
-**15. ⭐ (1. kol. 2013/14, 1. naloga)** V trikotniku $ABC$ točke $P$, $Q$ in $R$ delijo stranice $AB$, $BC$ in $CA$ v razmerju $1:2$. Daljici $AQ$ in $CP$ se sekata v točki $D$, daljici $AQ$ in $BR$ v točki $E$, daljici $BR$ in $CP$ pa v točki $F$. Kolikšen del ploščine trikotnika $ABC$ pokriva trikotnik $DEF$?
+**15. ⭐ ⏱ (1. kol. 2013/14, 1. naloga; naloga na čas, 25 min)** V trikotniku $ABC$ točke $P$, $Q$ in $R$ delijo stranice $AB$, $BC$ in $CA$ v razmerju $1:2$. Daljici $AQ$ in $CP$ se sekata v točki $D$, daljici $AQ$ in $BR$ v točki $E$, daljici $BR$ in $CP$ pa v točki $F$. Kolikšen del ploščine trikotnika $ABC$ pokriva trikotnik $DEF$?
 
 **16. (1. kol. 2019/20, 1. naloga)** Naj bo $E$ presečišče diagonal v trapezu $ABCD$, točke $S$, $T$, $U$ in $V$ pa naj bodo zaporedoma težišča trikotnikov $ABE$, $BCE$, $CDE$ in $DAE$.
 - a) Dokaži, da je štirikotnik $STUV$ paralelogram.
@@ -144,3 +155,52 @@ $$\frac{p_{PQR}}{p_{A,\,A+\vec a,\,A+\vec b}}=\left|\det\begin{pmatrix}q_1-p_1&r
   - daljica $ST$ razpolavlja diagonalo $AC$.
 
 **23. (1. kol. 2017/18, 1. naloga)** Naj bo $D$ točka na stranici $BC$ trikotnika $ABC$. $F$ in $G$ naj bosta točki, kjer vzporednica težiščnici iz $A$ skozi točko $D$ seka premici $AB$ in $AC$. Pokaži, da je vsota dolžin daljic $DF$ in $DG$ konstantna, to je, neodvisna od lege točke $D$ na $BC$.
+
+---
+
+## Sledenje
+Zaupanje vpiši **pred** preverjanjem. ✓/✗ po preverjanju. Če je ✗, v opombo napiši, kje je šlo narobe (in v dnevnik napak).
+
+| Naloga | Zaupanje (1–3) | ✓/✗ | Opomba |
+|---|---|---|---|
+| 1 | | | |
+| 2 ⭐ | | | |
+| 3 | | | |
+| 4 ⭐ | | | |
+| 5 ⭐ | | | |
+| 6 ⭐ | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 ⭐ | | | |
+| 10 ⭐ | | | |
+| 11 ⭐ | | | |
+| 12 | | | |
+| 13 ⭐ | | | |
+| 14 ⭐ | | | |
+| 15 ⭐ ⏱ | | | točke: /25 |
+| 16 | | | |
+| 17 ⭐ | | | |
+| 18–23 (dokazi) | | | |
+
+---
+
+## Rezultati
+Samo končni odgovori, da preveriš v 10 sekundah. Postopek je v [[algebra/_rešitve/Lekcija 1 - rešitve|rešitvah]].
+
+1. $\overrightarrow{AC}=\vec x+\vec y$, $\overrightarrow{AD}=2\vec y$, $\overrightarrow{BE}=2\vec y-2\vec x$, $\overrightarrow{AE}=2\vec y-\vec x$, $\overrightarrow{BF}=\vec y-2\vec x$, $\overrightarrow{DF}=-\vec x-\vec y$
+2. $AS:SF=1:1$
+3. Dokaz: presečišči sta pri $\frac13$ in $\frac23$ diagonale $AC$.
+4. $AS:SC=3:4$
+5. Sekajo se v eni točki na $AC$; vzporedne so natanko tedaj, ko $AP:PB=DS:SA$ (presečišče vzporednic leži na $BD$).
+6. Dokaz ($X$, $Y$ sta težišči trikotnikov $BCD$, $ABD$).
+7. Sekajo se v težišču piramide in se razpolavljajo ($1:1$).
+8. $C(-6,4,3)$
+9. $12:7$
+10. $3:1$
+11. $FX:XD=1:2$
+12. $2:1$
+13. $|CG|:|GD|=1:2$, $V_{EFGD}=4$
+14. a) $AS:SG=2:5$ b) $p_{BSG}=\frac{15\sqrt3}{14}$
+15. $\frac17$
+16. a) dokaz b) trapez mora biti paralelogram
+17.–23. Dokazi (preveri po rešitvah, ali si uporabil vse predpostavke).
