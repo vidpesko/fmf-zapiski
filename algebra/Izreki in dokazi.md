@@ -30,6 +30,14 @@ Pregled vse teorije s predavanj (po tvojih zapiskih, stanje 8. 12.). Na kolokvij
 
 **1.9 Lagrangeva identiteta** $(\vec a\times\vec b)\cdot(\vec c\times\vec d)=(\vec a\cdot\vec c)(\vec b\cdot\vec d)-(\vec a\cdot\vec d)(\vec b\cdot\vec c)$; posebej $|\vec a\times\vec b|^2=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2$. *Dokaz:* $(\vec a\times\vec b)\cdot(\vec c\times\vec d)=[\vec a,\vec b,\vec c\times\vec d]=\vec a\cdot(\vec b\times(\vec c\times\vec d))$ in 1.8. (L2)
 
+**1.10** ⭐ Za $\vec a\ne\vec0$ je $\vec a\times\vec x=\vec b$ rešljiva $\iff\vec a\cdot\vec b=0$; tedaj $\vec x=\frac{\vec b\times\vec a}{|\vec a|^2}+t\vec a$. *Dokaz:* $\vec a\times(\vec b\times\vec a)=|\vec a|^2\vec b-(\vec a\cdot\vec b)\vec a=|\vec a|^2\vec b$; razlika dveh rešitev je vzporedna $\vec a$. (L3, izrek 3.1)
+
+**1.11** ⭐ Če $\vec a\nparallel\vec b$, je $\{\vec a,\vec b,\vec a\times\vec b\}$ baza: $[\vec a,\vec b,\vec a\times\vec b]=|\vec a\times\vec b|^2>0$. Koeficient pri $\vec a\times\vec b$ je $\frac{\vec x\cdot(\vec a\times\vec b)}{|\vec a\times\vec b|^2}$, $\alpha,\beta$ iz skalarnih produktov z $\vec a$ in $\vec b$ (determinanta $|\vec a\times\vec b|^2\ne0$). Osnova recepta za vektorske enačbe. (L3, izrek 3.2)
+
+**1.12** Enačba $\vec x+\vec a\times\vec x=\vec b$ ima natanko eno rešitev $\vec x=\frac{\vec b+(\vec a\cdot\vec b)\vec a-\vec a\times\vec b}{1+|\vec a|^2}$. *Dokaz:* homogena: skalarno z $\vec x$ da $|\vec x|^2=0$; formulo dobiš s skalarnim in vektorskim množenjem z $\vec a$. (L3, izrek 3.3)
+
+V lekcijah: 1.5 = izrek 2.1, 1.6 = izrek 2.2, 1.7 = izrek 2.3, 1.8 = izrek 2.4, 1.9 = izrek 2.5.
+
 ## 2. Premice in ravnine (L4–L5)
 
 **2.1** Ravnina skozi $\vec r_0$ z normalo $\vec n$: $(\vec r-\vec r_0)\cdot\vec n=0$, v komponentah $ax+by+cz=d$, $\vec n=(a,b,c)$. Skozi tri točke: $[\vec r-\vec r_1,\vec r_2-\vec r_1,\vec r_3-\vec r_1]=0$. (L4)
@@ -42,7 +50,7 @@ Pregled vse teorije s predavanj (po tvojih zapiskih, stanje 8. 12.). Na kolokvij
 - mimobežni premici: $d=\frac{|[\vec r_2-\vec r_1,\vec s_1,\vec s_2]|}{|\vec s_1\times\vec s_2|}$
 (L5)
 
-## 3. Algebrske strukture (L6–L8)
+## 3. Algebrske strukture (L6–L7)
 
 **3.1** Kompozitum injektivnih (surjektivnih, bijektivnih) preslikav je injektiven (surjektiven, bijektiven). Preslikava ima inverz $\iff$ je bijektivna. (L6)
 
@@ -71,14 +79,14 @@ Pregled vse teorije s predavanj (po tvojih zapiskih, stanje 8. 12.). Na kolokvij
 - kompozitum homomorfizmov je homomorfizem; inverz izomorfizma je izomorfizem; »je izomorfna« je ekvivalenčna relacija;
 - $x\mapsto axa^{-1}$ je avtomorfizem (notranji).
 
-**3.9** Kolobar $(K,+,\cdot)$: $(K,+)$ Abelova grupa, $\cdot$ asociativno, distributivnost na obeh straneh (L8):
+**3.9** Kolobar $(K,+,\cdot)$: $(K,+)$ Abelova grupa, $\cdot$ asociativno, distributivnost na obeh straneh (L7):
 - $0\cdot a=a\cdot0=0$, $(-a)b=a(-b)=-(ab)$, $(-a)(-b)=ab$;
 - obseg: kolobar z enoto $1\ne0$, v katerem je vsak $a\ne0$ obrnljiv; obseg nima deliteljev niča;
 - ⭐ $\mathbb Z_n$ je obseg $\iff n$ je praštevilo (⟹: če $n=pq$, sta $p,q$ delitelja niča; ⟸: $x\mapsto ax$ je injektivna na končni množici $\mathbb Z_n\setminus\{0\}$, torej surjektivna, in obstaja $x$ z $ax=1$);
 - podkolobar, podobseg (kriterij: zaprt za $-$ in $\cdot$, pri podobsegu še $1\in L$ in $a^{-1}\in L$);
 - homomorfizem kolobarjev $f(a+b)=f(a)+f(b)$, $f(ab)=f(a)f(b)$; $\ker f$ je podkolobar; $f$ injektiven $\iff\ker f=\{0\}$; neničelen homomorfizem obsegov je injektiven.
 
-## 4. Vektorski prostori (L9–L10)
+## 4. Vektorski prostori (L8)
 
 **4.1** Definicija: $(V,+)$ Abelova grupa, $\alpha(\beta v)=(\alpha\beta)v$, $1v=v$, $\alpha(u+v)=\alpha u+\alpha v$, $(\alpha+\beta)v=\alpha v+\beta v$. Posledice: $0v=0$, $\alpha0=0$, $(-1)v=-v$, $\alpha v=0\Rightarrow\alpha=0$ ali $v=0$.
 

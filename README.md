@@ -92,7 +92,9 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 **Začni tukaj:** [[algebra/Algebra|Algebra]] · [[algebra/Plan|Plan]]
 
 ### Lekcije
-1. [[algebra/Lekcije/Lekcija 1 - Vektorji, linearne kombinacije in razmerja|Lekcija 1 - Vektorji, linearne kombinacije in razmerja]] (sre 9. 12.)
+1. [[algebra/Lekcije/Lekcija 1 - Vektorji, linearne kombinacije in razmerja|Lekcija 1 - Vektorji, linearne kombinacije in razmerja]] (pet 11. 12.)
+2. [[algebra/Lekcije/Lekcija 2 - Skalarni, vektorski in mešani produkt|Lekcija 2 - Skalarni, vektorski in mešani produkt]] (sob 12. 12.)
+3. [[algebra/Lekcije/Lekcija 3 - Vektorske enačbe|Lekcija 3 - Vektorske enačbe]] (ned 13. 12.)
 
 ### Pregled in ponavljanje
 - [[algebra/Izreki in dokazi|Izreki in dokazi]]: teorija s predavanj z dokazi (za dokazno 4. nalogo)
@@ -101,11 +103,13 @@ Zapiski za učenje na FMF (Obsidian vault). Ta datoteka je **kazalo**: vsak pred
 - [[algebra/Analiza starih kolokvijev|Analiza starih kolokvijev]]: kateri tipi nalog pridejo in koliko točk prinesejo
 
 ### Testi
-- [[algebra/Diagnostika|Diagnostika]]: začetni test (sre 9. 12.)
+- [[algebra/Diagnostika|Diagnostika]]: začetni test (pet 11. 12.)
 
 ### Rešitve (odpri šele po reševanju)
 - [[algebra/_rešitve/Diagnostika - rešitve|Diagnostika - rešitve]]
 - [[algebra/_rešitve/Lekcija 1 - rešitve|Lekcija 1 - rešitve]]
+- [[algebra/_rešitve/Lekcija 2 - rešitve|Lekcija 2 - rešitve]]
+- [[algebra/_rešitve/Lekcija 3 - rešitve|Lekcija 3 - rešitve]]
 
 ---
 
